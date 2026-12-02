@@ -259,7 +259,25 @@ def baca_loop(d):
     return skrip
 
 
+def baca_perenggan(d):
+    """Format perenggan biasa TANPA jadual: heading 'Skrip NN: Tajuk', kemudian satu baris = satu
+    perenggan sehingga heading seterusnya (cth '30 Skrip Emas 60 Saat Paint-a-Scene / Set N Mentor')."""
+    skrip = []
+    for p in d.paragraphs:
+        t = p.text.strip()
+        if not t:
+            continue
+        m = re.match(r"Skrip\s+#?(\d+)\s*:\s*(.+)", t, re.I)
+        if m:
+            skrip.append({"tajuk": m[2].strip(), "p": [], "hook": ""})
+        elif skrip:
+            skrip[-1]["p"].append(t)
+    return skrip
+
+
 def kesan_format(d):
+    if not d.tables and any(re.match(r"Skrip\s+#?\d+\s*:", p.text.strip(), re.I) for p in d.paragraphs):
+        return baca_perenggan(d)
     if any(len(t.rows) == 1 and len(t.columns) == 1 and re.match(r"SKRIP\s+\d+\.\s", t.cell(0, 0).text.strip()) for t in d.tables):
         return baca_loop(d)
     if any(re.match(r"SKRIP VIDEO #\d+.*PRINSIP MENTOR:", p.text.strip()) for p in d.paragraphs):

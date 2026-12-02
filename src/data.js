@@ -34926,7 +34926,7 @@ Kekal istiqamah mengumpul gram di Akaun Emas GAP, dan jumpa anda di puncak kejay
   },
   {
     id: 1270,
-    siri: "Kisah-01",
+    siri: "Benar-01",
     no: 1,
     topik: "Kewangan Peribadi",
     tajuk: "Florence Owens Thompson ('Migrant Mother') & Bot Penyelamat Kekayaan",
@@ -34959,7 +34959,7 @@ Sediakan payung sebelum hujan dengan membina benteng simpanan emas Fizikal!`
   },
   {
     id: 1271,
-    siri: "Kisah-01",
+    siri: "Benar-01",
     no: 2,
     topik: "Keluarga",
     tajuk: "Kanak-Kanak Jerman Bermain Blok Wang Kertas & Hakikat Kertas Vs Emas",
@@ -34990,7 +34990,7 @@ Selamatkan titik peluh kita dengan menukar sebahagian simpanan kepada logam yang
   },
   {
     id: 1272,
-    siri: "Kisah-01",
+    siri: "Benar-01",
     no: 3,
     topik: "Kenapa Emas",
     tajuk: "Pengumuman 'Nixon Shock' 15 Ogos 1971 & Rahsia Wang Kertas Tanpa Sandaran",
@@ -35021,7 +35021,7 @@ Lindungi kuasa beli keluarga anda hari ini dengan aset fizikal yang kalis Inflas
   },
   {
     id: 1273,
-    siri: "Kisah-01",
+    siri: "Benar-01",
     no: 4,
     topik: "Zakat & Syariah",
     tajuk: "Syiling Dinar Emas Tertua 697 Masihi & Kuasa Beli Seekor Kambing",
@@ -35052,7 +35052,7 @@ Mulakan tabungan dinar hari ini supaya nilai titik peluh anda kekal Bertahan!`
   },
   {
     id: 1274,
-    siri: "Kisah-01",
+    siri: "Benar-01",
     no: 5,
     topik: "Keluarga",
     tajuk: "Barisan Panik Bank Northern Rock 2007 & Pengalaman 2 Tahun Akaun Beku",
@@ -35081,7 +35081,7 @@ Asingkan sebahagian kekayaan anda kepada emas fizikal yang berada di tangan Send
   },
   {
     id: 1275,
-    siri: "Kisah-01",
+    siri: "Benar-01",
     no: 6,
     topik: "Kenapa Emas",
     tajuk: "Kereta Sorong Wang Kertas Zimbabwe 2008 & Analogi Token Mesin Dobi",
@@ -35112,7 +35112,7 @@ Simpanlah emas fizikal kerana nilainya diiktiraf di seluruh Dunia!`
   },
   {
     id: 1276,
-    siri: "Kisah-01",
+    siri: "Benar-01",
     no: 7,
     topik: "Strategi Emas",
     tajuk: "Ronald Read, Tukang Cuci Berharta USD 8 Juta & Strategi Kura-Kura",
@@ -35143,7 +35143,7 @@ Kunci kejayaan penyimpan emas bukanlah modal besar, tetapi tabiat yang Konsisten
   },
   {
     id: 1277,
-    siri: "Kisah-01",
+    siri: "Benar-01",
     no: 8,
     topik: "Kewangan Peribadi",
     tajuk: "Pelayaran RMS Titanic Dengan 20 Bot Penyelamat & Sasaran 1 Kilogram Emas",
@@ -35174,7 +35174,7 @@ Bina bot penyelamat anda sekarang ketika langit masih cerah demi masa depan Kelu
   },
   {
     id: 1278,
-    siri: "Kisah-01",
+    siri: "Benar-01",
     no: 9,
     topik: "Kenapa Emas",
     tajuk: "Tragedi 'Bah Kuning' Kelantan 2014 & Emas Bengkok Laku Di Sempadan",
@@ -35205,7 +35205,7 @@ Simpanlah emas fizikal sebagai dana kecemasan kerana di mana-mana ceruk dunia ia
   },
   {
     id: 1279,
-    siri: "Kisah-01",
+    siri: "Benar-01",
     no: 10,
     topik: "Kenapa Emas",
     tajuk: "Berguni-Guni 'Duit Pokok Pisang' 1945 & Kancing Baju Emas Pound",
@@ -35234,7 +35234,7 @@ Pastikan sebahagian harta keluarga kita disimpan dalam bentuk emas Tulen!`
   },
   {
     id: 1280,
-    siri: "Kisah-01",
+    siri: "Benar-01",
     no: 11,
     topik: "Kewangan Peribadi",
     tajuk: "Oseola McCarty, Pencuci Pakaian Derma USD 150,000 & Ubat Tangan Gatal",
@@ -35265,7 +35265,7 @@ Bekukan nafsu berbelanja anda hari ini supaya duit titik peluh kekal Selamat!`
   },
   {
     id: 1281,
-    siri: "Kisah-01",
+    siri: "Benar-01",
     no: 12,
     topik: "Kenapa Emas",
     tajuk: "Kejatuhan Mata Wang Krisis Kewangan Asia 1997 & Had Simpanan Tunai",
@@ -35296,7 +35296,7 @@ Lindungi tabungan jangka panjang anda daripada susut nilai dengan menyimpannya d
   },
   {
     id: 1282,
-    siri: "Kisah-01",
+    siri: "Benar-01",
     no: 13,
     topik: "Kenapa Emas",
     tajuk: "Rekod Inflasi Harga Makanan Malaysia & Analogi Karipap Mak Cik Bedah",
@@ -35327,7 +35327,7 @@ Jangan tunggu lagi, mulakan simpanan emas hari ini kerana harga jangka panjangny
   },
   {
     id: 1283,
-    siri: "Kisah-01",
+    siri: "Benar-01",
     no: 14,
     topik: "Kenapa Emas",
     tajuk: "Puluhan Ribu Pelombong Serra Pelada 1986 & Aset Kalis Nilai Sifar",
@@ -35358,7 +35358,7 @@ Peganglah emas fizikal kerana sepanjang sejarah manusia, nilainya kalis Sifar!`
   },
   {
     id: 1284,
-    siri: "Kisah-01",
+    siri: "Benar-01",
     no: 15,
     topik: "Public Gold & GAP",
     tajuk: "Bilik Kebal Jongkong 400 Oz Bank of England & Menara Public Gold TRX",
@@ -35389,7 +35389,7 @@ Mulakan gram pertama anda hari ini sehingga emas fizikal itu berada di Tangan!`
   },
   {
     id: 1285,
-    siri: "Kisah-01",
+    siri: "Benar-01",
     no: 16,
     topik: "Zakat & Syariah",
     tajuk: "Kebun Epal Warisan Tiga Generasi & Analogi Pokok Durian Vs Sayur",
@@ -35418,7 +35418,7 @@ Binalah tabungan dan empayar aset yang kukuh hari ini supaya manfaatnya dapat Di
   },
   {
     id: 1286,
-    siri: "Kisah-01",
+    siri: "Benar-01",
     no: 17,
     topik: "Zakat & Syariah",
     tajuk: "Pelayaran Kapal Laut Jemaah Haji Pelabuhan Klang & Formula 60 Gram Emas",
@@ -35449,7 +35449,7 @@ Mulakan tabungan 1 gram 1 bulan hari ini sebagai persiapan tenang menuju ke Meka
   },
   {
     id: 1287,
-    siri: "Kisah-01",
+    siri: "Benar-01",
     no: 18,
     topik: "Keluarga",
     tajuk: "Protes Topi Konvokesyen Hutang Pelajaran & Formula GAP Junior 216 Gram",
@@ -35480,7 +35480,7 @@ Hadiahkan tabungan emas untuk anak sejak kecil supaya mereka melangkah dewasa be
   },
   {
     id: 1288,
-    siri: "Kisah-01",
+    siri: "Benar-01",
     no: 19,
     topik: "Penipuan & Keselamatan",
     tajuk: "Serbuan Skim Emas Genneva RM10 Bilion & Prinsip Beli Emas Dapat Emas",
@@ -35511,7 +35511,7 @@ Elakkan diri daripada perangkap scam dengan memastikan emas fizikal sentiasa bol
   },
   {
     id: 1289,
-    siri: "Kisah-01",
+    siri: "Benar-01",
     no: 20,
     topik: "Bisnes & Dealer",
     tajuk: "Walter Orthmann Bekerja 84 Tahun & 3 Posisi Penting Dalam Emas",
@@ -35542,7 +35542,7 @@ Tetapkan matlamat anda dengan jelas dan fokuslah menambah jumlah Gram!`
   },
   {
     id: 1290,
-    siri: "Kisah-01",
+    siri: "Benar-01",
     no: 21,
     topik: "Strategi Emas",
     tajuk: "Sylvia Bloom, Setiausaha Mengumpul USD 9 Juta & Tukar Emas Jadi Hartanah",
@@ -35571,7 +35571,7 @@ Gunakan disiplin simpanan emas hari ini sebagai batu loncatan membina pendapatan
   },
   {
     id: 1291,
-    siri: "Kisah-01",
+    siri: "Benar-01",
     no: 22,
     topik: "Zakat & Syariah",
     tajuk: "Wang Kertas Venezuela Dijadikan Beg Tangan & Kenangan 1 Dinar RM300",
@@ -35600,7 +35600,7 @@ Berhenti menunggu harga murah yang tidak kunjung tiba, dan mulakan gram pertama 
   },
   {
     id: 1292,
-    siri: "Kisah-01",
+    siri: "Benar-01",
     no: 23,
     topik: "Kewangan Peribadi",
     tajuk: "Hetty Green Menyelamatkan New York Panik 1907 & Formula 3 + 9 Bulan Gaji",
@@ -35631,7 +35631,7 @@ Susun strategi simpanan anda hari ini supaya benteng kewangan keluarga berdiri K
   },
   {
     id: 1293,
-    siri: "Kisah-01",
+    siri: "Benar-01",
     no: 24,
     topik: "Kewangan Peribadi",
     tajuk: "Chuck Feeney, Jutawan Berjam Plastik USD 10 & Budaya Kaya Tanpa Menunjuk",
@@ -35660,7 +35660,7 @@ Kumpul gram emas anda secara senyap hari ini demi menikmati hidup yang jauh lebi
   },
   {
     id: 1294,
-    siri: "Kisah-01",
+    siri: "Benar-01",
     no: 25,
     topik: "Zakat & Syariah",
     tajuk: "Tradisi Menyemat Syiling Emas Pengantin Turki & Dinar Sebagai Maskahwin",
@@ -35689,7 +35689,7 @@ Bina asas perkahwinan tanpa hutang peribadi melalui tabungan Dinar emas yang jau
   },
   {
     id: 1295,
-    siri: "Kisah-01",
+    siri: "Benar-01",
     no: 26,
     topik: "Public Gold & GAP",
     tajuk: "Khazanah Emas Kapal Karam Atocha 1622 & Jaminan Beli Balik Tanpa Resit",
@@ -35718,7 +35718,7 @@ Simpanlah emas bersama platform berwibawa supaya kecairan harta anda sentiasa Te
   },
   {
     id: 1296,
-    siri: "Kisah-01",
+    siri: "Benar-01",
     no: 27,
     topik: "Keluarga",
     tajuk: "Eksperimen Marshmallow Universiti Stanford 1970 & Disiplin Forgotten Saving",
@@ -35747,7 +35747,7 @@ Kunci masa depan anda dengan sistem simpanan paksa hari ini dan biarkan ia berke
   },
   {
     id: 1297,
-    siri: "Kisah-01",
+    siri: "Benar-01",
     no: 28,
     topik: "Penipuan & Keselamatan",
     tajuk: "Penipuan Jongkong Emas Berisi Tungsten Di Manhattan & Risiko Beli Di FB",
@@ -35776,7 +35776,7 @@ Lindungi diri dan keluarga anda dengan hanya berurus niaga melalui saluran rasmi
   },
   {
     id: 1298,
-    siri: "Kisah-01",
+    siri: "Benar-01",
     no: 29,
     topik: "Public Gold & GAP",
     tajuk: "Operasi Membawa Pulang 674 Tan Emas Jerman & Kelebihan GAP Vs Emas Digital",
@@ -35805,7 +35805,7 @@ Pastikan tabungan emas anda disandarkan seratus peratus kepada emas fizikal yang
   },
   {
     id: 1299,
-    siri: "Kisah-01",
+    siri: "Benar-01",
     no: 30,
     topik: "Bisnes & Dealer",
     tajuk: "Rahsia Jutawan Sebenar California Gold Rush 1849 & Peluang Dealer G100",
@@ -35836,7 +35836,7 @@ Mulakan langkah simpanan emas anda hari ini dan mari kita bina kebebasan kewanga
   },
   {
     id: 1300,
-    siri: "Kisah-02",
+    siri: "Benar-02",
     no: 1,
     topik: "Kenapa Emas",
     tajuk: "Penyapu Jalan Menyapu Wang Kertas Pengo Hungary 1946 & Risiko Kertas",
@@ -35867,7 +35867,7 @@ Lindungi masa depan keluarga anda sekarang dengan menyimpan aset emas Tulen!`
   },
   {
     id: 1301,
-    siri: "Kisah-02",
+    siri: "Benar-02",
     no: 2,
     topik: "Kenapa Emas",
     tajuk: "Syiling Emas Pertama Raja Croesus 550 SM & Mata Wang Sebenar Manusia",
@@ -35898,7 +35898,7 @@ Peganglah aset yang telah teruji selama ribuan tahun kerana nilai emas kekal Aba
   },
   {
     id: 1302,
-    siri: "Kisah-02",
+    siri: "Benar-02",
     no: 3,
     topik: "Kenapa Emas",
     tajuk: "Krisis 'Bail-In' Bank Cyprus 2013 & Risiko Simpanan Dalam Sistem",
@@ -35929,7 +35929,7 @@ Miliki emas fizikal hari ini sebagai pelindung kekayaan peribadi yang Mutlak!`
   },
   {
     id: 1303,
-    siri: "Kisah-02",
+    siri: "Benar-02",
     no: 4,
     topik: "Strategi Emas",
     tajuk: "Grace Groner Tukar USD 180 Jadi USD 7 Juta & Kuasa Masa Penyimpan Emas",
@@ -35960,7 +35960,7 @@ Biarkan masa bekerja untuk menggandakan nilai harta anda dengan penuh Sabar!`
   },
   {
     id: 1304,
-    siri: "Kisah-02",
+    siri: "Benar-02",
     no: 5,
     topik: "Kenapa Emas",
     tajuk: "Amadeo Giannini Menyelamatkan Emas Dalam Kereta Sayur 1906 & Kuasa Kecairan",
@@ -35989,7 +35989,7 @@ Simpanlah emas fizikal kerana pada waktu genting, ia memberikan kecairan paling 
   },
   {
     id: 1305,
-    siri: "Kisah-02",
+    siri: "Benar-02",
     no: 6,
     topik: "Kenapa Emas",
     tajuk: "Tragedi Sekatan Bank 'Corralito' Argentina 2001 & Kebebasan Harta Sendiri",
@@ -36020,7 +36020,7 @@ Pastikan anda memiliki rizab emas fizikal supaya kewangan keluarga kekal Bebas!`
   },
   {
     id: 1306,
-    siri: "Kisah-02",
+    siri: "Benar-02",
     no: 7,
     topik: "Kewangan Peribadi",
     tajuk: "Pekerja Lehman Brothers Membawa Kotak 2008 & Jaminan Kerjaya Vs Aset",
@@ -36049,7 +36049,7 @@ Jangan tunggu ribut melanda, mulakan tabungan emas anda hari ini demi keselamata
   },
   {
     id: 1307,
-    siri: "Kisah-02",
+    siri: "Benar-02",
     no: 8,
     topik: "Kewangan Peribadi",
     tajuk: "Kafilah 100 Unta Emas Raja Mansa Musa 1324 & Ilmu Mengurus Emas",
@@ -36078,7 +36078,7 @@ Sebelum mengejar keuntungan segera, lengkapkan dada anda dengan simpanan emas ya
   },
   {
     id: 1308,
-    siri: "Kisah-02",
+    siri: "Benar-02",
     no: 9,
     topik: "Kenapa Emas",
     tajuk: "Kabus Maut 'Great Smog of London' 1952 & Bahaya Inflasi Senyap",
@@ -36109,7 +36109,7 @@ Selamatkan tabungan masa depan anda dengan menukarnya kepada emas fizikal yang K
   },
   {
     id: 1309,
-    siri: "Kisah-02",
+    siri: "Benar-02",
     no: 10,
     topik: "Kenapa Emas",
     tajuk: "Gelembung Bunga Tulip Belanda 1637 & Beza Spekulasi Vs Simpan Nilai",
@@ -36140,7 +36140,7 @@ Kembalilah kepada asas kewangan yang selamat dengan menyimpan aset fizikal yang 
   },
   {
     id: 1310,
-    siri: "Kisah-02",
+    siri: "Benar-02",
     no: 11,
     topik: "Public Gold & GAP",
     tajuk: "Sir Isaac Newton Rugi £20,000 Gelembung South Sea 1720 & Rahsia Auto-Debit",
@@ -36169,7 +36169,7 @@ Serahkan disiplin tabungan anda kepada sistem automatik supaya fikiran sentiasa 
   },
   {
     id: 1311,
-    siri: "Kisah-02",
+    siri: "Benar-02",
     no: 12,
     topik: "Keluarga",
     tajuk: "Kebangkitan Mangsa Tsunami Aceh 2004 & Emas Sebagai Modal Bangkit Semula",
@@ -36198,7 +36198,7 @@ Binalah rizab emas keluarga anda dari sekarang sebagai kekuatan untuk terus Bang
   },
   {
     id: 1312,
-    siri: "Kisah-02",
+    siri: "Benar-02",
     no: 13,
     topik: "Kewangan Peribadi",
     tajuk: "Kepingan Emas 'Kim Thanh' Pelarian Laut 1975 & Pasport Kekayaan Dunia",
@@ -36227,7 +36227,7 @@ Simpanlah emas fizikal kerana ia adalah pasport kecemasan kewangan bertaraf Anta
   },
   {
     id: 1313,
-    siri: "Kisah-02",
+    siri: "Benar-02",
     no: 14,
     topik: "Kenapa Emas",
     tajuk: "Pendeposit Lubnan Merayu Simpanan Sendiri 2019–2022 & Analogi Token Dobi",
@@ -36256,7 +36256,7 @@ Lindungi keluarga anda daripada risiko sistemik dengan memegang aset emas yang H
   },
   {
     id: 1314,
-    siri: "Kisah-02",
+    siri: "Benar-02",
     no: 15,
     topik: "Keluarga",
     tajuk: "Warga Emas Menangis Di ATM Greece 2015 & Had Pengeluaran 60 Euro",
@@ -36285,7 +36285,7 @@ Bina ketenangan hari tua anda bermula hari ini dengan mengumpul simpanan emas Fi
   },
   {
     id: 1315,
-    siri: "Kisah-02",
+    siri: "Benar-02",
     no: 16,
     topik: "Kewangan Peribadi",
     tajuk: "James Marshall Menjumpai Emas 1848 Tetapi Mati Miskin & Kunci Ilmu",
@@ -36314,7 +36314,7 @@ Kukuhkan tabungan anda dengan bimbingan mentor dan ilmu kewangan yang Betul!`
   },
   {
     id: 1316,
-    siri: "Kisah-02",
+    siri: "Benar-02",
     no: 17,
     topik: "Kenapa Emas",
     tajuk: "Arahan Eksekutif 6102 Tahun 1933 & Penurunan Nilai Dolar 40 Peratus",
@@ -36343,7 +36343,7 @@ Tukarkan simpanan jangka panjang anda kepada emas kerana nilai wang kertas pasti
   },
   {
     id: 1317,
-    siri: "Kisah-02",
+    siri: "Benar-02",
     no: 18,
     topik: "Public Gold & GAP",
     tajuk: "Persidangan 44 Negara Di Bretton Woods 1944 & Mengapa Dunia Pilih Emas",
@@ -36372,7 +36372,7 @@ Jadilah menteri kewangan yang bijak untuk keluarga anda dengan menjadikan emas s
   },
   {
     id: 1318,
-    siri: "Kisah-02",
+    siri: "Benar-02",
     no: 19,
     topik: "Penipuan & Keselamatan",
     tajuk: "Charles Ponzi & Penipuan Kupon Pos 1920 Vs Prinsip Beli Emas Dapat Emas",
@@ -36401,7 +36401,7 @@ Lindungi titik peluh anda dengan berpegang teguh kepada jual beli emas Fizikal!`
   },
   {
     id: 1319,
-    siri: "Kisah-02",
+    siri: "Benar-02",
     no: 20,
     topik: "Kewangan Peribadi",
     tajuk: "Keruntuhan Enron 2001 & Lesapnya Pencen Pekerja Vs Formula 10% Kekayaan",
@@ -36430,7 +36430,7 @@ Asingkan 10 peratus kekayaan anda kepada emas fizikal hari ini supaya masa depan
   },
   {
     id: 1320,
-    siri: "Kisah-02",
+    siri: "Benar-02",
     no: 21,
     topik: "Strategi Emas",
     tajuk: "5,780 Peti Besi Hanyut Tsunami Jepun 2011 & Integriti Platform Emas",
@@ -36459,7 +36459,7 @@ Pilihlah platform simpanan emas fizikal yang terbukti kukuh, berintegriti, dan T
   },
   {
     id: 1321,
-    siri: "Kisah-02",
+    siri: "Benar-02",
     no: 22,
     topik: "Kenapa Emas",
     tajuk: "Penemuan 5 Kilogram Emas 'Staffordshire Hoard' 2009 & Nilai Merentas Alaf",
@@ -36490,7 +36490,7 @@ Simpanlah harta di dalam bentuk logam mulia yang nilainya sentiasa Kekal!`
   },
   {
     id: 1322,
-    siri: "Kisah-02",
+    siri: "Benar-02",
     no: 23,
     topik: "Kenapa Emas",
     tajuk: "Eric Lawes Cari Tukul Hilang Jumpa 14,865 Syiling Rom & Nilai Emas Abadi",
@@ -36521,7 +36521,7 @@ Mulakan tabungan emas fizikal anda sendiri hari ini supaya nilai harta keluarga 
   },
   {
     id: 1323,
-    siri: "Kisah-02",
+    siri: "Benar-02",
     no: 24,
     topik: "Kenapa Emas",
     tajuk: "8 Tin Berkarat Berisi USD 10 Juta Syiling Emas California & Kuasa Simpanan",
@@ -36550,7 +36550,7 @@ Tukarkan lebihan tunai anda kepada emas fizikal supaya nilainya terus bertahan d
   },
   {
     id: 1324,
-    siri: "Kisah-02",
+    siri: "Benar-02",
     no: 25,
     topik: "Kenapa Emas",
     tajuk: "Kapal Karam 'SS Central America' 1857 & Emas Jatuh Tetap Emas",
@@ -36579,7 +36579,7 @@ Kukuhkan tabungan anda kerana walau apa pun badai ekonomi yang melanda, emas tet
   },
   {
     id: 1325,
-    siri: "Kisah-02",
+    siri: "Benar-02",
     no: 26,
     topik: "Public Gold & GAP",
     tajuk: "Operasi Malam Bank Negara Poland Terbangkan 100 Tan Emas 2019 & Hak Fizikal GAP",
@@ -36610,7 +36610,7 @@ Pastikan setiap gram tabungan emas anda boleh dikeluarkan dan dipegang di tangan
   },
   {
     id: 1326,
-    siri: "Kisah-02",
+    siri: "Benar-02",
     no: 27,
     topik: "Public Gold & GAP",
     tajuk: "Kesilapan Warren Buffett Beli Kilang Tekstil 1965 & Kisah Cikgu Syahrul",
@@ -36639,7 +36639,7 @@ Tampal kebocoran poket anda dengan simpanan emas hari ini demi mencapai hidup ya
   },
   {
     id: 1327,
-    siri: "Kisah-02",
+    siri: "Benar-02",
     no: 28,
     topik: "Kewangan Peribadi",
     tajuk: "Walter Thornton Menjual Kereta Mewah USD 100 Tahun 1929 & Bahaya Hutang",
@@ -36668,7 +36668,7 @@ Berhenti mengejar pujian manusia dan mulakan langkah membina kekayaan yang Seben
   },
   {
     id: 1328,
-    siri: "Kisah-02",
+    siri: "Benar-02",
     no: 29,
     topik: "Keluarga",
     tajuk: "Ribut Debu Hitam 'Black Sunday' 1935 & Benteng 1 Kilogram Emas Keluarga",
@@ -36697,7 +36697,7 @@ Mulakan simpanan emas anda ketika gaji masih ada supaya keluarga sentiasa Bersed
   },
   {
     id: 1329,
-    siri: "Kisah-02",
+    siri: "Benar-02",
     no: 30,
     topik: "Zakat & Syariah",
     tajuk: "Uncang Syiling Emas Pompeii 79 Masihi & Legasi Warisan Arwah Tuan Muda",
@@ -36724,7 +36724,7 @@ Binalah simpanan dan legasi emas anda hari ini supaya hidup kita lebih Bermanfaa
   },
   {
     id: 1330,
-    siri: "Kisah-03",
+    siri: "Benar-03",
     no: 1,
     topik: "Zakat & Syariah",
     tajuk: "Wang Kertas 500 Bilion Dinar Nikola Tesla 1993 & Perangkap Simpan Nombor",
@@ -36755,7 +36755,7 @@ Alihkan lebihan simpanan anda kepada emas fizikal kerana kekayaan sebenar terlet
   },
   {
     id: 1331,
-    siri: "Kisah-03",
+    siri: "Benar-03",
     no: 2,
     topik: "Kenapa Emas",
     tajuk: "Kerak Bumi & Emas 3.5 Bilion Tahun Di Pilbara & Unsur Kalis Ciptaan Manusia",
@@ -36784,7 +36784,7 @@ Peganglah emas fizikal sebagai benteng harta kerana keasliannya adalah anugerah 
   },
   {
     id: 1332,
-    siri: "Kisah-03",
+    siri: "Benar-03",
     no: 3,
     topik: "Kenapa Emas",
     tajuk: "Keruntuhan Silicon Valley Bank Dalam 48 Jam 2023 & Risiko Perbankan Moden",
@@ -36813,7 +36813,7 @@ Pastikan anda mempunyai bot penyelamat kekayaan dengan memegang emas fizikal di 
   },
   {
     id: 1333,
-    siri: "Kisah-03",
+    siri: "Benar-03",
     no: 4,
     topik: "Kewangan Peribadi",
     tajuk: "Theodore Johnson, Kerani UPS Kumpul USD 70 Juta & Kuasa Simpanan Paksa",
@@ -36842,7 +36842,7 @@ Bina kekayaan luar biasa daripada gaji biasa dengan mengamalkan teknik simpan pa
   },
   {
     id: 1334,
-    siri: "Kisah-03",
+    siri: "Benar-03",
     no: 5,
     topik: "Kewangan Peribadi",
     tajuk: "Kapal Karam 'RMS Republic' 1909 & Khazanah Syiling Emas Kapal Jutawan",
@@ -36871,7 +36871,7 @@ Mulakan simpanan gram emas anda sekarang kerana itulah pelindung kekayaan yang S
   },
   {
     id: 1335,
-    siri: "Kisah-03",
+    siri: "Benar-03",
     no: 6,
     topik: "Bisnes & Dealer",
     tajuk: "Pembekuan 80% Simpanan Bank 'Plano Collor' Brazil 1990 & Kedaulatan Emas",
@@ -36900,7 +36900,7 @@ Binalah rizab emas fizikal anda sendiri kerana ia adalah aset peribadi yang penu
   },
   {
     id: 1336,
-    siri: "Kisah-03",
+    siri: "Benar-03",
     no: 7,
     topik: "Public Gold & GAP",
     tajuk: "Nick Leeson Runtuhkan Barings Bank 1995 & Prinsip 1 To 1 Tanpa Margin",
@@ -36929,7 +36929,7 @@ Jauhi perangkap spekulasi berhutang dan pilihlah simpanan emas fizikal yang terb
   },
   {
     id: 1337,
-    siri: "Kisah-03",
+    siri: "Benar-03",
     no: 8,
     topik: "Kenapa Emas",
     tajuk: "Topeng Emas 11 Kg Firaun Tutankhamun 1922 & Ketahanan 3,300 Tahun",
@@ -36958,7 +36958,7 @@ Kunci hasil titik peluh anda hari ini di dalam bentuk logam mulia emas Tulen!`
   },
   {
     id: 1338,
-    siri: "Kisah-03",
+    siri: "Benar-03",
     no: 9,
     topik: "Kenapa Emas",
     tajuk: "Pembakaran Plat Wang Kertas 'Assignat' Perancis 1796 & Leburnya Wang Kertas",
@@ -36989,7 +36989,7 @@ Selamatkan nilai tabungan anda daripada terbakar dimakan inflasi dengan menyimpa
   },
   {
     id: 1339,
-    siri: "Kisah-03",
+    siri: "Benar-03",
     no: 10,
     topik: "Kewangan Peribadi",
     tajuk: "John Law & Gelembung Mississippi 1720 Vs Prinsip Jangan Tukar Emas Dengan Kertas",
@@ -37018,7 +37018,7 @@ Jadilah penyimpan yang bijak dengan mengutamakan pemilikan aset emas yang Sebena
   },
   {
     id: 1340,
-    siri: "Kisah-03",
+    siri: "Benar-03",
     no: 11,
     topik: "Strategi Emas",
     tajuk: "Kejatuhan Dana Pemenang Nobel 'LTCM' 1998 & Mudahnya Simpan Emas Fizikal",
@@ -37045,7 +37045,7 @@ Binalah harta keluarga dengan tenang melalui disiplin simpanan emas fizikal yang
   },
   {
     id: 1341,
-    siri: "Kisah-03",
+    siri: "Benar-03",
     no: 12,
     topik: "Kenapa Emas",
     tajuk: "Taufan Katrina 2005 Melumpuhkan Sistem Bank & Kuasa Fizikal Waktu Darurat",
@@ -37074,7 +37074,7 @@ Pastikan sebahagian harta anda disimpan dalam bentuk kepingan emas fizikal yang 
   },
   {
     id: 1342,
-    siri: "Kisah-03",
+    siri: "Benar-03",
     no: 13,
     topik: "Kenapa Emas",
     tajuk: "'Operation Fish' 1940: Britain Hantar Emas Dalam Kotak Ikan & Nilai Sebenar",
@@ -37103,7 +37103,7 @@ Jadikan simpanan emas fizikal sebagai benteng pertahanan kewangan keluarga yang 
   },
   {
     id: 1343,
-    siri: "Kisah-03",
+    siri: "Benar-03",
     no: 14,
     topik: "Strategi Emas",
     tajuk: "Runtuhnya Tiga Bank Terbesar Iceland Dalam 3 Hari 2008 & Formula 3 + 9",
@@ -37132,7 +37132,7 @@ Agihkan harta anda mengikut formula mentor supaya pertahanan kewangan keluarga k
   },
   {
     id: 1344,
-    siri: "Kisah-03",
+    siri: "Benar-03",
     no: 15,
     topik: "Kenapa Emas",
     tajuk: "Pembatalan Wang Kertas 500 & 1,000 Rupee India 2016 & Analogi Token Dobi",
@@ -37161,7 +37161,7 @@ Simpanlah kekayaan jangka panjang di dalam emas fizikal yang nilainya berdiri Se
   },
   {
     id: 1345,
-    siri: "Kisah-03",
+    siri: "Benar-03",
     no: 16,
     topik: "Kewangan Peribadi",
     tajuk: "John Sutter Pemilik Tanah Emas Jatuh Muflis 1852 & Kunci Ilmu Kewangan",
@@ -37192,7 +37192,7 @@ Binalah kekayaan anda di atas tapak yang kukuh dengan menggabungkan simpanan ema
   },
   {
     id: 1346,
-    siri: "Kisah-03",
+    siri: "Benar-03",
     no: 17,
     topik: "Kenapa Emas",
     tajuk: "Pencairan Syiling Denarius Rom Abad Ke-3 & Bagaimana Inflasi Dicipta",
@@ -37221,7 +37221,7 @@ Lindungi nilai kerja keras anda dengan menyimpan emas fizikal yang dijamin Tulen
   },
   {
     id: 1347,
-    siri: "Kisah-03",
+    siri: "Benar-03",
     no: 18,
     topik: "Keluarga",
     tajuk: "Kubu Kebal Fort Knox 1937 & Membina Rizab Fort Knox Keluarga Sendiri",
@@ -37250,7 +37250,7 @@ Mulakan tabungan satu gram satu bulan hari ini demi membina kubu pertahanan Kelu
   },
   {
     id: 1348,
-    siri: "Kisah-03",
+    siri: "Benar-03",
     no: 19,
     topik: "Penipuan & Keselamatan",
     tajuk: "Bernie Madoff & Skim Ponzi USD 64.8 Bilion 2008 Vs Emas Fizikal Di Tangan",
@@ -37279,7 +37279,7 @@ Pastikan setiap sen tabungan emas anda bersandarkan kepada pemilikan emas Fizika
   },
   {
     id: 1349,
-    siri: "Kisah-03",
+    siri: "Benar-03",
     no: 20,
     topik: "Kenapa Emas",
     tajuk: "Pengeluaran Panik USD 16.7 Bilion Bank WaMu 2008 & Sedia Payung Sebelum Hujan",
@@ -37310,7 +37310,7 @@ Bertindaklah dengan bijak hari ini kerana perlindungan terbaik sentiasa bermula 
   },
   {
     id: 1350,
-    siri: "Kisah-03",
+    siri: "Benar-03",
     no: 21,
     topik: "Kenapa Emas",
     tajuk: "Tiga Beradik Penggali Tanah Liat Jumpa Emas Panagyurishte 1949 & Nilai Kekal",
@@ -37339,7 +37339,7 @@ Simpanlah sebahagian pendapatan anda di dalam bentuk emas tulen yang kekal Mulia
   },
   {
     id: 1351,
-    siri: "Kisah-03",
+    siri: "Benar-03",
     no: 22,
     topik: "Kenapa Emas",
     tajuk: "20,000 Artifak Emas 'Tillya Tepe' Disorok Dalam Bilik Kebal Kabul & Perisai Krisis",
@@ -37368,7 +37368,7 @@ Binalah rizab emas keluarga anda dari hari ini supaya dalam apa jua keadaan kita
   },
   {
     id: 1352,
-    siri: "Kisah-03",
+    siri: "Benar-03",
     no: 23,
     topik: "Zakat & Syariah",
     tajuk: "2,000 Syiling Dinar Fatimiyyah Di Dasar Laut Caesarea 2015 & Kuasa Dinar",
@@ -37397,7 +37397,7 @@ Jadikan tabungan Dinar emas sebagai instrumen simpanan keluarga yang paling Ungg
   },
   {
     id: 1353,
-    siri: "Kisah-03",
+    siri: "Benar-03",
     no: 24,
     topik: "Zakat & Syariah",
     tajuk: "80 Syiling Emas 'Hackney Hoard' Dalam Balang Kaca 2007 & Warisan Keluarga",
@@ -37424,7 +37424,7 @@ Binalah tabungan emas fizikal hari ini sebagai bekalan berharga buat generasi Ke
   },
   {
     id: 1354,
-    siri: "Kisah-03",
+    siri: "Benar-03",
     no: 25,
     topik: "Kenapa Emas",
     tajuk: "431 Jongkong Emas Kapal Perang HMS Edinburgh 1981 & Nilai Emas Di Laut Beku",
@@ -37451,7 +37451,7 @@ Pastikan anda menyimpan emas fizikal kerana di mana sahaja ia berada, ia kekal B
   },
   {
     id: 1355,
-    siri: "Kisah-03",
+    siri: "Benar-03",
     no: 26,
     topik: "Kenapa Emas",
     tajuk: "Bank Pusat Hungary Gandakan Rizab Emas Ke 110 Tan & Pengajaran Sejarah",
@@ -37478,7 +37478,7 @@ Ikut langkah bijak institusi kewangan dunia dengan menambah tabungan emas Fizika
   },
   {
     id: 1356,
-    siri: "Kisah-03",
+    siri: "Benar-03",
     no: 27,
     topik: "Strategi Emas",
     tajuk: "Anne Scheiber Tukar USD 5,000 Jadi USD 22 Juta & Konsistensi Kura-Kura",
@@ -37507,7 +37507,7 @@ Kalahkan inflasi dan bina kebebasan kewangan masa depan melalui kuasa Disiplin!`
   },
   {
     id: 1357,
-    siri: "Kisah-03",
+    siri: "Benar-03",
     no: 28,
     topik: "Strategi Emas",
     tajuk: "Tragedi Spekulator Saham Jesse Livermore 1940 & Ketenangan Penyimpan Emas",
@@ -37538,7 +37538,7 @@ Pilihlah jalan Penyimpan Emas fizikal supaya tidur malam anda sentiasa Lena dan 
   },
   {
     id: 1358,
-    siri: "Kisah-03",
+    siri: "Benar-03",
     no: 29,
     topik: "Keluarga",
     tajuk: "Letusan Gunung Tambora & 'Tahun Tanpa Musim Panas' 1816 Vs Benteng 1 Kg Emas",
@@ -37567,7 +37567,7 @@ Lengkapkan keluarga anda dengan tabungan emas fizikal supaya benteng hidup senti
   },
   {
     id: 1359,
-    siri: "Kisah-03",
+    siri: "Benar-03",
     no: 30,
     topik: "Strategi Emas",
     tajuk: "8,600 Artifak 'Cuerdale Hoard' Sungai Ribble 1840 & Tukar Emas Jadi Aset",
@@ -37596,7 +37596,7 @@ Mulakan tabungan emas anda hari ini sebagai jambatan membina empayar harta yang 
   },
   {
     id: 1360,
-    siri: "Kisah-04",
+    siri: "Benar-04",
     no: 1,
     topik: "Kenapa Emas",
     tajuk: "Wang Kertas 100 Bilion Drachma Greece 1944 & Kuasa Beli Yang Cair",
@@ -37623,7 +37623,7 @@ Selamatkan kuasa beli tabungan jangka panjang anda hari ini dengan menukarkannya
   },
   {
     id: 1361,
-    siri: "Kisah-04",
+    siri: "Benar-04",
     no: 2,
     topik: "Kenapa Emas",
     tajuk: "Raycho Marinov Jumpa Emas Tertua Dunia 6,600 Tahun Di Varna & Nilai Sejagat",
@@ -37652,7 +37652,7 @@ Binalah tabungan keluarga anda dengan aset fizikal yang terbukti bertahan merent
   },
   {
     id: 1362,
-    siri: "Kisah-04",
+    siri: "Benar-04",
     no: 3,
     topik: "Kewangan Peribadi",
     tajuk: "Kejatuhan 'Penn Square Bank' Di Pusat Beli-Belah 1982 & Bahaya Spekulasi",
@@ -37681,7 +37681,7 @@ Kawal keselamatan harta keluarga anda dengan memegang aset emas di tangan Sendir
   },
   {
     id: 1363,
-    siri: "Kisah-04",
+    siri: "Benar-04",
     no: 4,
     topik: "Kewangan Peribadi",
     tajuk: "Genesio Morlacci, Tukang Cuci Tinggalkan USD 2.3 Juta & Ubat Penyakit Boros",
@@ -37712,7 +37712,7 @@ Kuasai tabiat menabung emas sedikit demi sedikit kerana disiplin itulah yang men
   },
   {
     id: 1364,
-    siri: "Kisah-04",
+    siri: "Benar-04",
     no: 5,
     topik: "Kenapa Emas",
     tajuk: "Penyelam Angkat 3,186 Jongkong Emas 'RMS Laurentic' 1917 & Nilai Mutlak",
@@ -37741,7 +37741,7 @@ Kumpullah emas fizikal secara konsisten kerana itulah ukuran kekayaan yang Sejat
   },
   {
     id: 1365,
-    siri: "Kisah-04",
+    siri: "Benar-04",
     no: 6,
     topik: "Kenapa Emas",
     tajuk: "Cuti Bank Mengejut Krisis Uruguay 2002 & Risiko Jangkitan Sistem Kewangan",
@@ -37770,7 +37770,7 @@ Pastikan keluarga anda mempunyai rizab emas fizikal supaya harta titik peluh kek
   },
   {
     id: 1366,
-    siri: "Kisah-04",
+    siri: "Benar-04",
     no: 7,
     topik: "Keluarga",
     tajuk: "Tragedi 'Black Friday' 1866 Bank Overend Gurney & Analogi Kapal Titanic",
@@ -37799,7 +37799,7 @@ Binalah rizab emas fizikal anda sedikit demi sedikit supaya kedudukan kewangan k
   },
   {
     id: 1367,
-    siri: "Kisah-04",
+    siri: "Benar-04",
     no: 8,
     topik: "Kenapa Emas",
     tajuk: "Heinrich Schliemann & Khazanah Emas Raja Priam Di Kota Troy 1873",
@@ -37828,7 +37828,7 @@ Tukarkan sebahagian simpanan tunai anda kepada emas fizikal kerana nilainya dija
   },
   {
     id: 1368,
-    siri: "Kisah-04",
+    siri: "Benar-04",
     no: 9,
     topik: "Kenapa Emas",
     tajuk: "Wang Kertas 'Continental' Amerika 1779 & Pepatah 'Tak Bernilai Satu Sen'",
@@ -37857,7 +37857,7 @@ Bentengi kuasa beli keluarga anda hari ini dengan menyimpan logam mulia emas Tul
   },
   {
     id: 1369,
-    siri: "Kisah-04",
+    siri: "Benar-04",
     no: 10,
     topik: "Penipuan & Keselamatan",
     tajuk: "Skim Koloni Darien 1698 Yang Memufliskan Scotland & Pengurusan Risiko Harta",
@@ -37884,7 +37884,7 @@ Utamakan perlindungan modal keluarga anda dengan menyimpan emas fizikal yang pas
   },
   {
     id: 1370,
-    siri: "Kisah-04",
+    siri: "Benar-04",
     no: 11,
     topik: "Kenapa Emas",
     tajuk: "Kerugian USD 6 Bilion Dana Amaranth Dalam Seminggu 2006 & Bahaya Spekulasi",
@@ -37915,7 +37915,7 @@ Jadikan emas fizikal sebagai tabungan masa depan supaya emosi dan kewangan anda 
   },
   {
     id: 1371,
-    siri: "Kisah-04",
+    siri: "Benar-04",
     no: 12,
     topik: "Keluarga",
     tajuk: "Ribut Ais Amerika Utara 1998 Matikan Elektrik Berminggu-Minggu & Aset Fizikal",
@@ -37944,7 +37944,7 @@ Kukuhkan pertahanan luar jangka keluarga anda hari ini dengan menyimpan emas Fiz
   },
   {
     id: 1372,
-    siri: "Kisah-04",
+    siri: "Benar-04",
     no: 13,
     topik: "Kenapa Emas",
     tajuk: "Pelarian Rahsia 80 Tan Emas Bank Negara Poland 1939 & Kuasa Bangkit Semula",
@@ -37973,7 +37973,7 @@ Binalah rizab emas keluarga anda dari sekarang supaya walau apa pun ujian mendat
   },
   {
     id: 1373,
-    siri: "Kisah-04",
+    siri: "Benar-04",
     no: 14,
     topik: "Strategi Emas",
     tajuk: "Krisis Gelembung Hartanah & Perbankan Sweden 1992 Vs Formula 3 + 9 Bulan Gaji",
@@ -38002,7 +38002,7 @@ Susun benteng kewangan anda mengikut formula mentor supaya kuasa beli keluarga k
   },
   {
     id: 1374,
-    siri: "Kisah-04",
+    siri: "Benar-04",
     no: 15,
     topik: "Kenapa Emas",
     tajuk: "Pembatalan Wang Kertas 25, 35 & 75 Kyat Myanmar 1987 & Analogi Token Dobi",
@@ -38031,7 +38031,7 @@ Lindungi masa depan anak-anak anda daripada risiko luar jangka dengan menyimpan 
   },
   {
     id: 1375,
-    siri: "Kisah-04",
+    siri: "Benar-04",
     no: 16,
     topik: "Strategi Emas",
     tajuk: "Henry Comstock Jual Lombong Ratusan Juta Dengan Harga Murah 1859 & Ilmu Emas",
@@ -38060,7 +38060,7 @@ Simpanlah gram emas anda dengan penuh ilmu sehingga tercapai segala Matlamat!`
   },
   {
     id: 1376,
-    siri: "Kisah-04",
+    siri: "Benar-04",
     no: 17,
     topik: "Kenapa Emas",
     tajuk: "Raja Henry VIII 'Old Coppernose' 1544 & Pencairan Nilai Mata Wang",
@@ -38087,7 +38087,7 @@ Lindungi harta anda daripada pencairan nilai dengan menyimpan emas 999.9 yang di
   },
   {
     id: 1377,
-    siri: "Kisah-04",
+    siri: "Benar-04",
     no: 18,
     topik: "Public Gold & GAP",
     tajuk: "Bilik Kebal 80 Kaki Bawah Tanah New York Fed & Mengapa Dunia Simpan Emas",
@@ -38114,7 +38114,7 @@ Ikut jejak langkah bijak institusi dunia dengan membina tabungan emas Fizikal!`
   },
   {
     id: 1378,
-    siri: "Kisah-04",
+    siri: "Benar-04",
     no: 19,
     topik: "Penipuan & Keselamatan",
     tajuk: "Skandal Lombong Emas Palsu 'Bre-X' 1997 & Beza Saham Kertas Vs Emas Tangan",
@@ -38145,7 +38145,7 @@ Pastikan keselamatan harta anda dengan menyimpan emas tulen yang boleh dipegang 
   },
   {
     id: 1379,
-    siri: "Kisah-04",
+    siri: "Benar-04",
     no: 20,
     topik: "Keluarga",
     tajuk: "Kejatuhan Bank Gergasi 'Continental Illinois' 1984 & Risiko Terlalu Besar",
@@ -38174,7 +38174,7 @@ Binalah dana penyelamat keluarga anda hari ini melalui simpanan emas fizikal Sen
   },
   {
     id: 1380,
-    siri: "Kisah-04",
+    siri: "Benar-04",
     no: 21,
     topik: "Kenapa Emas",
     tajuk: "Jengkaut Parkir Terjumpa 2,518 Syiling Emas Rom 'Trier Hoard' 1993",
@@ -38203,7 +38203,7 @@ Kunci sebahagian pendapatan anda di dalam bentuk emas fizikal supaya nilainya te
   },
   {
     id: 1381,
-    siri: "Kisah-04",
+    siri: "Benar-04",
     no: 22,
     topik: "Kenapa Emas",
     tajuk: "Basil Brown & Kapal Makam Emas 'Sutton Hoo' 1939 Vs Kayu Yang Reput",
@@ -38232,7 +38232,7 @@ Lindungi kuasa beli anda dengan menyimpan logam emas yang kekal Sempurna!`
   },
   {
     id: 1382,
-    siri: "Kisah-04",
+    siri: "Benar-04",
     no: 23,
     topik: "Kenapa Emas",
     tajuk: "Karamnya 11 Kapal '1715 Treasure Fleet' & Syiling Emas Di Pantai Florida",
@@ -38259,7 +38259,7 @@ Tak perlu tunggu jumpa di pantai, mulakan tabungan emas anda di GAP hari ini ker
   },
   {
     id: 1383,
-    siri: "Kisah-04",
+    siri: "Benar-04",
     no: 24,
     topik: "Kenapa Emas",
     tajuk: "700 Syiling Emas Perang Saudara Di Ladang Jagung Kentucky 2023 & Dana Darurat",
@@ -38288,7 +38288,7 @@ Mulakan langkah pertama hari ini demi membina perisai masa depan Keluarga!`
   },
   {
     id: 1384,
-    siri: "Kisah-04",
+    siri: "Benar-04",
     no: 25,
     topik: "Kenapa Emas",
     tajuk: "Rekod Angkat 109 Tan Logam Mulia Kapal 'SS Gairsoppa' Sedalam 4,700 Meter",
@@ -38317,7 +38317,7 @@ Simpanlah sebahagian harta anda di dalam emas fizikal yang mempunyai nilai Intri
   },
   {
     id: 1385,
-    siri: "Kisah-04",
+    siri: "Benar-04",
     no: 26,
     topik: "Public Gold & GAP",
     tajuk: "Bank Pusat Singapura (MAS) Borong 44.6 Tan Emas 2023 & Isyarat Jiran Kita",
@@ -38346,7 +38346,7 @@ Jangan tunggu harga makin tinggi, mulakan tabungan emas fizikal anda Sekarang!`
   },
   {
     id: 1386,
-    siri: "Kisah-04",
+    siri: "Benar-04",
     no: 27,
     topik: "Bisnes & Dealer",
     tajuk: "Gladys Holm, Setiausaha Bergaji USD 15,000 Derma USD 18 Juta & Tiru Mentor",
@@ -38377,7 +38377,7 @@ Ikutlah acuan simpanan emas bersama bimbingan mentor yang sudah Terbukti!`
   },
   {
     id: 1387,
-    siri: "Kisah-04",
+    siri: "Benar-04",
     no: 28,
     topik: "Kewangan Peribadi",
     tajuk: "Eike Batista Hilang USD 30 Bilion Dalam 2 Tahun & Pentingnya Life Boat Emas",
@@ -38406,7 +38406,7 @@ Kunci sebahagian keuntungan dan gaji anda hari ini di dalam bentuk emas Fizikal!
   },
   {
     id: 1388,
-    siri: "Kisah-04",
+    siri: "Benar-04",
     no: 29,
     topik: "Keluarga",
     tajuk: "Kebuluran Besar Eropah 1315–1317 Akibat Hujan Tanpa Henti & Benteng 1 Kg Emas",
@@ -38435,7 +38435,7 @@ Mulakan tabungan emas anda ketika waktu senang demi keselamatan masa depan Kelua
   },
   {
     id: 1389,
-    siri: "Kisah-04",
+    siri: "Benar-04",
     no: 30,
     topik: "Kenapa Emas",
     tajuk: "Cawan Emas Kemek 'Ringlemere Cup' 2001 Bernilai RM1.8 Juta & Jaminan Buyback",
@@ -38464,7 +38464,7 @@ Simpanlah emas fizikal dengan tenang kerana walau apa pun bentuknya, nilainya te
   },
   {
     id: 1390,
-    siri: "Kisah-05",
+    siri: "Benar-05",
     no: 1,
     topik: "Kenapa Emas",
     tajuk: "Pekerja Shanghai Menggalas Berikat-Ikat Wang Kertas Beli Beras 1948",
@@ -38493,7 +38493,7 @@ Pastikan setiap gram tabungan anda disandarkan terus kepada pemilikan emas fizik
   },
   {
     id: 1391,
-    siri: "Kisah-05",
+    siri: "Benar-05",
     no: 2,
     topik: "Kenapa Emas",
     tajuk: "Pemandu Traktor Ivan Dimitrov Jumpa 165 Bekas 'Rogozen Treasure' 1985",
@@ -38524,7 +38524,7 @@ Binalah tabungan keluarga anda hari ini di dalam bentuk aset fizikal yang Kekal!
   },
   {
     id: 1392,
-    siri: "Kisah-05",
+    siri: "Benar-05",
     no: 3,
     topik: "Strategi Emas",
     tajuk: "Serbuan Cawangan Bronx 'Bank of the United States' 1930 & Bahaya Nama Gah",
@@ -38551,7 +38551,7 @@ Mulakan tabungan emas fizikal anda hari ini supaya keselamatan harta berada di t
   },
   {
     id: 1393,
-    siri: "Kisah-05",
+    siri: "Benar-05",
     no: 4,
     topik: "Kewangan Peribadi",
     tajuk: "Curt Degerman 'Tin-Can Curt' Simpan 124 Jongkong Emas & Disiplin Menabung",
@@ -38580,7 +38580,7 @@ Mulakan simpanan gram kecil anda hari ini kerana sikit-sikit lama-lama pasti jad
   },
   {
     id: 1394,
-    siri: "Kisah-05",
+    siri: "Benar-05",
     no: 5,
     topik: "Kenapa Emas",
     tajuk: "Kapal Karam 'San Jose' 1708 & 11 Juta Syiling Emas Bernilai USD 17 Bilion",
@@ -38607,7 +38607,7 @@ Kunci hasil titik peluh anda di dalam emas fizikal hari ini kerana nilainya keka
   },
   {
     id: 1395,
-    siri: "Kisah-05",
+    siri: "Benar-05",
     no: 6,
     topik: "Kenapa Emas",
     tajuk: "Krisis Kekurangan Tunai 'Naira Redesign' Nigeria 2023 & Analogi Token Dobi",
@@ -38634,7 +38634,7 @@ Asingkan sebahagian harta anda ke dalam bentuk emas fizikal supaya kuasa beli ke
   },
   {
     id: 1396,
-    siri: "Kisah-05",
+    siri: "Benar-05",
     no: 7,
     topik: "Kenapa Emas",
     tajuk: "Kejatuhan Bank 'Jay Cooke' Panik 1873 & Analogi Kapal Titanic",
@@ -38661,7 +38661,7 @@ Binalah bot penyelamat harta anda hari ini melalui tabungan konsisten emas Fizik
   },
   {
     id: 1397,
-    siri: "Kisah-05",
+    siri: "Benar-05",
     no: 8,
     topik: "Kenapa Emas",
     tajuk: "Sir Leonard Woolley & Mahkota Emas Ratu Puabi Di Makam Ur 4,500 Tahun",
@@ -38690,7 +38690,7 @@ Peganglah aset yang telah teruji sejak awal tamadun manusia iaitu emas Tulen!`
   },
   {
     id: 1398,
-    siri: "Kisah-05",
+    siri: "Benar-05",
     no: 9,
     topik: "Kenapa Emas",
     tajuk: "Wang Kertas Pertama Dunia 'Jiaozi' Dinasti Song 1023 & Nasib Semua Kertas",
@@ -38719,7 +38719,7 @@ Tukarkan resit kertas lebihan anda kepada aset sebenar iaitu emas Fizikal!`
   },
   {
     id: 1399,
-    siri: "Kisah-05",
+    siri: "Benar-05",
     no: 10,
     topik: "Keluarga",
     tajuk: "George Hudson & Gelembung 'Railway Mania' 1846 Vs Simpanan Emas Konsisten",
@@ -38748,7 +38748,7 @@ Kekalkan disiplin menabung emas fizikal kerana nilainya jauh lebih selamat dan S
   },
   {
     id: 1400,
-    siri: "Kisah-05",
+    siri: "Benar-05",
     no: 11,
     topik: "Kewangan Peribadi",
     tajuk: "Jerome Kerviel & Kerugian Spekulasi EUR 4.9 Bilion Societe Generale 2008",
@@ -38775,7 +38775,7 @@ Elakkan diri daripada risiko spekulasi berhutang dan simpanlah emas fizikal yang
   },
   {
     id: 1401,
-    siri: "Kisah-05",
+    siri: "Benar-05",
     no: 12,
     topik: "Kewangan Peribadi",
     tajuk: "Gelap Gelita 'Northeast Blackout' 55 Juta Penduduk 2003 & Kuasa Fizikal",
@@ -38802,7 +38802,7 @@ Pastikan keluarga anda mempunyai rizab kecemasan fizikal yang sentiasa sedia di 
   },
   {
     id: 1402,
-    siri: "Kisah-05",
+    siri: "Benar-05",
     no: 13,
     topik: "Kenapa Emas",
     tajuk: "Pelarian 2,500 Tan Emas 'Banque de France' Ke Dakar 1940 & Nilai Sebenar",
@@ -38831,7 +38831,7 @@ Jadikan emas fizikal sebagai aset perlindungan jangka panjang keluarga yang Utam
   },
   {
     id: 1403,
-    siri: "Kisah-05",
+    siri: "Benar-05",
     no: 14,
     topik: "Kenapa Emas",
     tajuk: "Krisis 'Savings & Loan' Lincoln Savings 1989 & Bahaya Satu Bakul Kertas",
@@ -38860,7 +38860,7 @@ Lindungi ketenangan usia emas anda dengan menyimpan aset emas Fizikal!`
   },
   {
     id: 1404,
-    siri: "Kisah-05",
+    siri: "Benar-05",
     no: 15,
     topik: "Kenapa Emas",
     tajuk: "Pembatalan Wang Kertas 50 Cedi Ghana 1982 & Analogi Token Mesin Dobi",
@@ -38887,7 +38887,7 @@ Peganglah emas fizikal kerana kuasanya diiktiraf tanpa syarat di seluruh Dunia!`
   },
   {
     id: 1405,
-    siri: "Kisah-05",
+    siri: "Benar-05",
     no: 16,
     topik: "Kewangan Peribadi",
     tajuk: "Penemuan Emas 'Klondike Gold Rush' 1896 & Nasib Peneroka Tanpa Ilmu",
@@ -38916,7 +38916,7 @@ Mulakan simpanan emas anda bersama rangkaian G100 Network yang sentiasa mengutam
   },
   {
     id: 1406,
-    siri: "Kisah-05",
+    siri: "Benar-05",
     no: 17,
     topik: "Kenapa Emas",
     tajuk: "'Revolusi Harga' Abad Ke-16 & Mengapa Simpanan Tunai Kalah Dengan Inflasi",
@@ -38945,7 +38945,7 @@ Selamatkan kuasa beli gaji anda hari ini dengan menukarkannya kepada emas dan As
   },
   {
     id: 1407,
-    siri: "Kisah-05",
+    siri: "Benar-05",
     no: 18,
     topik: "Kenapa Emas",
     tajuk: "Bilik Kebal Emas 1,040 Tan Di Bawah Gunung Alps Switzerland & Rahsia Kestabilan",
@@ -38974,7 +38974,7 @@ Mulakan simpanan 1 gram 1 bulan di Akaun GAP hari ini supaya kewangan keluarga b
   },
   {
     id: 1408,
-    siri: "Kisah-05",
+    siri: "Benar-05",
     no: 19,
     topik: "Kewangan Peribadi",
     tajuk: "Penipuan Negara Khayalan 'Poyais' 1822 Oleh Gregor MacGregor & Bahaya Kertas",
@@ -39003,7 +39003,7 @@ Lindungi harta anda daripada penipuan kertas dengan hanya menyimpan emas fizikal
   },
   {
     id: 1409,
-    siri: "Kisah-05",
+    siri: "Benar-05",
     no: 20,
     topik: "Keluarga",
     tajuk: "Serbuan Pendeposit & Tumbangnya 'IndyMac Bank' Julai 2008 Vs Life Boat Emas",
@@ -39032,7 +39032,7 @@ Mulakan tabungan 1 gram 1 bulan hari ini supaya keluarga anda sentiasa Bersedia!
   },
   {
     id: 1410,
-    siri: "Kisah-05",
+    siri: "Benar-05",
     no: 21,
     topik: "Kenapa Emas",
     tajuk: "Pekerja Roboh Bangunan Lama Jumpa Mahkota Emas 'Sroda Treasure' 1985",
@@ -39059,7 +39059,7 @@ Simpanlah emas fizikal hari ini supaya nilai harta keluarga anda sentiasa Terpel
   },
   {
     id: 1411,
-    siri: "Kisah-05",
+    siri: "Benar-05",
     no: 22,
     topik: "Public Gold & GAP",
     tajuk: "Petani Kebun Anggur Jumpa 12.5 Kg Emas 'Valchitran Treasure' & Jongkong TRX",
@@ -39090,7 +39090,7 @@ Mulakan tabungan emas anda hari ini sehingga kepingan fizikal itu berada di Tang
   },
   {
     id: 1412,
-    siri: "Kisah-05",
+    siri: "Benar-05",
     no: 23,
     topik: "Penipuan & Keselamatan",
     tajuk: "Kapal Karam Dinasti Tang Di Pulau Belitung 1998 & Cawan Emas Seribu Tahun",
@@ -39119,7 +39119,7 @@ Tukarkan sebahagian tabungan anda kepada kepingan emas fizikal yang kekal Mulia!
   },
   {
     id: 1413,
-    siri: "Kisah-05",
+    siri: "Benar-05",
     no: 24,
     topik: "Keluarga",
     tajuk: "Dua Remaja Gali Bilik Bawah Tanah Jumpa 3,558 Syiling Emas 'Baltimore Hoard' 1934",
@@ -39148,7 +39148,7 @@ Susun rekod simpanan emas anda dengan teratur hari ini demi masa depan Waris!`
   },
   {
     id: 1414,
-    siri: "Kisah-05",
+    siri: "Benar-05",
     no: 25,
     topik: "Kenapa Emas",
     tajuk: "Kapal Karam 'SS Republic' 1865 & 51,000 Syiling Emas Vs Kertas Konfederasi",
@@ -39175,7 +39175,7 @@ Binalah benteng harta keluarga anda hari ini di atas kekuatan emas Fizikal!`
   },
   {
     id: 1415,
-    siri: "Kisah-05",
+    siri: "Benar-05",
     no: 26,
     topik: "Kenapa Emas",
     tajuk: "Bank Pusat Turkiye (CBRT) Muncul Pembeli Emas Terbesar Dunia 2022–2024",
@@ -39202,7 +39202,7 @@ Mulakan tabungan satu gram satu bulan hari ini sebagai perisai kalis Inflasi!`
   },
   {
     id: 1416,
-    siri: "Kisah-05",
+    siri: "Benar-05",
     no: 27,
     topik: "Bisnes & Dealer",
     tajuk: "Geoffrey Holt, Penjaga Taman Treler Tinggalkan USD 3.8 Juta 2023 & Gaya G100",
@@ -39229,7 +39229,7 @@ Binalah kekayaan bersih anda secara senyap hari ini demi menikmati hidup yang Te
   },
   {
     id: 1417,
-    siri: "Kisah-05",
+    siri: "Benar-05",
     no: 28,
     topik: "Kewangan Peribadi",
     tajuk: "Tragedi Bilionair Jerman Adolf Merckle 2008 & Bahaya Berjudi Spekulasi Harga",
@@ -39258,7 +39258,7 @@ Pilihlah jalan simpanan emas fizikal tanpa hutang supaya jiwa dan keluarga kekal
   },
   {
     id: 1418,
-    siri: "Kisah-05",
+    siri: "Benar-05",
     no: 29,
     topik: "Kenapa Emas",
     tajuk: "Krisis Kebuluran Besar 1770 & 1845 Apabila Harga Makanan Melambung Vs Emas",
@@ -39287,7 +39287,7 @@ Binalah benteng pertahanan emas anda sekarang demi melindungi nyawa dan maruah K
   },
   {
     id: 1419,
-    siri: "Kisah-05",
+    siri: "Benar-05",
     no: 30,
     topik: "Public Gold & GAP",
     tajuk: "Baju Bahu Emas Padu 'Mold Gold Cape' 1833 Yang Kemek Di Bawah Batu 3,700 Tahun",
@@ -39314,7 +39314,7 @@ Simpanlah emas fizikal bersama Public Gold hari ini kerana nilai dan kecairannya
   },
   {
     id: 1420,
-    siri: "Kisah-06",
+    siri: "Benar-06",
     no: 1,
     topik: "Kenapa Emas",
     tajuk: "Pertukaran 1 Trilion Mark Kepada 1 Rentenmark 1923 & Padamnya 12 Sifar",
@@ -39345,7 +39345,7 @@ Selamatkan nilai titik peluh anda hari ini dengan fokus mengumpul jumlah Gram!`
   },
   {
     id: 1421,
-    siri: "Kisah-06",
+    siri: "Benar-06",
     no: 2,
     topik: "Kenapa Emas",
     tajuk: "Muzahim Mahmoud & 613 Keping Emas Makam Permaisuri Nimrud 1989–2003",
@@ -39372,7 +39372,7 @@ Simpanlah sebahagian harta keluarga anda di dalam emas fizikal kerana nilainya k
   },
   {
     id: 1422,
-    siri: "Kisah-06",
+    siri: "Benar-06",
     no: 3,
     topik: "Kenapa Emas",
     tajuk: "Serbuan 'Knickerbocker Trust' Panik 1907 & Bahaya Tunggu Saat Akhir",
@@ -39401,7 +39401,7 @@ Binalah benteng emas fizikal keluarga anda hari ini kerana perlindungan terbaik 
   },
   {
     id: 1423,
-    siri: "Kisah-06",
+    siri: "Benar-06",
     no: 4,
     topik: "Kewangan Peribadi",
     tajuk: "Leonard Gigowski, Pemilik Kedai Runcit Kereta Lama Derma USD 13 Juta",
@@ -39428,7 +39428,7 @@ Berhenti membazir pada kemewahan yang susut nilai dan binalah tabungan emas yang
   },
   {
     id: 1424,
-    siri: "Kisah-06",
+    siri: "Benar-06",
     no: 5,
     topik: "Kenapa Emas",
     tajuk: "Kapal Karam 'HMS Lutine' 1799 & Loceng Emas Di Ibu Pejabat Lloyd's London",
@@ -39453,7 +39453,7 @@ Binalah rizab emas anda daripada satu gram pertama hari ini sebagai pelindung ke
   },
   {
     id: 1425,
-    siri: "Kisah-06",
+    siri: "Benar-06",
     no: 6,
     topik: "Kenapa Emas",
     tajuk: "Kejatuhan 'Reserve Primary Fund' 2008 Apabila Dana Tunai Jatuh Bawah Nilai",
@@ -39482,7 +39482,7 @@ Pastikan sebahagian harta anda disimpan di dalam emas fizikal yang nilainya berd
   },
   {
     id: 1426,
-    siri: "Kisah-06",
+    siri: "Benar-06",
     no: 7,
     topik: "Bisnes & Dealer",
     tajuk: "Keruntuhan Bank Antarabangsa 'BCCI' Di 78 Negara 1991 & Risiko Akaun Beku",
@@ -39509,7 +39509,7 @@ Asingkan sebahagian kekayaan kepada emas fizikal supaya akses harta keluarga kek
   },
   {
     id: 1427,
-    siri: "Kisah-06",
+    siri: "Benar-06",
     no: 8,
     topik: "Kenapa Emas",
     tajuk: "Topeng Emas 'Agamemnon' 3,500 Tahun Di Mycenae & Mona Lisa Zaman Purba",
@@ -39540,7 +39540,7 @@ Simpanlah sebahagian rezeki anda di dalam bentuk emas fizikal yang nilainya keka
   },
   {
     id: 1428,
-    siri: "Kisah-06",
+    siri: "Benar-06",
     no: 9,
     topik: "Kenapa Emas",
     tajuk: "Wang Kertas Kulit Pokok 'Chao' Kublai Khan & Kagumnya Marco Polo Sebelum Runtuh",
@@ -39567,7 +39567,7 @@ Lindungi tabungan jangka panjang keluarga anda dengan memegang emas fizikal yang
   },
   {
     id: 1429,
-    siri: "Kisah-06",
+    siri: "Benar-06",
     no: 10,
     topik: "Strategi Emas",
     tajuk: "Pecahnya Gelembung Saham 'Dot-Com' Mac 2000 & Perangkap Trend Semasa",
@@ -39596,7 +39596,7 @@ Tetapkan pendirian anda dengan membina tabungan emas fizikal yang sentiasa Kukuh
   },
   {
     id: 1430,
-    siri: "Kisah-06",
+    siri: "Benar-06",
     no: 11,
     topik: "Keluarga",
     tajuk: "Yasuo Hamanaka & Skandal Spekulasi Tembaga USD 2.6 Bilion Sumitomo 1996",
@@ -39625,7 +39625,7 @@ Pastikan keselamatan tabungan keluarga anda dengan hanya membeli dan memegang em
   },
   {
     id: 1431,
-    siri: "Kisah-06",
+    siri: "Benar-06",
     no: 12,
     topik: "Kenapa Emas",
     tajuk: "Ribut Salji 'Uri' Di Texas 2021 Apabila Pasar Raya Hanya Terima Tunai & Fizikal",
@@ -39654,7 +39654,7 @@ Bersedialah menghadapi sebarang kemungkinan dengan menyimpan rizab tunai dan ema
   },
   {
     id: 1432,
-    siri: "Kisah-06",
+    siri: "Benar-06",
     no: 13,
     topik: "Kenapa Emas",
     tajuk: "Operasi Menyelamatkan 50 Tan Jongkong Emas Norway Dalam Salji Mei 1940",
@@ -39683,7 +39683,7 @@ Mulakan simpanan emas fizikal anda hari ini kerana itulah harta pertahanan yang 
   },
   {
     id: 1433,
-    siri: "Kisah-06",
+    siri: "Benar-06",
     no: 14,
     topik: "Kewangan Peribadi",
     tajuk: "Krisis 'Tequila' Peso Mexico Disember 1994 & Formula 3 + 9 Bulan Gaji",
@@ -39712,7 +39712,7 @@ Lindungi kuasa beli tabungan jangka panjang keluarga anda dengan menukarkannya k
   },
   {
     id: 1434,
-    siri: "Kisah-06",
+    siri: "Benar-06",
     no: 15,
     topik: "Kenapa Emas",
     tajuk: "Penilaian Semula Mata Wang Won Tanpa Amaran 2009 & Analogi Token Dobi",
@@ -39741,7 +39741,7 @@ Binalah tabungan keluarga di dalam emas fizikal yang nilainya berdiri teguh deng
   },
   {
     id: 1435,
-    siri: "Kisah-06",
+    siri: "Benar-06",
     no: 16,
     topik: "Strategi Emas",
     tajuk: "George Harrison Penemu Emas Witwatersrand Jual Tanah £10 & Kunci Ilmu",
@@ -39770,7 +39770,7 @@ Kukuhkan diri dengan bimbingan mentor supaya setiap gram emas kita diuruskan den
   },
   {
     id: 1436,
-    siri: "Kisah-06",
+    siri: "Benar-06",
     no: 17,
     topik: "Kenapa Emas",
     tajuk: "Krisis Stagflasi 1970-an Apabila Emas Melonjak 2,300% Selepas Tahun 1971",
@@ -39799,7 +39799,7 @@ Lindungi masa depan keluarga anda dengan instrumen kalis inflasi yang sudah Terb
   },
   {
     id: 1437,
-    siri: "Kisah-06",
+    siri: "Benar-06",
     no: 18,
     topik: "Kenapa Emas",
     tajuk: "Bank Pusat China (PBoC) & Dunia Kumpul Lebih 2,300 Tan Emas Fizikal 2024–2026",
@@ -39828,7 +39828,7 @@ Ikut langkah bijak gergasi ekonomi dunia dan tambah gram emas anda Sekarang!`
   },
   {
     id: 1438,
-    siri: "Kisah-06",
+    siri: "Benar-06",
     no: 19,
     topik: "Penipuan & Keselamatan",
     tajuk: "Skim Sijil Deposit USD 7 Bilion Allen Stanford 2009 Vs Emas Fizikal",
@@ -39855,7 +39855,7 @@ Pastikan setiap gram tabungan emas anda boleh dikeluarkan dan dipegang sendiri d
   },
   {
     id: 1439,
-    siri: "Kisah-06",
+    siri: "Benar-06",
     no: 20,
     topik: "Kewangan Peribadi",
     tajuk: "Kejatuhan 'First Republic Bank' USD 229 Bilion Mei 2023 & Life Boat Orang Kaya",
@@ -39884,7 +39884,7 @@ Binalah bot penyelamat kekayaan keluarga anda hari ini dengan menyimpan emas Fiz
   },
   {
     id: 1440,
-    siri: "Kisah-06",
+    siri: "Benar-06",
     no: 21,
     topik: "Penipuan & Keselamatan",
     tajuk: "486 Syiling Emas Abad Ke-17 Di Bawah Lantai Katedral Bydgoszcz 2018",
@@ -39913,7 +39913,7 @@ Kunci nilai titik peluh anda hari ini di dalam bentuk emas fizikal yang Kekal!`
   },
   {
     id: 1441,
-    siri: "Kisah-06",
+    siri: "Benar-06",
     no: 22,
     topik: "Keluarga",
     tajuk: "Petani Bajak Tanah Jumpa Gelang Leher Emas 'Snettisham Hoard' 1948",
@@ -39942,7 +39942,7 @@ Binalah tabungan emas fizikal anda hari ini demi menjamin kekuatan kewangan Kelu
   },
   {
     id: 1442,
-    siri: "Kisah-06",
+    siri: "Benar-06",
     no: 23,
     topik: "Kenapa Emas",
     tajuk: "Barry Clifford & 400,000 Syiling Kapal 'Whydah Gally' 1717 Di Cape Cod",
@@ -39969,7 +39969,7 @@ Simpanlah sebahagian pendapatan anda di dalam bentuk logam mulia emas Tulen!`
   },
   {
     id: 1443,
-    siri: "Kisah-06",
+    siri: "Benar-06",
     no: 24,
     topik: "Public Gold & GAP",
     tajuk: "Bekas Batu Sabun Berisi 300 Syiling Emas Rom Di Bawah Teater Como 2018",
@@ -39998,7 +39998,7 @@ Mulakan tabungan emas 999.9 anda hari ini supaya kuasa beli keluarga kekal Terpe
   },
   {
     id: 1444,
-    siri: "Kisah-06",
+    siri: "Benar-06",
     no: 25,
     topik: "Kenapa Emas",
     tajuk: "Kapal Karam 'SS Islander' 1901 Di Alaska & Emas Klondike Di Dasar Laut Ais",
@@ -40023,7 +40023,7 @@ Simpanlah emas fizikal kerana pada setiap gram beratnya melekat kuasa beli yang 
   },
   {
     id: 1445,
-    siri: "Kisah-06",
+    siri: "Benar-06",
     no: 26,
     topik: "Kenapa Emas",
     tajuk: "Bank Pusat India (RBI) Bawa Pulang 100 Tan Jongkong Emas Dari UK Mei 2024",
@@ -40050,7 +40050,7 @@ Pastikan tabungan emas anda memberi hak penuh untuk anda memegang emas fizikal S
   },
   {
     id: 1446,
-    siri: "Kisah-06",
+    siri: "Benar-06",
     no: 27,
     topik: "Kewangan Peribadi",
     tajuk: "Jack MacDonald, Peguam Berbaju Panas Koyak Yang Wasiatkan USD 187.6 Juta",
@@ -40079,7 +40079,7 @@ Binalah empayar harta keluarga anda secara senyap melalui disiplin tabungan yang
   },
   {
     id: 1447,
-    siri: "Kisah-06",
+    siri: "Benar-06",
     no: 28,
     topik: "Kewangan Peribadi",
     tajuk: "Bill Hwang & Leburnya USD 20 Bilion Dana Archegos Dalam 2 Hari Mac 2021",
@@ -40108,7 +40108,7 @@ Pilihlah simpanan emas fizikal satu lawan satu supaya harta dan jiwa anda sentia
   },
   {
     id: 1448,
-    siri: "Kisah-06",
+    siri: "Benar-06",
     no: 29,
     topik: "Kenapa Emas",
     tajuk: "Kepungan 872 Hari Kota Leningrad 1941 Apabila Roti Ditukar Dengan Emas",
@@ -40135,7 +40135,7 @@ Binalah rizab emas fizikal keluarga anda dari sekarang kerana waktu genting ia m
   },
   {
     id: 1449,
-    siri: "Kisah-06",
+    siri: "Benar-06",
     no: 30,
     topik: "Kenapa Emas",
     tajuk: "Loket Matahari Emas 'Shropshire Bulla' 3,000 Tahun Di Tanah Paya Bernilai RM1.5 Juta",
@@ -42021,6 +42021,3806 @@ Nak mula?
 Melalui Akaun GAP Public Gold, kita boleh mula menabung emas fizikal serendah satu gram sahaja.
 
 Jadi, persoalannya… kenapa kita masih bertangguh memulakan langkah pertama sedangkan masa tidak pernah menunggu orang yang ragu-ragu?..Sebab`
+  },
+  {
+    id: 1510,
+    siri: "Kisah-01",
+    no: 1,
+    topik: "Strategi Emas",
+    tajuk: "Kereta Rosak Pukul 2 Pagi",
+    tags: ["gap", "barang kemas", "999", "spread", "tunai"],
+    teks: `Ramai orang cerita pasal emas guna angka spread, ketulenan 999, dan graf harga.
+
+Jujur, lepas 10 saat saya lupa.
+
+Cuba bayangkan situasi ni.
+
+Pukul 2 pagi, telefon berbunyi sebab kereta rosak tepi jalan atau ahli keluarga masuk wad.
+
+Baki dalam bank tinggal cukup cukup makan untuk hujung bulan.
+
+Anda buka aplikasi Public Gold GAP, tekan jual emas yang Anda kumpul 1 gram sebulan sejak 2 tahun lepas, dan duit tunai masuk terus ke akaun bank.
+
+Anda tak perlu pinjam sesiapa. Anda tak perlu gadai barang kemas kesayangan.
+
+Dada rasa lapang, kepala tak serabut.
+
+Itulah momen sebenar yang Anda beli bila simpan emas fizikal jangka panjang. Bukan sekadar ketulan kuning dalam peti.
+
+Komen "NAK" kalau Anda nak mula kumpul 1 gram sebulan.
+
+Tenang!`
+  },
+  {
+    id: 1511,
+    siri: "Kisah-01",
+    no: 2,
+    topik: "Keluarga",
+    tajuk: "Surat Tawaran Universiti Anak",
+    tags: ["gap", "inflasi", "anak", "tunai"],
+    teks: `Kalau saya cerita pasal kadar inflasi pendidikan setahun, Anda mesti rasa nak skip video ni.
+
+Tapi cuba bayangkan pagi ni.
+
+Anak sulung Anda berlari keluar bilik sambil pegang surat tawaran masuk universiti.
+
+Muka dia bersinar, bangga sebab penat lelah belajar berbaloi.
+
+Dalam hati Anda, tak ada sedikit pun rasa risau pasal yuran pendaftaran atau duit beli laptop.
+
+Sebab sejak dia darjah satu, Anda dah asingkan 1 gram emas sebulan dalam akaun GAP Public Gold.
+
+Hari ni, Anda cuma cairkan sebahagian gram tu untuk bayar semuanya secara tunai.
+
+Anda senyum dan peluk dia tanpa perlu minta dia tangguh masuk belajar.
+
+Itulah tujuan sebenar Anda simpan emas hari ni.
+
+Komen "ANAK" kalau Anda tengah kumpul dana pendidikan anak.
+
+Bangga!`
+  },
+  {
+    id: 1512,
+    siri: "Kisah-01",
+    no: 3,
+    topik: "Kewangan Peribadi",
+    tajuk: "Troli Pasar Raya Hujung Bulan",
+    tags: ["gaji", "anak", "kecemasan"],
+    teks: `Ramai ejen suka tunjuk carta kenaikan harga emas 10 tahun lepas.
+
+Tapi otak kita tak ingat graf. Otak kita ingat rasa.
+
+Bayangkan hari ni 28 haribulan, gaji belum masuk.
+
+Anda berdiri depan kuanter pasar raya dengan troli penuh barang dapur dan susu anak.
+
+Juruwang mula scan barang satu per satu. Jumlah naik RM350.
+
+Orang belakang beratur panjang, tapi tangan Anda langsung tak berpeluh tengok skrin mesin juruwang.
+
+Anda bayar guna duit jualan 1 gram emas kecemasan yang Anda cairkan semalam.
+
+Anda tolak troli keluar dengan maruah yang terjaga.
+
+Emas bukan pasal jadi kaya raya esok pagi, tapi pasal tak sesak saat gawat.
+
+Komen "KONSISTEN" kalau Anda setuju simpanan kecemasan tu wajib.
+
+Lega!`
+  },
+  {
+    id: 1513,
+    siri: "Kisah-01",
+    no: 4,
+    topik: "Kewangan Peribadi",
+    tajuk: "Emel Pemberhentian Kerja (VSS)",
+    tags: ["gaji", "rumah", "kecemasan"],
+    teks: `Jangan tunggu kena buang kerja baru nak faham maksud dana kecemasan.
+
+Cuba bayangkan esok pagi Anda masuk pejabat, bos panggil masuk bilik mesyuarat.
+
+Atas meja ada sampul surat putih. Syarikat terpaksa kurangkan pekerja bulan depan.
+
+Kawan sebelah Anda dah mula pucat muka fikir bayaran ansuran rumah dan kereta.
+
+Tapi Anda tarik nafas panjang, keluar bilik mesyuarat dengan langkah yang steady.
+
+Sebab dalam simpanan Anda dah ada emas fizikal bersamaan 6 bulan gaji yang Anda kumpul sikit sikit selama ni.
+
+Anda ada masa untuk pilih kerja baru tanpa terpaksa terima tawaran gaji rendah.
+
+Simpanan emas beli benda paling mahal dalam hidup.
+
+Komen "BEBAS" kalau Anda nak bina benteng 6 bulan gaji.
+
+Masa!`
+  },
+  {
+    id: 1514,
+    siri: "Kisah-01",
+    no: 5,
+    topik: "Kewangan Peribadi",
+    tajuk: "Resit Bengkel Kereta RM2,500",
+    tags: ["gap", "kad kredit", "gaji", "kecemasan", "disiplin", "resit"],
+    teks: `Orang selalu tanya berapa peratus keuntungan simpan emas setahun.
+
+Soalan tu hilang bila Anda duduk atas kerusi plastik kat bengkel kereta.
+
+Mekanik datang tunjuk gambar gearbox rosak dan sebut kos baiki RM2,500.
+
+Kalau selama ni duit gaji asyik bocor kat benda merepek, masa ni Anda mesti terduduk.
+
+Tapi sebab Anda disiplin tukar RM100 ke RM300 setiap bulan jadi gram emas dalam Public Gold GAP.
+
+Anda cuma keluarkan phone, jual beberapa gram, dan esok duit masuk terus ke akaun.
+
+Kereta siap, keluarga Anda selamat bergerak semula tanpa perlu korek kad kredit.
+
+Emas tu perisai masa Anda diuji.
+
+Komen "SIMPAN" kalau Anda tak nak bergantung pada kad kredit bila kecemasan.
+
+Selamat!`
+  },
+  {
+    id: 1515,
+    siri: "Kisah-01",
+    no: 6,
+    topik: "Zakat & Syariah",
+    tajuk: "Bilik Bedah Hospital Swasta",
+    tags: ["ar-rahnu", "999", "kecemasan", "tunai"],
+    teks: `Fakta pasal ketulenan emas 999.9 takkan buat Anda bertindak hari ni.
+
+Tapi bayangkan Anda duduk kat ruang menunggu hospital pukul 11 malam.
+
+Doktor keluar dan cakap mak ayah Anda kena buat pembedahan segera, perlukan deposit tunai malam ni juga.
+
+Kad perubatan ada had, proses kelulusan ambil masa.
+
+Masa tu, Anda tak perlu call adik beradik minta tolong kumpul duit.
+
+Anda dah ada simpanan emas fizikal yang boleh dicairkan atau dipajak terus di Ar-Rahnu tanpa soal banyak.
+
+Anda selesaikan urusan kaunter dan terus teman mak ayah Anda masuk ke wad.
+
+Kasih sayang paling nyata ialah bila kita bersedia sebelum musibah datang.
+
+Komen "SEDIA" kalau Anda nak mula asingkan dana kecemasan keluarga.
+
+Tenang!`
+  },
+  {
+    id: 1516,
+    siri: "Kisah-01",
+    no: 7,
+    topik: "Strategi Emas",
+    tajuk: "Deposit Rumah Pertama",
+    tags: ["gaji", "rumah", "anak"],
+    teks: `Ramai anak muda hafal harga emas semasa tapi masih menyewa sampai umur 35.
+
+Cuba pejam mata dan bayangkan hari Anda ambil kunci rumah pertama.
+
+Bau cat baru, lantai kosong yang bersih, dan geran atas nama Anda sendiri.
+
+Macam mana Anda kumpul RM30,000 duit deposit tanpa rasa tercekik?
+
+Setiap kali dapat gaji, Anda terus kunci duit tu dalam bentuk emas supaya tangan tak gatal berbelanja.
+
+Lepas 3 tahun, emas tu bukan saja cukup untuk bayar deposit, malah nilainya dah berkembang.
+
+Anda tandatangan perjanjian jual beli dengan senyuman puas.
+
+Emas selamatkan duit Anda daripada diri Anda sendiri.
+
+Komen "RUMAH" kalau impian Anda nak miliki rumah sendiri.
+
+Milik!`
+  },
+  {
+    id: 1517,
+    siri: "Kisah-01",
+    no: 8,
+    topik: "Zakat & Syariah",
+    tajuk: "Panggilan Haji Dari Tabung Haji",
+    tags: ["inflasi", "tabung haji", "haji", "dinar", "ringgit", "tunai"],
+    teks: `Kalau saya cakap emas kalis inflasi, bunyinya macam buku teks ekonomi.
+
+Tapi bayangkan suatu petang, Anda buka surat rasmi dari Tabung Haji.
+
+Giliran Anda dan pasangan untuk menunaikan ibadah Haji tahun ni dah tiba.
+
+Kos tambahan naik beribu ringgit berbanding 10 tahun lepas.
+
+Anda tak gelabah cari pinjaman peribadi sebab sejak muda Anda simpan 1 dinar emas setiap beberapa bulan.
+
+Bila harga kos naik, nilai emas Anda pun dah naik seiring zaman.
+
+Anda cuma tukar kepingan dinar tu kepada tunai dan daftar pergi dengan hati yang lapang.
+
+Emas jaga nilai niat suci Anda sampai ke Tanah Suci.
+
+Komen "HAJI" kalau Anda nak mula tabung dinar untuk ke Makkah.
+
+Labaikallah!`
+  },
+  {
+    id: 1518,
+    siri: "Kisah-01",
+    no: 9,
+    topik: "Kewangan Peribadi",
+    tajuk: "Gaji Masuk Tapi Tinggal RM50",
+    tags: ["gap", "gaji", "rumah"],
+    teks: `Cuba tengok baki akaun bank Anda sekarang. Berapa yang tinggal dari gaji bulan lepas?
+
+Bayangkan hari ni 25 haribulan, gaji baru masuk pagi tadi.
+
+Lepas bayar sewa rumah, kereta, bil api air, dan nafkah keluarga, baki tinggal RM50.
+
+Tapi kali ni Anda tak rasa kecewa atau rasa penat kerja sia sia.
+
+Sebab benda pertama yang Anda buat pukul 8 pagi tadi ialah alihkan RM200 ke dalam akaun GAP Public Gold.
+
+Anda nampak angka gram emas Anda bertambah dari 14 gram ke 14.5 gram.
+
+Setiap bulan kerja keras Anda bertukar jadi harta kekal yang boleh dipegang.
+
+Anda bukan sekadar kerja untuk bayar bil orang lain.
+
+Komen "MULA" kalau Anda nak ubah cara urus gaji bulan ni.
+
+Harta!`
+  },
+  {
+    id: 1519,
+    siri: "Kisah-01",
+    no: 10,
+    topik: "Kewangan Peribadi",
+    tajuk: "Hari Persaraan Umur 60 Tahun",
+    tags: ["inflasi", "kwsp", "rumah", "anak", "hujung minggu"],
+    teks: `Ramai pekerja tak peduli pasal emas sebab rasa pencen atau KWSP dah cukup.
+
+Cuba bayangkan pagi hari pertama Anda bersara pada umur 60 tahun.
+
+Anda duduk minum kopi panas di beranda rumah sambil tengok cucu bermain.
+
+Harga secawan kopi dan semangkuk mi masa tu mungkin dah RM25.
+
+Tapi Anda langsung tak berkira nak belanja cucu makan sedap setiap hujung minggu.
+
+Sebab selain duit pencen, Anda ada tabung emas fizikal yang Anda kumpul konsisten selama 20 tahun bekerja.
+
+Nilai emas tu melindungi kuasa beli Anda daripada dimakan inflasi.
+
+Anda menikmati hari tua dengan bermaruah tanpa menyusahkan anak anak.
+
+Komen "PENCEN" kalau Anda nak hari tua yang selesa dan bebas.
+
+Bahagia!`
+  },
+  {
+    id: 1520,
+    siri: "Kisah-01",
+    no: 11,
+    topik: "Barang Kemas",
+    tajuk: "Barang Kemas Yang Tak Pernah Rugi",
+    tags: ["gap", "pg jewel", "barang kemas", "hutang", "916"],
+    teks: `Orang perempuan selalu kena tegur bila beli barang kemas sebab kononnya membazir.
+
+Cuba bayangkan situasi masa hari raya atau kenduri keluarga nanti.
+
+Anda pakai gelang tangan emas 916 rekaan terkini dari PG Jewel.
+
+Bukan sekadar cantik dipandang, tapi dalam hati Anda tahu nilai gelang ni boleh jadi penyelamat waktu sesak.
+
+Lagi best, Anda beli gelang tu hasil daripada tabungan gram dalam akaun GAP sikit sikit setiap bulan.
+
+Tak ada hutang ansuran kedai, tak ada bunga bulanan.
+
+Anda melangkah masuk dewan dengan yakin, bergaya, dan tetap berharta.
+
+Barang kemas yang bijak ialah perhiasan yang menjaga masa depan.
+
+Komen "GELANG" kalau Anda suka kumpul emas perhiasan tanpa berhutang.
+
+Yakin!`
+  },
+  {
+    id: 1521,
+    siri: "Kisah-01",
+    no: 12,
+    topik: "Strategi Emas",
+    tajuk: "Banjir Kilat Melanda Rumah",
+    tags: ["rumah"],
+    teks: `Kita selalu rasa musibah besar hanya berlsaya pada orang lain.
+
+Bayangkan hujan lebat tak berhenti sejak petang, dan air mula masuk ke ruang tamu rumah Anda.
+
+Perabot rosak, peti ais tenggelam, kereta tak sempat alih.
+
+Esok pagi bila air surut, Anda berdiri tengok lumpur penuh satu rumah.
+
+Dalam poket baju yang basah tu, Anda masih ada simpanan emas fizikal yang kalis air dan kalis rosak.
+
+Anda tak perlu tunggu bantuan berbulan bulan untuk beli tilam baru dan baiki pendawaian rumah.
+
+Anda jual sebahagian emas dan terus bangkit bina semula keselesaan keluarga.
+
+Emas kekal bernilai walaupun ditenggelami lumpur.
+
+Komen "BENTENG" kalau Anda nak simpanan yang tahan lasak.
+
+Bangkit!`
+  },
+  {
+    id: 1522,
+    siri: "Kisah-01",
+    no: 13,
+    topik: "Keluarga",
+    tajuk: "Anak Nak Masuk Asrama Penuh",
+    tags: ["gap", "anak", "hujung minggu", "tunai"],
+    teks: `Senarai barang keperluan asrama sekolah boleh buat mak ayah pening kepala.
+
+Bayangkan hujung minggu ni hari pendaftaran anak masuk sekolah berasrama penuh.
+
+Baju batik, kasut sukan, buku rujukan, yuran PIBG, dan duit belanja bulanan semuanya perlu tunai segera.
+
+Tapi Anda dan pasangan tenang saja jalan dari satu kedai ke satu kedai pilih barang terbaik.
+
+Tak perlu tangguh beli barang yang anak minta sebab Anda dah mula simpan RM100 sebulan dalam GAP sejak awal tahun.
+
+Anda hantar anak sampai depan pintu pagar asrama dengan senyuman paling manis.
+
+Persediaan awal hilangkan tekanan kewangan keluarga.
+
+Komen "ASRAMAPENUH" kalau Anda nak mula tabung sekolah anak.
+
+Lancar!`
+  },
+  {
+    id: 1523,
+    siri: "Kisah-01",
+    no: 14,
+    topik: "Bisnes & Dealer",
+    tajuk: "Peluang Bisnes Datang Mengejut",
+    tags: ["ar-rahnu", "bisnes", "tunai"],
+    teks: `Peluang besar dalam bisnes biasanya datang waktu kita tak bersedia.
+
+Bayangkan pembekal utama tawarkan stok harga borong separuh harga, tapi kena bayar tunai hari ni juga.
+
+Kalau Anda tak ada modal tunai, peluang untung besar tu terus terlepas ke tangan pesaing.
+
+Tapi sebab Anda rajin kumpul emas sebagai dana pusingan bisnes sejak tahun lepas.
+
+Anda cuma guna emas tu sebagai cagaran di Ar-Rahnu untuk dapatkan tunai pantas tanpa jual aset Anda.
+
+Stok masuk, jualan meletup, dan lepas 3 bulan Anda tebus balik emas Anda.
+
+Emas bukan tidur dalam peti, tapi jadi enjin penggerak bisnes.
+
+Komen "MODAL" kalau Anda peniaga yang nak bina tabung bisnes.
+
+Untung!`
+  },
+  {
+    id: 1524,
+    siri: "Kisah-01",
+    no: 15,
+    topik: "Keluarga",
+    tajuk: "Perkahwinan Tanpa Hutang Bank",
+    tags: ["hutang", "dinar", "kahwin"],
+    teks: `Ramai pasangan muda mula hidup berumah tangga dengan beban hutang pelamin selama 7 tahun.
+
+Cuba bayangkan hari akad nikah Anda nanti.
+
+Mas kahwin guna kepingan dinar emas tulen yang berkilau atas dulang hantaran.
+
+Lepas majlis selesai, tak ada satu pun bil pinjaman peribadi yang menanti hujung bulan.
+
+Sebab Anda dan pasangan sepakat simpan 1 gram emas seorang setiap bulan sejak bertunang.
+
+Majlis sederhana, tetamu kenyang, dan minggu depan Anda terus bawa pasangan pergi bulan madu dengan tenang.
+
+Perkahwinan yang berkat bermula dengan kewangan yang sihat.
+
+Komen "NIKAH" kalau Anda nak kahwin tanpa hutang bank.
+
+Berkat!`
+  },
+  {
+    id: 1525,
+    siri: "Kisah-01",
+    no: 16,
+    topik: "Kenapa Emas",
+    tajuk: "Hadiah Hari Jadi Paling Bermakna",
+    tags: ["susut nilai", "ringgit"],
+    teks: `Setiap tahun kita pening fikir nak bagi hadiah apa untuk pasangan atau mak ayah.
+
+Kek habis dimakan, baju lama lama lusuh, jam tangan boleh rosak.
+
+Bayangkan muka mak Anda bila Anda hulurkan sekeping gold bar 1 gram berbalut sampul cantik sempena hari lahir dia.
+
+Dia pegang kepingan emas tu, belek depan belakang, dan senyum sampai ke telinga.
+
+Setiap kali dia tengok emas tu, dia ingat penat lelah dan kasih sayang Anda.
+
+Harganya cuma sekitar beberapa ratus ringgit, tapi nilainya terus naik setiap tahun.
+
+Hadiah yang takkan pernah susut nilai di mata dan di pasaran.
+
+Komen "HADIAH" kalau Anda nak hadiahkan emas untuk orang tersayang.
+
+Bermakna!`
+  },
+  {
+    id: 1526,
+    siri: "Kisah-01",
+    no: 17,
+    topik: "Public Gold & GAP",
+    tajuk: "Tayar Pancit Di Lebuhraya Waktu Malam",
+    tags: ["gap", "krisis"],
+    teks: `Perkara kecil boleh jadi krisis besar bila poket kosong.
+
+Bayangkan Anda memandu balik kampung malam raya, tiba tiba tayar kereta pecah di lebuhraya.
+
+Bila tukar di kedai tayar 24 jam, keempat empat tayar dah botak dan perlu tukar terus RM1,200.
+
+Anda tak perlu bertekak dengan pasangan dalam kereta sebab stres fikir duit.
+
+Anda cuma keluarkan kad debit yang baru diisi hasil jualan emas GAP pagi tadi.
+
+Tayar baru dipasang, kereta kembali stabil, dan Anda sambung perjalanan balik kampung dengan selamat.
+
+Emas kecilkan masalah besar dalam hidup Anda.
+
+Komen "STANDBY" kalau Anda nak sediakan payung sebelum hujan.
+
+Selamat!`
+  },
+  {
+    id: 1527,
+    siri: "Kisah-01",
+    no: 18,
+    topik: "Kenapa Emas",
+    tajuk: "Impian Bawa Mak Ayah Tunai Umrah",
+    tags: ["gaji", "anak", "tunai"],
+    teks: `Semua anak ada impian nak bawa mak ayah sujud depan Kaabah.
+
+Tapi bila tengok harga pakej umrah sekarang yang mencecah RM8,000 seorang, ramai terus pendam niat.
+
+Cuba bayangkan Anda pegang tangan mak ayah Anda jalan menuju ke Masjidil Haram.
+
+Angin sejuk Makkah menyapa muka, air mata syukur mengalir tanpa henti.
+
+Macam mana Anda capai momen tu dengan gaji biasa?
+
+Anda tak tunggu ada duit seketul baru nak daftar. Anda tukar RM150 setiap bulan jadi gram emas dalam Public Gold.
+
+Cukup 3 tahun, nilai emas tu dah cukup untuk tampung pakej umrah mak ayah Anda.
+
+Niat yang disertakan tindakan konsisten pasti sampai.
+
+Komen "UMRAH" kalau Anda nak mula tabung umrah untuk mak ayah.
+
+Syukur!`
+  },
+  {
+    id: 1528,
+    siri: "Kisah-01",
+    no: 19,
+    topik: "Kewangan Peribadi",
+    tajuk: "Kawan Pinjam Duit Waktu Sesak",
+    tags: ["gaji"],
+    teks: `Dalam akaun bank, duit kita sentiasa nampak macam banyak dan senang keluar.
+
+Bayangkan setiap kali hujung bulan, ada saja kawan atau saudara call minta pinjam duit.
+
+Kalau duit ada dalam bank, Anda serba salah nak cakap tak ada sebab baki memang tertera.
+
+Tapi bila gaji masuk, Anda terus tukar sebahagian jadi emas fizikal dalam peti simpanan.
+
+Baki bank Anda memang tinggal cukup untuk komitmen keluarga sendiri saja.
+
+Bila orang minta pinjam, Anda jujur cakap duit memang cukup cukup makan.
+
+Hati tenang, silaturahim terjaga, dan simpanan Anda kekal selamat dalam bentuk emas.
+
+Emas jadi kunci simpanan paling kebal.
+
+Komen "KUNCI" kalau duit dalam bank Anda selalu bocor.
+
+Kebal!`
+  },
+  {
+    id: 1529,
+    siri: "Kisah-01",
+    no: 20,
+    topik: "Keluarga",
+    tajuk: "Anak Demam Panas Tengah Malam",
+    tags: ["rumah", "anak", "kecemasan", "resit"],
+    teks: `Ibu bapa mana yang sanggup tengok anak menangis menahan sakit.
+
+Bayangkan pukul 1 pagi, badan anak panas mendadak sampai 39 darjah Celsius.
+
+Klinik kerajaan jauh, Anda terus pecut kereta ke klinik pakar kanak kanak 24 jam.
+
+Bil rawatan dan ubat malam tu mencecah RM380.
+
+Anda bayar di kaunter tanpa sekali pun kerling harga pada resit.
+
+Sebab Anda tahu tabung kecemasan emas Anda sentiasa ada untuk lindungi kesihatan keluarga.
+
+Balik rumah, anak lena tidur lepas makan ubat, dan Anda tarik nafas lega.
+
+Duit boleh dicari, tapi ketenangan saat anak sakit tak ternilai.
+
+Komen "KELUARGA" kalau keselamatan anak jadi keutamaan Anda.
+
+Lega!`
+  },
+  {
+    id: 1530,
+    siri: "Kisah-01",
+    no: 21,
+    topik: "Kewangan Peribadi",
+    tajuk: "Berhenti Kerja Toksik Dengan Bermaruah",
+    tags: ["gaji", "bisnes"],
+    teks: `Ramai orang terpaksa hadap bos toksik setiap hari sebab tsayat tak ada gaji bulan depan.
+
+Bayangkan pagi Isnin ni Anda letak surat perletakan jawatan atas meja bos dengan senyuman.
+
+Bukan sebab Anda sombong, tapi sebab Anda dah bina tabung kebebasan selama 2 tahun.
+
+Setiap bulan Anda ketepikan 1 gram emas daripada gaji yang sama.
+
+Hari ni Anda ada simpanan yang cukup untuk tampung hidup keluarga selama 8 bulan sementara cari kerja baru atau mula bisnes.
+
+Anda melangkah keluar dari bangunan pejabat tu dengan rasa bebas yang luar biasa.
+
+Emas bagi Anda kuasa untuk berkata tidak pada tempat yang merosakkan jiwa.
+
+Komen "MERDEKA" kalau Anda nak bina dana kebebasan diri.
+
+Bebas!`
+  },
+  {
+    id: 1531,
+    siri: "Kisah-01",
+    no: 22,
+    topik: "Keluarga",
+    tajuk: "Percutian Keluarga Tanpa Beban",
+    tags: ["hutang", "kad kredit", "rumah", "anak", "tunai"],
+    teks: `Bercuti sepatutnya hilangkan stres, bukan tambah hutang kad kredit.
+
+Bayangkan Anda bawa pasangan dan anak anak bercuti ke pulau atau luar negara hujung tahun ni.
+
+Anak anak seronok mandi kolam, pasangan Anda gembira dapat berehat daripada kerja rumah.
+
+Balik dari bercuti nanti, Anda tidur lena tanpa risau penyata kad kredit bulan depan.
+
+Sebab setiap bulan sejak Januari, Anda dah kumpul gram emas khusus untuk tabung percutian keluarga.
+
+Cukup masa, Anda jual emas tu dan bayar tiket kapal terbang serta hotel secara tunai.
+
+Kenangan indah tercipta tanpa meninggalkan kesan luka pada kewangan.
+
+Komen "CUTI" kalau Anda nak bercuti secara tunai tahun depan.
+
+Gembira!`
+  },
+  {
+    id: 1532,
+    siri: "Kisah-01",
+    no: 23,
+    topik: "Zakat & Syariah",
+    tajuk: "Cukai Pendapatan & Zakat Tahunan",
+    tags: ["gap", "zakat", "bonus", "ringgit", "bisnes", "cukai"],
+    teks: `Setiap kali masuk bulan April, ramai peniaga dan pekerja mula garu kepala.
+
+Bayangkan Anda duduk depan laptop isi borang taksiran cukai dan kiraan zakat tahunan.
+
+Jumlah yang perlu dibayar mencecah ribuan ringgit sekaligus.
+
+Tapi Anda langsung tak menggelabah korek duit simpanan harian.
+
+Sebab Anda dah biasakan diri simpan emas dalam akaun GAP setiap kali dapat komisen atau bonus.
+
+Anda cuma cairkan beberapa gram emas untuk selesaikan tanggungjawab agama dan negara tepat pada masanya.
+
+Harta jadi bersih, bisnes makin berkat, dan hati rasa lapang.
+
+Komen "BERKAT" kalau Anda nak urus zakat dan cukai dengan teratur.
+
+Tenang!`
+  },
+  {
+    id: 1533,
+    siri: "Kisah-01",
+    no: 24,
+    topik: "Kenapa Emas",
+    tajuk: "Bila Nilai Ringgit Menyusut",
+    tags: ["inflasi", "dinar", "ringgit"],
+    teks: `Dulu bawa RM100 ke pasar raya boleh penuh satu troli besar.
+
+Hari ni bawa RM100, cuma dapat dua plastik kecil barang basah.
+
+Bayangkan 10 tahun lagi bila Anda nak beli barang keperluan yang sama.
+
+Kalau simpanan Anda 100 peratus dalam bentuk wang kertas, kuasa belinya makin mengecil setiap tahun.
+
+Tapi bayangkan Anda pegang sekeping syiling 1 dinar emas dalam tapak tangan Anda hari ni.
+
+Sejak zaman Rasulullah sampai sekarang, 1 dinar tetap mampu beli seekor kambing.
+
+Kuasa beli emas tak pernah tunduk pada inflasi.
+
+Komen "NILAI" kalau Anda nak lindungi hasil titik peluh Anda.
+
+Kekal!`
+  },
+  {
+    id: 1534,
+    siri: "Kisah-01",
+    no: 25,
+    topik: "Kewangan Peribadi",
+    tajuk: "Selesaikan Hutang Kereta Lebih Awal",
+    tags: ["hutang", "gaji"],
+    teks: `Bayangkan perasaan bangun pagi tanpa ada satu pun komitmen ansuran kereta bulanan.
+
+Duit RM700 sebulan yang selama ni pergi ke bank kini kekal dalam poket Anda.
+
+Macam mana Anda langsai hutang 9 tahun jadi 5 tahun saja?
+
+Setiap kali dapat duit lebih, kenaikan gaji, atau duit raya, Anda terus tukar jadi gram emas dalam Public Gold.
+
+Bila terkumpul cukup banyak dan harga emas naik, Anda cairkan semua untuk buat penyelesaian penuh di bank.
+
+Anda pegang geran asal kereta tanpa cop hak milik dituntut.
+
+Gaji Anda kini milik Anda sepenuhnya.
+
+Komen "BEBASHUTANG" kalau Anda nak selesaikan hutang kereta cepat.
+
+Lunas!`
+  },
+  {
+    id: 1535,
+    siri: "Kisah-01",
+    no: 26,
+    topik: "Barang Kemas",
+    tajuk: "Barang Kemas Pusaka Untuk Anak Perempuan",
+    tags: ["barang kemas", "dinar", "916", "anak", "pusaka"],
+    teks: `Setiap mak ayah mesti teringin tinggalkan sesuatu yang bermakna untuk anak anak.
+
+Bayangkan pada hari pernikahan anak perempuan Anda nanti.
+
+Anda pakaikan rantai emas 916 atau hadiahkan beberapa keping dinar yang Anda kumpul sejak dia kecil.
+
+Bukan sekadar harta benda, tapi simbol kasih sayang dan pengorbanan mak ayah yang merancang masa depannya.
+
+Dia pegang emas tu sebagai modal permulaan hidup berumah tangga.
+
+Semua tu bermula dari langkah kecil Anda simpan RM100 sebulan hari ni.
+
+Legasi keluarga tak perlu tunggu jadi jutawan baru nak mula.
+
+Komen "LEGASI" kalau Anda nak tinggalkan aset kekal untuk anak.
+
+Abadi!`
+  },
+  {
+    id: 1536,
+    siri: "Kisah-01",
+    no: 27,
+    topik: "Kewangan Peribadi",
+    tajuk: "Tukar Duit Syiling & Duit Baki Jadi Aset",
+    tags: ["gap", "ringgit"],
+    teks: `Cuba kira berapa banyak duit RM10 atau RM20 yang hilang entah ke mana setiap minggu.
+
+Beli air viral, langgan aplikasi tak guna, jajan petang.
+
+Bayangkan setiap hari Jumaat, Anda ambil RM25 yang biasanya habis kat benda merepek tu dan masukkan dalam akaun GAP.
+
+Sebulan baru RM100. Setahun dah RM1,200.
+
+Pejam celik lepas 3 tahun, Anda pegang sekeping gold bar 5 gram atau 10 gram tulen dalam tangan.
+
+Berat, berkilau, dan nyata.
+
+Anda tukar tabiat bocor kecil menjadi ketulan aset yang bernilai ribuan ringgit.
+
+Komen "UBAH" kalau Anda nak tukar duit bocor jadi emas.
+
+Bijak!`
+  },
+  {
+    id: 1537,
+    siri: "Kisah-01",
+    no: 28,
+    topik: "Kewangan Peribadi",
+    tajuk: "Mesyuarat Kecemasan Syarikat",
+    tags: ["gaji", "bonus", "kecemasan", "disiplin"],
+    teks: `Ekonomi tak sentiasa cerah, syarikat besar pun boleh goyang bila pasaran jatuh.
+
+Bayangkan pengurusan umumkan pemotongan elaun atau penangguhan bonus tahunan.
+
+Kat pantri pejabat, semua orang mengeluh dan bimbang nak bayar komitmen bulan depan.
+
+Tapi Anda bancuh kopi dengan tenang sebab struktur kewangan keluarga Anda tak bergantung pada bonus semata mata.
+
+Simpanan emas fizikal Anda dah cukup kukuh untuk serap kejutan potongan gaji sementara.
+
+Anda boleh fokus buat kerja terbaik tanpa tekanan emosi.
+
+Kestabilan kewangan bermula dari disiplin simpan sebelum susah.
+
+Komen "KUKUH" kalau Anda nak bina kewangan kalis kegawatan.
+
+Steady!`
+  },
+  {
+    id: 1538,
+    siri: "Kisah-01",
+    no: 29,
+    topik: "Bisnes & Dealer",
+    tajuk: "Hari Pertama Bina Empayar Bisnes Sendiri",
+    tags: ["gaji", "bisnes"],
+    teks: `Ramai orang ada idea bisnes yang hebat tapi tsayat nak berhenti kerja makan gaji.
+
+Bayangkan pagi ni Anda buka pintu kedai atau studio kerja sendiri buat pertama kali.
+
+Pelanggan belum ramai, jualan bulan pertama mungkin belum cukup bayar sewa.
+
+Tapi Anda langsung tak panik sebab Anda dah simpan tabung emas selama 3 tahun khas untuk kos operasi 6 bulan pertama.
+
+Anda boleh fokus bina jenama dan jaga kualiti servis tanpa terdesak kejar duit cepat.
+
+Emas jadi landasan selamat untuk impian Anda terbang tinggi.
+
+Bisnes yang bertahan lama dibina atas simpanan yang kuat.
+
+Komen "BISNES" kalau Anda tengah kumpul modal mula berniaga.
+
+Berani!`
+  },
+  {
+    id: 1539,
+    siri: "Kisah-01",
+    no: 30,
+    topik: "Kewangan Peribadi",
+    tajuk: "Melihat Diri Sendiri Di Cermin 5 Tahun Lagi",
+    tags: ["hutang", "kecemasan", "disiplin"],
+    teks: `Cuba pandang wajah Anda dalam cermin hari ni, dan bayangkan diri Anda 5 tahun akan datang.
+
+Ada dua versi masa depan yang Anda boleh pilih.
+
+Pertama, Anda masih mengeluh harga barang mahal dan baki bank masih kosong setiap hujung bulan.
+
+Kedua, Anda berdiri dengan yakin sambil memegang puluhan gram emas fizikal hasil disiplin 1 gram sebulan bermula hari ni.
+
+Tak ada tekanan hutang, tak ada rasa tsayat bila kecemasan datang.
+
+Beza antara dua masa depan tu cuma satu keputusan kecil yang Anda buat sekarang.
+
+Jangan tunggu masa yang sempurna sebab masa takkan pernah menunggu kita.
+
+Komen "SAYA NAK" kalau Anda pilih masa depan yang kedua.
+
+Mula!`
+  },
+  {
+    id: 1540,
+    siri: "Kisah-02",
+    no: 1,
+    topik: "Keluarga",
+    tajuk: "Kapal Titanic Tanpa Bot Penyelamat",
+    tags: ["krisis"],
+    teks: `Ramai orang kagum bila tengok angka simpanan ratusan ribu dalam akaun bank.
+
+Tapi guru saya, Tuan Mohd Zulkifli Shafie selalu pesan sesuatu yang buat saya tersentak.
+
+Cuba anda bayangkan anda sedang belayar atas kapal persiaran mewah yang sangat besar.
+
+Semua orang sedang bergembira makan malam, yakin kapal itu mustahil akan karam.
+
+Tiba-tiba kapal langgar bongkah ais, lampu terpadam, dan baru anda sedar bot penyelamat langsung tak cukup.
+
+Begitulah keadaan orang kaya yang simpan 100 peratus harta dalam sistem kewangan tanpa segram pun emas fizikal.
+
+Bila berlaku krisis atau akaun dibekukan secara mengejut, tiada satu sen pun boleh dikeluarkan.
+
+Emas fizikal di tangan anda itulah bot penyelamat sebenar untuk keluarga anda.
+
+Komen "LIFEBOAT" kalau anda nak mula bina benteng perlindungan keluarga anda.
+
+Selamat!`
+  },
+  {
+    id: 1541,
+    siri: "Kisah-02",
+    no: 2,
+    topik: "Kenapa Emas",
+    tajuk: "Token Mesin Dobi Layan Diri",
+    tags: ["gaji", "1971", "sejarah"],
+    teks: `Kalau saya terangkan sejarah pemutusan sandaran emas pada tahun 1971, anda mesti rasa bosan.
+
+Tapi cuba anda bayangkan anda masuk ke sebuah kedai dobi layan diri hari ini.
+
+Anda tukar duit RM10 kepada beberapa keping token logam untuk basuh baju.
+
+Selagi anda berada dalam premis kedai dobi itu, token tersebut ada nilai dan mesin terima.
+
+Tapi sebaik saja anda bawa token itu keluar ke kedai makan sebelah, ia hanyalah kepingan besi yang tak laku.
+
+Guru saya, Tuan Mohd Zulkifli Shafie umpamakan duit kertas kita hari ini sama seperti token dobi.
+
+Ia bernilai hanya kerana kerajaan menjaminnya, sedangkan emas fizikal laku di seluruh dunia tanpa syarat.
+
+Jangan simpan semua hasil penat lelah anda dalam bentuk token.
+
+Komen "TOKEN" kalau anda nak tukar sebahagian gaji anda kepada nilai sebenar.
+
+Laku!`
+  },
+  {
+    id: 1542,
+    siri: "Kisah-02",
+    no: 3,
+    topik: "Kewangan Peribadi",
+    tajuk: "Karipap Mak Cik Bedah & Duit 50 Sen",
+    tags: ["gaji"],
+    teks: `Ramai orang tunggu harga emas turun murah baru nak mula menabung.
+
+Cuba anda pejam mata dan ingat semula waktu anda sekolah rendah dulu.
+
+Dengan duit belanja 50 sen di tangan, anda sudah boleh beli semangkuk mi sup yang mengenyangkan di kantin.
+
+Hari ini, bawa duit 50 sen yang sama ke gerai tepi jalan.
+
+Silap hari bulan, nak dapat sebiji karipap Mak Cik Bedah pun belum tentu lepas.
+
+Pesan guru saya, Tuan Mohd Zulkifli Shafie, kalau harga karipap pun pasti naik, apatah lagi aset terhad seperti emas.
+
+Bukan emas yang semakin mahal, tapi kuasa beli duit kertas kita yang semakin mengecil.
+
+Mula simpan 1 gram pertama anda hari ini sebelum kuasa beli gaji anda terus susut.
+
+Komen "KARIPAP" kalau anda setuju nilai duit makin mengecil setiap tahun.
+
+Bertindak!`
+  },
+  {
+    id: 1543,
+    siri: "Kisah-02",
+    no: 4,
+    topik: "Zakat & Syariah",
+    tajuk: "1 Dinar 1 Ekor Kambing Sejak 1,400 Tahun",
+    tags: ["dinar"],
+    teks: `Bagaimana kita nak tahu aset yang kita simpan hari ini masih bernilai 20 tahun lagi?
+
+Cuba anda bayangkan anda hidup pada zaman Rasulullah 1,400 tahun yang lalu.
+
+Anda bawa sekeping syiling emas 1 Dinar ke pasar dan pulang membawa seekor kambing yang sihat.
+
+Sekarang, bawa semula minda anda ke pasar ternakan di Malaysia pada hari ini.
+
+Jika anda pegang sekeping syiling 1 Dinar emas Public Gold yang sama di tapak tangan anda.
+
+Anda masih mampu membeli seekor kambing yang sama tanpa perlu tambah satu sen pun.
+
+Guru saya, Tuan Mohd Zulkifli Shafie selalu ingatkan bahawa emas mengekalkan kekayaan merentas zaman.
+
+Wang kertas berubah angka, tetapi nilai emas tetap utuh melindungi titik peluh anda.
+
+Komen "DINAR" kalau anda nak simpan aset yang kalis zaman.
+
+Utuh!`
+  },
+  {
+    id: 1544,
+    siri: "Kisah-02",
+    no: 5,
+    topik: "Kewangan Peribadi",
+    tajuk: "Penyakit Tangan Gatal Hari Gaji",
+    tags: ["gap", "gaji", "auto-debit"],
+    teks: `Masalah ramai pekerja bukan gaji tak cukup, tapi simpanan sentiasa bocor.
+
+Cuba anda bayangkan pagi hari gaji baru masuk ke dalam akaun bank anda.
+
+Niat asal nak simpan RM300 bulan ini, tapi bila buka aplikasi beli-belah, jari terus gatal menekan butang bayar.
+
+Hujung bulan anda tengok baki akaun dan tertanya-tanya ke mana perginya duit kerja keras anda.
+
+Pesan guru saya, Tuan Mohd Zulkifli Shafie, manusia secara fitrah sayang nak jual emas untuk benda remeh.
+
+Bila anda tetapkan potongan automatik GAP Auto-Debit pada hari gaji.
+
+Duit anda terus bertukar menjadi gram emas fizikal sebelum tangan anda sempat berbelanja.
+
+Tahu-tahu selepas setahun, anda sudah ada puluhan gram harta di tangan.
+
+Komen "KUNCI" kalau anda nak rawat penyakit tangan gatal hari gaji.
+
+Kebal!`
+  },
+  {
+    id: 1545,
+    siri: "Kisah-02",
+    no: 6,
+    topik: "Strategi Emas",
+    tajuk: "Perlumbaan Kura-Kura dan Arnab",
+    tags: ["disiplin"],
+    teks: `Siapa lebih kaya antara orang yang pandai baca graf emas dengan orang yang simpan konsisten?
+
+Bayangkan seorang rakan anda yang setiap 20 minit buka telefon periksa harga emas dunia.
+
+Bila harga naik dia mengeluh terlepas peluang, bila harga turun dia tunggu lagi rendah sampai akhirnya langsung tak beli.
+
+Berbeza dengan anda yang cuma tetapkan simpanan automatik 1 gram setiap bulan tanpa peduli turun naik harga.
+
+Guru saya, Tuan Mohd Zulkifli Shafie selalu sebut kisah kura-kura dan arnab ini.
+
+Kura-kura yang melangkah perlahan tetapi konsisten akhirnya mengumpul jauh lebih banyak gram daripada si arnab yang sibuk meneka graf.
+
+Simpanan emas jangka panjang perlukan disiplin, bukan tekaan emosi.
+
+Komen "KONSISTEN" kalau anda nak jadi penyimpan emas yang tenang.
+
+Menang!`
+  },
+  {
+    id: 1546,
+    siri: "Kisah-02",
+    no: 7,
+    topik: "Kenapa Emas",
+    tajuk: "Duit Jatuh Jadi Kertas, Emas Jatuh Tetap Emas",
+    tags: ["krisis"],
+    teks: `Ramai orang takut mula simpan emas sebab risau harga emas jatuh esok pagi.
+
+Cuba anda bayangkan dua situasi berbeza di hadapan mata anda.
+
+Situasi pertama, mata wang negara jatuh merudum teruk seperti krisis ekonomi tahun 1997.
+
+Orang ramai panik dan beratur panjang di bank sebab duit kertas mereka bertukar menjadi helaian kertas tak bernilai.
+
+Situasi kedua, harga emas dunia jatuh menjunam dalam satu hari.
+
+Apa yang berlaku di kedai emas? Orang ramai berpusu-pusu serbu kedai sebab nak borong emas pada harga diskaun.
+
+Kata guru saya, Tuan Mohd Zulkifli Shafie, duit jatuh jadi kertas, emas jatuh tetap emas.
+
+Ia tetap berkilau, berat, dan bernilai di mana-mana sahaja anda berada.
+
+Komen "YAKIN" kalau anda faham beza nilai sebenar dengan nombor kertas.
+
+Kekal!`
+  },
+  {
+    id: 1547,
+    siri: "Kisah-02",
+    no: 8,
+    topik: "Public Gold & GAP",
+    tajuk: "Beli Emas Mesti Dapat Emas",
+    tags: ["gap", "rumah", "syariah"],
+    teks: `Hari ini terlalu banyak iklan pelaburan emas tawarkan untung tetap setiap bulan tanpa pegang emas.
+
+Bayangkan anda laburkan RM10,000 hasil simpanan bertahun-tahun ke dalam satu aplikasi atas talian.
+
+Setiap bulan skrin telefon anda tunjuk angka keuntungan yang sangat cantik.
+
+Sehinggalah suatu pagi, aplikasi itu gagal dibuka dan syarikat terus menghilangkan diri.
+
+Anda pegang telefon dengan tangan menggigil sebab tiada segram pun emas fizikal di rumah anda.
+
+Prinsip paling keras yang guru saya, Tuan Mohd Zulkifli Shafie pegang ialah beli emas mesti dapat emas.
+
+Di Public Gold, setiap gram dalam akaun GAP disokong emas fizikal 100 peratus dan boleh dikeluarkan bila-bila masa.
+
+Jangan serahkan duit anda pada janji manis yang tak nampak rupa emasnya.
+
+Komen "FIZIKAL" kalau anda nak belajar cara simpan emas yang selamat dan patuh syariah.
+
+Selamat!`
+  },
+  {
+    id: 1548,
+    siri: "Kisah-02",
+    no: 9,
+    topik: "Strategi Emas",
+    tajuk: "Kisah En Bashir Bina Rumah Sewa Tunai",
+    tags: ["hartanah", "rumah", "anak", "epp", "disiplin", "tunai"],
+    teks: `Emas bukan untuk disimpan dalam peti besi sampai ke tua tanpa digunakan.
+
+Cuba anda bayangkan perasaan berdiri di hadapan dua buah rumah sewa milik anda sendiri yang dibina secara tunai.
+
+Setiap bulan penyewa masukkan RM1,000 terus ke akaun bank anda tanpa anda perlu bayar ansuran bank.
+
+Inilah kisah sebenar anak murid guru saya, Tuan Mohd Zulkifli Shafie bernama En Bashir.
+
+Sejak tahun 2019, beliau disiplin mengunci harga dan mengumpul 531 gram emas melalui kaedah EPP Public Gold.
+
+Apabila emas cukup dan nilainya berkembang, beliau cairkan untuk bina dua rumah sewa secara tunai.
+
+Emas menjadi batu loncatan untuk anda memiliki aset pasif yang menjana aliran tunai.
+
+Komen "ASET" kalau anda nak guna emas sebagai modal beli hartanah.
+
+Bijak!`
+  },
+  {
+    id: 1549,
+    siri: "Kisah-02",
+    no: 10,
+    topik: "Kewangan Peribadi",
+    tajuk: "Langsai Hutang Rumah RM160,000 Lebih Awal",
+    tags: ["hutang", "gaji", "bonus", "rumah"],
+    teks: `Bayangkan pagi ini anda menerima surat rasmi daripada pihak bank yang mengesahkan pinjaman rumah anda sudah selesai sepenuhnya.
+
+Baki hutang RM160,000 yang sepatutnya mengambil masa belasan tahun lagi kini sifar.
+
+Duit ansuran bulanan RM1,600 kini kekal dalam akaun anda setiap bulan.
+
+Ini bukan angan-angan, tetapi strategi sebenar En Azlan yang dibimbing oleh guru saya, Tuan Mohd Zulkifli Shafie.
+
+Setiap kali menerima gaji dan bonus tahunan, beliau terus menukarnya menjadi emas supaya tidak bocor.
+
+Apabila harga emas meningkat, beliau jual sebahagian untuk melangsaikan terus baki hutang rumahnya.
+
+Emas membantu anda mempercepatkan misi bebas hutang dengan bergaya.
+
+Komen "BEBASHUTANG" kalau anda nak bebas daripada beban pinjaman bank.
+
+Lunas!`
+  },
+  {
+    id: 1550,
+    siri: "Kisah-02",
+    no: 11,
+    topik: "Kewangan Peribadi",
+    tajuk: "Beli Tanah Lot Tunai Tanpa Pinjaman",
+    tags: ["hutang", "rumah", "isteri", "disiplin", "tunai"],
+    teks: `Ramai pasangan suami isteri bekerja bertahun-tahun tetapi simpanan sentiasa habis hujung bulan.
+
+Bayangkan hari ini anda dan pasangan berdiri di atas sekeping tanah lot milik anda berdua.
+
+Geran tanah di tangan tanpa sebarang cagaran bank dan tanpa hutang pinjaman peribadi.
+
+Itulah yang berjaya dilakukan oleh Cikgu Syahrul dan isterinya selepas mula mendalami ilmu emas sejak tahun 2017.
+
+Dulu duit simpanan mereka sentiasa bocor untuk membeli barang yang tidak perlu.
+
+Mengikut panduan guru saya, Tuan Mohd Zulkifli Shafie, mereka menukar simpanan tunai kepada kepingan emas sedikit demi sedikit.
+
+Hasil disiplin itu, mereka mampu membeli tanah lot secara tunai untuk membina rumah idaman.
+
+Komen "TANAH" kalau anda juga sedang kumpul modal untuk beli tanah.
+
+Milik!`
+  },
+  {
+    id: 1551,
+    siri: "Kisah-02",
+    no: 12,
+    topik: "Zakat & Syariah",
+    tajuk: "Kos Haji Turun 80 Peratus Dalam Gram Emas",
+    tags: ["tabung haji", "haji", "ringgit", "sejarah"],
+    teks: `Ramai orang risau melihat kos menunaikan ibadah Haji yang semakin meningkat setiap beberapa tahun.
+
+Cuba anda bayangkan anda menerima surat tawaran Haji daripada Tabung Haji pada masa hadapan.
+
+Kos tambahan naik beribu ringgit berbanding zaman ibu bapa kita dahulu.
+
+Tetapi anda langsung tidak panik kerana anda sudah menyimpan 60 gram emas khas untuk dana Haji.
+
+Guru saya, Tuan Mohd Zulkifli Shafie mendedahkan fakta sejarah yang mengejutkan.
+
+Pada tahun 1998 kos Haji bersamaan 267 gram emas, tetapi pada tahun 2017 kosnya hanya bersamaan 56 gram emas.
+
+Kos Haji sebenar turun hampir 80 peratus apabila diukur dengan timbangan emas.
+
+Komen "HAJI" kalau anda nak mula tabung 1 gram sebulan untuk ke Tanah Suci.
+
+Labaikallah!`
+  },
+  {
+    id: 1552,
+    siri: "Kisah-02",
+    no: 13,
+    topik: "Keluarga",
+    tajuk: "Dana Pendidikan Anak Bebas PTPTN",
+    tags: ["gap", "hutang", "anak", "ptptn"],
+    teks: `Bagaimana perasaan anda jika anak anda tamat pengajian universiti tanpa menanggung hutang pendidikan?
+
+Bayangkan hari majlis konvokesyen anak anda nanti, dia naik ke pentas menerima skrol ijazah dengan senyuman bangga.
+
+Di luar dewan, anda peluk dia dengan penuh kesyukuran kerana tiada satu sen pun hutang pinjaman pelajaran menanti.
+
+Formula yang dikongsikan guru saya, Tuan Mohd Zulkifli Shafie sangat mudah untuk anda ikut.
+
+Buka akaun GAP Junior seawal usia anak dan simpan konsisten 1 gram setiap bulan selama 18 tahun.
+
+Anda akan terkumpul 216 gram emas yang mampu mengekalkan kuasa beli yuran pengajiannya.
+
+Hadiah paling bermakna untuk anak ialah permulaan hidup dewasa tanpa beban hutang.
+
+Komen "ANAK" kalau anda nak mula buka akaun emas untuk anak anda.
+
+Bangga!`
+  },
+  {
+    id: 1553,
+    siri: "Kisah-02",
+    no: 14,
+    topik: "Keluarga",
+    tajuk: "Ujian Akaun Bank Dibekukan",
+    tags: ["isteri", "kecemasan"],
+    teks: `Kita sering menyangka wang dalam akaun bank kita adalah hak mutlak kita 100 peratus.
+
+Cuba anda bayangkan suatu hari berlaku kecemasan luar jangka dan semua akaun bank anda dibekukan serta-merta.
+
+Kad debit tidak boleh digunakan, pemindahan atas talian disekat sepenuhnya.
+
+Guru saya, Tuan Mohd Zulkifli Shafie sendiri pernah melalui ujian berat ini selama dua tahun.
+
+Namun isteri dan lapan orang anaknya tetap dapat meneruskan kehidupan dengan tenang tanpa meminta-minta.
+
+Rahsianya ialah simpanan emas fizikal yang berada di luar sistem perbankan dan tidak boleh dibekukan oleh sesiapa.
+
+Emas fizikal adalah aset privasi mutlak yang menyelamatkan keluarga anda ketika sistem terhenti.
+
+Komen "BENTENG" kalau anda nak bina simpanan luar sistem bank.
+
+Tenang!`
+  },
+  {
+    id: 1554,
+    siri: "Kisah-02",
+    no: 15,
+    topik: "Kenapa Emas",
+    tajuk: "Kisah Dua Kali Miskin & Duit Pokok Pisang",
+    tags: ["sejarah"],
+    teks: `Sejarah kewangan sering berulang kepada mereka yang lalai mengambil pengajaran.
+
+Bayangkan seorang saudagar kayu balak yang sangat kaya raya pada zaman pendudukan Jepun.
+
+Beliau menyimpan berguni-guni duit kertas pokok pisang hasil perniagaannya.
+
+Namun sebaik sahaja Jepun menyerah kalah, seluruh kekayaannya bertukar menjadi sampah yang dibuang di umbi pisang.
+
+Kisah benar yang diceritakan oleh guru saya, Tuan Mohd Zulkifli Shafie ini sangat mendalam.
+
+Saudagar itu hanya berjaya bangkit semula kerana ibunya masih menyimpan sekeping syiling emas pound yang dijadikan kancing baju.
+
+Wang kertas boleh hilang nilai sekelip mata, tetapi emas tetap bernilai merentas zaman.
+
+Komen "SEJARAH" kalau anda mahu lindungi kekayaan keluarga anda.
+
+Bernilai!`
+  },
+  {
+    id: 1555,
+    siri: "Kisah-02",
+    no: 16,
+    topik: "Kenapa Emas",
+    tajuk: "Banjir Lumpur & Emas Yang Tetap Laku",
+    tags: ["barang kemas", "rumah", "krisis", "patah"],
+    teks: `Apabila musibah alam melanda, sistem kewangan moden boleh lumpuh dalam sekelip mata.
+
+Bayangkan anda berada di kawasan banjir besar di mana mesin ATM rosak dan talian internet terputus sepenuhnya.
+
+Bekalan makanan di rumah pula semakin habis untuk anak-anak kecil anda.
+
+Dalam peristiwa banjir besar Kelantan tahun 2014 yang diceritakan guru saya, Tuan Mohd Zulkifli Shafie.
+
+Ramai mangsa banjir yang menyeberang sempadan mendapati wang kertas sukar diterima peniaga luar.
+
+Sebaliknya, peniaga tetap menerima bayaran dalam bentuk emas fizikal walaupun barang kemas itu telah bengkok atau patah.
+
+Emas adalah mata wang darurat yang diiktiraf seluruh manusia ketika krisis.
+
+Komen "DARURAT" kalau anda mahu sediakan payung sebelum hujan.
+
+Selamat!`
+  },
+  {
+    id: 1556,
+    siri: "Kisah-02",
+    no: 17,
+    topik: "Strategi Emas",
+    tajuk: "Formula 3 Bulan Tunai, 9 Bulan Emas",
+    tags: ["susut nilai", "gaji", "asb", "kecemasan", "tunai"],
+    teks: `Ramai penyimpan emas tersilap langkah kerana menukar semua duit gaji kepada emas tanpa tinggalkan tunai.
+
+Bayangkan kereta anda rosak hari ini dan anda terpaksa menjual emas yang baru dibeli minggu lepas.
+
+Anda akan rugi pada susut nilai kerana emas bukan untuk simpanan jangka pendek.
+
+Guru saya, Tuan Mohd Zulkifli Shafie mengajar formula pengagihan dana kecemasan yang sangat jelas.
+
+Simpan 3 bulan gaji dalam bentuk tunai cair di bank atau ASB untuk kecemasan segera.
+
+Selebihnya, simpan 9 bulan gaji atau dana jangka panjang dua tahun ke atas dalam bentuk emas fizikal.
+
+Gabungan tunai dan emas ini menjadikan kewangan anda sangat kukuh dan teratur.
+
+Komen "FORMULA" kalau anda nak susun semula tabung simpanan anda.
+
+Kukuh!`
+  },
+  {
+    id: 1557,
+    siri: "Kisah-02",
+    no: 18,
+    topik: "Zakat & Syariah",
+    tajuk: "Jangan Simpan Semua Dalam ASB & Tabung Haji",
+    tags: ["inflasi", "gaji", "asb", "tabung haji", "haji", "kecemasan", "azizi ali", "tunai"],
+    teks: `Menyimpan duit dalam ASB dan Tabung Haji adalah tabiat yang sangat bagus untuk orang yang berdisiplin.
+
+Tetapi cuba anda perhatikan baki akaun anda selepas 10 tahun menyimpan di sana.
+
+Nombor dividen bertambah setiap tahun, tetapi harga barang keperluan naik jauh lebih pantas daripada kadar dividen.
+
+Pakar kewangan Tuan Azizi Ali bersama guru saya, Tuan Mohd Zulkifli Shafie sering mengingatkan hakikat ini.
+
+Dulu kita pilih ubi, sekarang kita pilih beras; dulu kita simpan ASB, sekarang kita tukar kepada emas.
+
+Hadkan simpanan tunai anda sekadar 3 bulan gaji untuk kecemasan pantas.
+
+Pindahkan simpanan jangka panjang anda ke dalam emas agar kuasa beli anda tidak dirompak inflasi.
+
+Komen "ALIH" kalau anda nak mula lindungi nilai simpanan sedia ada.
+
+Bijak!`
+  },
+  {
+    id: 1558,
+    siri: "Kisah-02",
+    no: 19,
+    topik: "Zakat & Syariah",
+    tajuk: "Maskahwin Dinar Emas Yang Kekal Abadi",
+    tags: ["gap", "rumah", "dinar", "999", "isteri", "kahwin", "bujang"],
+    teks: `Setiap pasangan pengantin mahukan sesuatu yang paling bermakna pada hari akad nikah mereka.
+
+Cuba anda bayangkan majlis pernikahan anda dihiasi dengan kepingan syiling Dinar emas 999.9 di atas dulang mas kahwin.
+
+Berbanding wang kertas yang sering habis dibelanjakan selepas majlis selesai.
+
+Kepingan dinar emas itu akan disimpan oleh isteri anda sebagai kenangan cinta yang nilainya terus meningkat.
+
+Guru saya, Tuan Mohd Zulkifli Shafie sangat menggalakkan orang bujang mengumpul dinar sebagai dana perkahwinan.
+
+Anda boleh mula menabung serendah RM100 sebulan dalam akaun GAP dan keluarkan dinar fizikal apabila cukup beratnya.
+
+Mulakan bahtera rumah tangga anda dengan aset sebenar yang diberkati.
+
+Komen "NIKAH" kalau anda tengah kumpul dana perkahwinan.
+
+Berkat!`
+  },
+  {
+    id: 1559,
+    siri: "Kisah-02",
+    no: 20,
+    topik: "Keluarga",
+    tajuk: "Sasaran 1 Kilogram Emas Satu Keluarga",
+    tags: [],
+    teks: `Pernahkah anda meletakkan satu sasaran besar untuk keselamatan kewangan keluarga anda?
+
+Cuba anda bayangkan di dalam peti simpanan anda tersusun rapi jongkong emas fizikal seberat 1 kilogram.
+
+Nilai aset tersebut cukup untuk menampung kehidupan keluarga anda bertahun-tahun jika berlaku apa-apa musibah.
+
+Guru saya, Tuan Mohd Zulkifli Shafie meletakkan sasaran 1 kilogram emas untuk 1 keluarga sebagai benteng mutlak.
+
+Mungkin nampak besar hari ini, tetapi ia bermula dengan langkah pertama mengeluarkan 1 gram emas fizikal.
+
+Sikit-sikit lama-lama menjadi bukit apabila anda kekal konsisten setiap bulan.
+
+Mulakan langkah pertama anda hari ini demi masa depan generasi anda.
+
+Komen "1KG" kalau anda berani sahut cabaran benteng keluarga ini.
+
+Capai!`
+  },
+  {
+    id: 1560,
+    siri: "Kisah-02",
+    no: 21,
+    topik: "Strategi Emas",
+    tajuk: "Beli Emas Tanpa Risau Simpan Di Rumah",
+    tags: ["gap", "rumah"],
+    teks: `Ramai orang teringin nak kumpul emas tetapi takut nak simpan jongkong emas di rumah sendiri.
+
+Bayangkan anda ingin memulakan tabungan emas tetapi rumah anda sering ditinggalkan kosong kerana bekerja.
+
+Anda risau tentang keselamatan barang berharga jika disimpan di dalam almari.
+
+Sebab itulah Public Gold mewujudkan Akaun Emas GAP yang dibimbing oleh guru saya, Tuan Mohd Zulkifli Shafie.
+
+Anda boleh menabung serendah RM100 secara atas talian dan emas fizikal anda disimpan secara percuma di peti kebal Public Gold.
+
+Tiada yuran simpanan tahunan dan anda boleh keluarkan emas fizikal ke tangan bila-bila masa anda sudah bersedia.
+
+Tiada lagi alasan untuk anda tangguhkan simpanan emas anda.
+
+Komen "GAP" kalau anda nak mula menabung emas serendah RM100.
+
+Mudah!`
+  },
+  {
+    id: 1561,
+    siri: "Kisah-02",
+    no: 22,
+    topik: "Public Gold & GAP",
+    tajuk: "Lock Harga Emas Guna Kaedah EPP",
+    tags: ["gaji", "dinar", "epp", "syariah", "tunai"],
+    teks: `Bagaimana cara memiliki jongkong emas 10 gram atau 1 Dinar jika belum ada duit tunai penuh hari ini?
+
+Cuba anda bayangkan harga emas hari ini berada pada paras yang anda sangat berkenan.
+
+Tetapi gaji bulan ini hanya cukup untuk bayar sebahagian kecil daripada harga jongkong tersebut.
+
+Dengan kemudahan EPP Public Gold yang diajar oleh guru saya, Tuan Mohd Zulkifli Shafie.
+
+Anda boleh mengunci harga emas hari ini dan membuat bayaran ansuran patuh syariah selama 6 atau 10 bulan.
+
+Walaupun harga emas melonjak naik pada bulan hadapan, bayaran bulanan anda tetap kekal pada harga yang dikunci.
+
+Sebaik sahaja bayaran selesai, emas fizikal terus menjadi milik anda sepenuhnya.
+
+Komen "EPP" kalau anda nak kunci harga emas saiz besar hari ini.
+
+Pantas!`
+  },
+  {
+    id: 1562,
+    siri: "Kisah-02",
+    no: 23,
+    topik: "Public Gold & GAP",
+    tajuk: "Jaminan Beli Balik Tanpa Resit",
+    tags: ["susut nilai", "kecemasan", "beli balik", "resit", "tunai"],
+    teks: `Apa gunanya simpan emas berketulenan tinggi jika susah untuk dijual semula apabila perlukan tunai?
+
+Bayangkan anda membawa jongkong emas lama ke kedai emas biasa untuk dicairkan waktu kecemasan.
+
+Tiba-tiba jurujual menolak atau memotong harga sehingga 25 peratus hanya kerana resit belian asal sudah hilang.
+
+Guru saya, Tuan Mohd Zulkifli Shafie sentiasa menekankan kepentingan memilih platform yang kukuh.
+
+Di Public Gold, syarikat menjamin belian balik emas keluarannya dengan susut nilai yang sangat rendah walaupun tiada resit asal.
+
+Malah pada tahun 2023, Public Gold pernah membayar RM70 juta dalam masa 3 hari sahaja untuk belian balik emas pelanggan.
+
+Simpan di tempat yang mudah beli dan mudah dijual semula.
+
+Komen "TERJAMIN" kalau anda mahu simpan emas di platform yang kukuh.
+
+Yakin!`
+  },
+  {
+    id: 1563,
+    siri: "Kisah-02",
+    no: 24,
+    topik: "Penipuan & Keselamatan",
+    tajuk: "Jangan Beli Emas Dari Individu Tidak Dikenali",
+    tags: ["rumah", "resit"],
+    teks: `Tawaran harga emas murah di media sosial sering mengaburi mata pembeli yang baru bermula.
+
+Cuba anda bayangkan anda membeli kepingan emas daripada seorang penjual individu di Facebook kerana harganya lebih murah RM20 segram.
+
+Beberapa minggu kemudian, pihak polis mengetuk pintu rumah anda untuk siasatan kes rompakan atau penggubahan wang haram.
+
+Anda boleh ditahan reman kerana bersubahat memiliki barang curi tanpa dokumen resit yang sah.
+
+Pesan keras guru saya, Tuan Mohd Zulkifli Shafie, jangan sesekali beli emas daripada individu tanpa rekod rasmi.
+
+Sentiasa berurusan terus dengan syarikat bereputasi seperti Public Gold yang mempunyai sistem invois sah.
+
+Biar selamat dan tenang daripada menanggung risiko undang-undang.
+
+Komen "SELAMAT" kalau anda utamakan urus niaga yang telus dan sah.
+
+Terjaga!`
+  },
+  {
+    id: 1564,
+    siri: "Kisah-02",
+    no: 25,
+    topik: "Strategi Emas",
+    tajuk: "Kenali Posisi Anda: Penyimpan Atau Pelabur",
+    tags: ["susut nilai", "tunai"],
+    teks: `Ramai orang stres selepas beli emas kerana mereka keliru dengan matlamat diri sendiri.
+
+Bayangkan anda membeli 1 gram emas hari ini dengan niat simpanan jangka panjang.
+
+Tetapi esok pagi anda mengeluh kecewa bila tengok harga semasa belum cukup untuk cover susut nilai jualan.
+
+Guru saya, Tuan Mohd Zulkifli Shafie membahagikan pemilik emas kepada dua posisi utama.
+
+Penyimpan emas fokus menambah bilangan gram setiap bulan untuk tempoh 2 tahun ke atas tanpa peduli harga harian.
+
+Pelabur emas pula membeli dalam kuantiti besar ketika harga rendah dan menjual ketika harga tinggi untuk untung tunai.
+
+Tentukan posisi anda sejak hari pertama supaya emosi anda sentiasa tenang.
+
+Komen "POSISI" kalau anda pilih untuk menjadi penyimpan emas yang konsisten.
+
+Fokus!`
+  },
+  {
+    id: 1565,
+    siri: "Kisah-02",
+    no: 26,
+    topik: "Bisnes & Dealer",
+    tajuk: "Bisnes Public Gold Ibarat Tanam Pokok Durian",
+    tags: ["skim", "dealer", "bisnes", "anak", "durian"],
+    teks: `Ramai orang mencari bisnes yang boleh memberikan pulangan lumayan dalam masa sebulan.
+
+Cuba anda bayangkan seorang pekebun yang menanam anak pokok durian di dusunnya.
+
+Selama lima tahun pertama, dia perlu menyiram dan membaja setiap hari tanpa melihat sebiji pun buah.
+
+Namun apabila pokok itu mula berbuah, hasilnya dinikmati berkali-kali sehingga ke generasi anak cucu.
+
+Guru saya, Tuan Mohd Zulkifli Shafie menyamakan kerjaya dealer Public Gold seperti menanam pokok durian.
+
+Kita mendidik masyarakat menabung emas dengan ikhlas hari ini, dan membina pendapatan pasif yang boleh diwariskan.
+
+Ia bukan skim cepat kaya, tetapi perniagaan sebenar yang membina legasi.
+
+Komen "DURIAN" kalau anda berminat bina kerjaya sebagai pendidik emas.
+
+Legasi!`
+  },
+  {
+    id: 1566,
+    siri: "Kisah-02",
+    no: 27,
+    topik: "Bisnes & Dealer",
+    tajuk: "Bisnes Yang Boleh Diwarisi Keluarga",
+    tags: ["gaji", "ringgit", "bisnes"],
+    teks: `Apa yang akan berlaku kepada pendapatan bulanan kita jika esok kita dijemput Ilahi?
+
+Bayangkan seorang pekerja bergaji tinggi yang meninggal dunia secara mengejut.
+
+Bulan hadapan, majikan akan mencari pengganti dan gaji bulanannya terhenti serta-merta untuk keluarganya.
+
+Tetapi lihat kisah benar arwah Tuan Muda Abdur Rahman yang dikongsikan guru saya, Tuan Mohd Zulkifli Shafie.
+
+Beliau membina rangkaian penyimpan emas Public Gold dan meninggal dunia pada usia muda 25 tahun.
+
+Sebulan selepas pemergiannya, akaun bisnes tersebut terus diwarisi oleh ibunya dengan pendapatan pasif ribuan ringgit setiap bulan.
+
+Bina aset dan perniagaan yang terus menjaga keluarga anda walaupun anda tiada lagi.
+
+Komen "WARIS" kalau anda mahu bina pendapatan yang boleh diwariskan.
+
+Abadi!`
+  },
+  {
+    id: 1567,
+    siri: "Kisah-02",
+    no: 28,
+    topik: "Bisnes & Dealer",
+    tajuk: "Kerja Dealer Mengajak Orang Menyimpan",
+    tags: ["ringgit", "dealer"],
+    teks: `Kebanyakan jurujual di luar sana dibayar komisen untuk memujuk orang menghabiskan duit.
+
+Cuba anda bayangkan perasaan anda apabila membantu seorang sahabat yang dulu selalu boros.
+
+Selepas setahun anda bimbing dia menabung 1 gram sebulan dalam Public Gold.
+
+Hari ini dia berterima kasih kepada anda kerana buat pertama kali dalam hidup, dia ada simpanan bernilai ribuan ringgit.
+
+Kata guru saya, Tuan Mohd Zulkifli Shafie, tugas dealer Public Gold ialah mengajak orang menyimpan, bukan menghabiskan duit.
+
+Semakin ramai orang kita bantu menjadi lebih kaya dengan simpanan emas, semakin berkat rezeki kita.
+
+Inilah perniagaan yang menyatukan keuntungan dan amal kebajikan.
+
+Komen "BIMBING" kalau anda nak saya bantu anda mula menabung emas.
+
+Berkat!`
+  },
+  {
+    id: 1568,
+    siri: "Kisah-02",
+    no: 29,
+    topik: "Public Gold & GAP",
+    tajuk: "Kenapa Pakar Kewangan Azizi Ali Pilih Public Gold",
+    tags: ["palsu", "dealer", "syariah", "azizi ali"],
+    teks: `Apabila seorang pakar kewangan ternama negara memilih sesuatu platform, pasti ada sebab yang kukuh.
+
+Bayangkan anda mempunyai ribuan pilihan pelaburan, tetapi anda memilih syarikat yang beroperasi sejak tahun 2008.
+
+Guru saya, Tuan Mohd Zulkifli Shafie berkongsi sebab mengapa Tuan Azizi Ali sendiri menjadi dealer Public Gold.
+
+Pertama, ia menjual emas fizikal sebenar yang patuh syariah.
+
+Kedua, sistem operasi atas talian 24 jam yang sangat telus dan mudah digunakan oleh semua lapisan masyarakat.
+
+Ketiga, budaya pendidikannya yang merendah diri tanpa menunjuk-nunjuk kemewahan palsu.
+
+Anda berada di landasan yang tepat apabila mengikut jejak langkah pakar kewangan sebenar.
+
+Komen "PAKAR" kalau anda mahu mula simpan emas di bawah bimbingan rasmi.
+
+Tepat!`
+  },
+  {
+    id: 1569,
+    siri: "Kisah-02",
+    no: 30,
+    topik: "Kewangan Peribadi",
+    tajuk: "Bukan Emas Yang Menjadikan Anda Kaya",
+    tags: ["susut nilai", "disiplin"],
+    teks: `Ramai orang menyangka sebaik sahaja mereka membeli emas, mereka akan terus menjadi kaya raya.
+
+Cuba anda bayangkan dua orang sahabat yang masing-masing mempunyai 50 gram emas di tangan.
+
+Seorang menjual emasnya untuk membeli telefon pintar model terbaru yang susut nilai setiap bulan.
+
+Seorang lagi terus menambah gram emasnya dan menukarkannya kepada modal perniagaan yang menguntungkan.
+
+Pesan terakhir guru saya, Tuan Mohd Zulkifli Shafie yang paling mahal ialah bukan emas yang menjadikan kita kaya.
+
+Tetapi ilmu pengurusan kewangan dan disiplin diri kitalah yang menentukan masa depan kita.
+
+Mulakan dengan ilmu yang betul dan 1 gram pertama anda hari ini.
+
+Komen "ILMU" kalau anda nak saya kongsikan panduan percuma simpanan emas.
+
+Mula!`
+  },
+  {
+    id: 1570,
+    siri: "Kisah-03",
+    no: 1,
+    topik: "Zakat & Syariah",
+    tajuk: "Menyesal Tak Beli Dinar RM300 Tahun 2006",
+    tags: ["dinar", "kahwin"],
+    teks: `Ramai orang tangguh simpan emas sebab tunggu harga jatuh murah.
+
+Cuba anda bayangkan anda berdiri di depan kaunter Ar-Rahn pada tahun 2006.
+
+Di depan mata anda ada sekeping syiling 1 Dinar emas berharga RM300, tetapi anda rasa barang sekecil 4.25 gram itu terlalu mahal.
+
+Empat tahun kemudian, sahabat anda tunjukkan syiling 1 Dinar yang sama untuk dijadikan mas kahwin pada harga RM500.
+
+Itulah kisah benar penyesalan awal guru saya, Tuan Mohd Zulkifli Shafie sebelum beliau mula menabung secara konsisten.
+
+Harga emas tidak pernah dianggap murah pada mana-mana zaman, tetapi akan sentiasa terasa murah apabila kita melihatnya semula 5 tahun kemudian.
+
+Jangan ulangi penyesalan menunggu harga murah sehingga tahun terus berlalu.
+
+Komen "MULA" kalau anda nak kunci 1 gram pertama anda hari ini.
+
+Bertindak!`
+  },
+  {
+    id: 1571,
+    siri: "Kisah-03",
+    no: 2,
+    topik: "Kenapa Emas",
+    tajuk: "Perangkap Beli Perak Murah Di Facebook",
+    tags: ["spread", "tunai"],
+    teks: `Tawaran harga logam berharga yang jauh lebih murah daripada pasaran sering memikat hati pembeli baharu.
+
+Bayangkan anda membeli beberapa keping syiling perak luar negara daripada penjual individu di media sosial kerana teruja dengan diskaun tinggi.
+
+Beberapa tahun kemudian, anda perlukan wang tunai dan membawa syiling itu ke kedai emas untuk dijual semula.
+
+Malangnya, jurujual menolak bulat-bulat atau memotong harga lebih 50 peratus kerana tiada jaminan belian balik.
+
+Guru saya, Tuan Mohd Zulkifli Shafie sendiri pernah melalui pengalaman pahit ini pada awal penglibatan beliau.
+
+Sebab itu beliau menekankan agar kita hanya menyimpan emas dan perak melalui platform kukuh seperti Public Gold yang menjamin belian balik dengan spread telus.
+
+Pastikan aset yang anda beli mudah dicairkan apabila anda memerlukan tunai.
+
+Komen "SELAMAT" kalau anda mahu simpan di platform yang terjamin.
+
+Terjamin!`
+  },
+  {
+    id: 1572,
+    siri: "Kisah-03",
+    no: 3,
+    topik: "Kenapa Emas",
+    tajuk: "Kisah Duit Kertas Pokok Pisang Saudagar Balak",
+    tags: ["sejarah"],
+    teks: `Sejarah kewangan sering berulang kepada mereka yang terlalu percaya pada nilai wang kertas.
+
+Cuba anda bayangkan anda seorang saudagar kayu balak yang kaya raya pada zaman pendudukan Jepun.
+
+Dalam simpanan anda ada berguni-guni duit kertas pokok pisang hasil titik peluh perniagaan anda.
+
+Namun sebaik sahaja tentera Jepun menyerah kalah, seluruh guni wang itu bertukar menjadi sampah yang dibuang di umbi pisang.
+
+Kisah benar gemulah ayah mertua YB Husam Musa yang diceritakan guru saya, Tuan Mohd Zulkifli Shafie ini sangat menginsafkan.
+
+Saudagar itu hanya berjaya bangkit semula kerana ibunya masih menyimpan sekeping syiling emas pound Amerika yang dijadikan kancing baju.
+
+Wang kertas boleh hilang nilai sekelip mata, tetapi emas tetap bernilai merentas pemerintahan.
+
+Komen "SEJARAH" kalau anda mahu lindungi kekayaan keluarga anda.
+
+Bernilai!`
+  },
+  {
+    id: 1573,
+    siri: "Kisah-03",
+    no: 4,
+    topik: "Public Gold & GAP",
+    tajuk: "Kejatuhan Ringgit 1997 & 2015",
+    tags: ["krisis", "ringgit", "anak", "tunai"],
+    teks: `Anda mungkin rasa simpanan tunai dalam bank sudah cukup selamat untuk masa depan keluarga.
+
+Cuba anda bayangkan situasi panik krisis kewangan Asia pada tahun 1997 apabila nilai Ringgit jatuh hampir 50 peratus.
+
+Atau bayangkan tahun 2015 apabila nilai Ringgit menyusut lagi 30 peratus dalam tempoh yang singkat.
+
+Kos barangan import, susu anak, dan percutian ke luar negara melonjak tinggi walaupun nombor dalam akaun bank anda tidak berkurang.
+
+Guru saya, Tuan Mohd Zulkifli Shafie mengingatkan bahawa wang kertas kita sentiasa terdedah kepada risiko kejatuhan mata wang.
+
+Sebaliknya, penyimpan emas di Malaysia tersenyum tenang kerana harga emas dalam Ringgit naik melindungi kuasa beli mereka.
+
+Lindungi hasil kerja keras anda dengan aset yang tidak tunduk pada kejatuhan mata wang.
+
+Komen "LINDUNG" kalau anda mahu alihkan simpanan jangka panjang ke emas.
+
+Kebal!`
+  },
+  {
+    id: 1574,
+    siri: "Kisah-03",
+    no: 5,
+    topik: "Kenapa Emas",
+    tajuk: "Tragedi Enam Tahun Kumpul RM35,000 Tapi Tak Cukup",
+    tags: ["gap", "inflasi", "anak", "tunai"],
+    teks: `Menabung wang kertas untuk jangka masa panjang umpama mengisi air ke dalam baldi yang bocor.
+
+Bayangkan seorang bapa yang berdisiplin menyimpan wang tunai sedikit demi sedikit selama 18 tahun demi pendidikan anaknya.
+
+Apabila tiba hari pendaftaran universiti, jumlah simpanannya mencecah RM35,000.
+
+Namun dia terduduk di kaunter pendaftaran apabila diberitahu yuran pengajian kini sudah meningkat hampir dua kali ganda akibat inflasi.
+
+Guru saya, Tuan Mohd Zulkifli Shafie menegaskan bahawa wang kertas gagal menyimpan nilai untuk tempoh melebihi dua tahun.
+
+Jika bapa tersebut menukar simpanannya kepada 1 gram emas sebulan melalui GAP Junior sejak anak lahir, kuasa belinya pasti kekal terpelihara.
+
+Simpan dalam bentuk gram emas supaya nilai masa depan anak anda tidak dirompak inflasi.
+
+Komen "ANAK" kalau anda nak bina tabung pendidikan kalis inflasi.
+
+Terpelihara!`
+  },
+  {
+    id: 1575,
+    siri: "Kisah-03",
+    no: 6,
+    topik: "Strategi Emas",
+    tajuk: "Strategi Hibrid RM15,000 Simpan, RM15,000 Labur",
+    tags: [],
+    teks: `Ramai pemilik emas pening kepala kerana tidak tahu bila masa sesuai untuk menjual emas mereka.
+
+Bayangkan anda mempunyai RM30,000 di tangan dan menukar kesemuanya kepada jongkong emas hari ini.
+
+Apabila harga emas naik sedikit bulan depan, anda berbelah bahagi sama ada mahu menjual untuk ambil untung atau terus menyimpan.
+
+Guru saya, Tuan Mohd Zulkifli Shafie berkongsi strategi pengurusan modal yang sangat kemas untuk anda amalkan.
+
+Bahagikan modal anda kepada dua tabung berbeza sejak hari pertama.
+
+Tabung pertama khusus sebagai penyimpan untuk menambah bilangan gram tanpa peduli harga, manakala tabung kedua khusus sebagai pelabur untuk jual beli apabila harga naik.
+
+Pengasingan matlamat ini membuatkan emosi anda sentiasa stabil.
+
+Komen "STRATEGI" kalau anda nak susun portfolio emas anda dengan betul.
+
+Tenang!`
+  },
+  {
+    id: 1576,
+    siri: "Kisah-03",
+    no: 7,
+    topik: "Penipuan & Keselamatan",
+    tajuk: "Kenapa Emas Tidak Beri Dividen Tahunan",
+    tags: ["inflasi", "rumah", "skim", "tunai"],
+    teks: `Soalan paling kerap saya terima daripada orang baru ialah berapa peratus dividen simpanan emas setiap tahun.
+
+Cuba anda bayangkan anda memiliki sebuah rumah kedai yang disewakan setiap bulan berbanding memiliki seketul emas tulen di dalam peti besi.
+
+Rumah kedai menjana aliran tunai bulanan, manakala emas tidak beranak atau mengeluarkan dividen secara fizikal.
+
+Guru saya, Tuan Mohd Zulkifli Shafie menjelaskan bahawa emas bukanlah alat menjana pendapatan pasif bulanan.
+
+Sebaliknya, fungsi utama emas adalah mengekalkan kuasa beli kekayaan anda dalam jangka masa panjang daripada dimakan inflasi.
+
+Keuntungan emas hanya terhasil apabila anda menjualnya pada harga yang lebih tinggi selepas menyimpannya sekurang-kurangnya dua tahun.
+
+Faham fungsi sebenar emas supaya anda tidak tertipu dengan skim cepat kaya.
+
+Komen "FAHAM" kalau anda nak belajar ilmu emas yang tulen dan telus.
+
+Jelas!`
+  },
+  {
+    id: 1577,
+    siri: "Kisah-03",
+    no: 8,
+    topik: "Public Gold & GAP",
+    tajuk: "Jongkong Emas 12.5kg Di Menara Public Gold TRX",
+    tags: ["kilang"],
+    teks: `Bukan semua syarikat emas di Malaysia mempunyai kekuatan kewangan dan infrastruktur bertaraf antarabangsa.
+
+Cuba anda bayangkan anda melangkah masuk ke lobi Menara Public Gold di pusat kewangan antarabangsa Tun Razak Exchange Kuala Lumpur.
+
+Di hadapan mata anda tersergam sebuah jongkong emas tulen seberat 12.5 kilogram yang diiktiraf standard antarabangsa LBMA.
+
+Malah kilang penulenan emas milik Public Gold di Batu Kawan mampu memproses sehingga 20 tan emas setahun.
+
+Guru saya, Tuan Mohd Zulkifli Shafie sentiasa berpesan agar kita memilih syarikat yang kukuh dan terbukti sejak tahun 2008.
+
+Kekuatan modal inilah yang membolehkan Public Gold melunaskan bayaran belian balik emas pelanggan bernilai RM70 juta hanya dalam masa 3 hari.
+
+Simpan emas anda di tempat yang mempunyai kredibiliti luar biasa.
+
+Komen "KUKUH" kalau anda yakin dengan ekosistem Public Gold.
+
+Meyakinkan!`
+  },
+  {
+    id: 1578,
+    siri: "Kisah-03",
+    no: 9,
+    topik: "Public Gold & GAP",
+    tajuk: "Perbezaan Sebenar Akaun GAP Dengan Emas Digital",
+    tags: ["gap", "rumah", "dinar", "syariah", "emas digital", "cawangan", "tunai"],
+    teks: `Ramai orang keliru dan menyangka Akaun Emas GAP Public Gold sama seperti emas digital di aplikasi bank.
+
+Bayangkan anda mengumpul angka gram emas di dalam sebuah aplikasi pelaburan maya selama tiga tahun.
+
+Apabila anda mahu menuntut emas fizikal ke tangan, anda dikenakan pelbagai syarat rumit atau hanya dibenarkan mengeluarkan wang tunai.
+
+Guru saya, Tuan Mohd Zulkifli Shafie menegaskan bahawa Akaun GAP bukan emas digital spekulasi.
+
+Setiap 1 gram dalam akaun GAP disokong 100 peratus oleh emas fizikal sebenar yang disahkan patuh syariah oleh Amanie Advisors.
+
+Anda boleh mengeluarkan jongkong emas atau dinar fizikal serendah 1 gram di cawangan Public Gold atau terus pos ke rumah anda bila-bila masa.
+
+Beli emas mesti boleh pegang emas fizikalnya di tangan.
+
+Komen "GAP" kalau anda nak mula menabung emas fizikal serendah RM100.
+
+Fizikal!`
+  },
+  {
+    id: 1579,
+    siri: "Kisah-03",
+    no: 10,
+    topik: "Public Gold & GAP",
+    tajuk: "Pos Emas Ke Rumah Dengan Insurans GIT",
+    tags: ["gap", "rumah", "dinar", "hujung minggu", "cawangan"],
+    teks: `Anda mungkin tinggal jauh di kawasan pedalaman yang tiada cawangan kedai emas berdekatan.
+
+Cuba anda bayangkan anda duduk santai di ruang tamu rumah anda pada hujung minggu.
+
+Loceng pintu berbunyi dan kurier menghulurkan bungkusan beralamat rasmi daripada Public Gold.
+
+Apabila anda buka bungkusan tersebut, berkilau sekeping jongkong emas 5 gram atau 1 Dinar tulen di tapak tangan anda.
+
+Dengan perkhidmatan Gold In Transit yang diajar oleh guru saya, Tuan Mohd Zulkifli Shafie.
+
+Setiap penghantaran emas fizikal daripada akaun GAP anda dilindungi insurans sepenuhnya sehingga selamat sampai ke pintu rumah.
+
+Jarak geografi bukan lagi penghalang untuk anda mengumpul aset fizikal.
+
+Komen "POS" kalau anda nak belajar cara keluarkan emas fizikal ke rumah.
+
+Sampai!`
+  },
+  {
+    id: 1580,
+    siri: "Kisah-03",
+    no: 11,
+    topik: "Kewangan Peribadi",
+    tajuk: "Jangan Tukar Semua Duit Gaji Jadi Emas",
+    tags: ["susut nilai", "gaji", "asb", "kecemasan", "tunai"],
+    teks: `Kesilapan paling ramai penyimpan emas baharu buat ialah terlalu bersemangat sehingga habiskan semua duit tunai.
+
+Bayangkan minggu lepas anda baru sahaja menukar seluruh baki gaji anda kepada jongkong emas.
+
+Tiba-tiba hari ini bateri kereta anda kong di tempat kerja dan anda terpaksa menjual semula emas tersebut.
+
+Anda akan rugi pada susut nilai kerana tempoh simpanan belum cukup matang.
+
+Guru saya, Tuan Mohd Zulkifli Shafie menetapkan syarat wajib sebelum anda bermula.
+
+Pastikan anda sudah mempunyai sekurang-kurangnya 3 bulan gaji dalam bentuk tunai cair di bank atau ASB untuk kecemasan segera.
+
+Selebihnya, barulah anda tukarkan simpanan jangka panjang anda kepada emas fizikal dengan tenang.
+
+Komen "TUNAI" kalau anda setuju pengurusan aliran tunai mesti didahulukan.
+
+Bijak!`
+  },
+  {
+    id: 1581,
+    siri: "Kisah-03",
+    no: 12,
+    topik: "Kewangan Peribadi",
+    tajuk: "Emas Sebagai Insurans Kekayaan 15 Peratus",
+    tags: ["hartanah", "saham", "krisis", "azizi ali"],
+    teks: `Orang kaya sentiasa melindungi harta mereka daripada risiko yang tidak nampak di mata kasar.
+
+Cuba anda bayangkan anda mempunyai harta bernilai RM500,000 dalam bentuk hartanah, saham, dan simpanan bank.
+
+Semuanya kelihatan hebat di atas kertas selagi ekonomi negara berjalan lancar.
+
+Pakar kewangan Tuan Azizi Ali bersama guru saya, Tuan Mohd Zulkifli Shafie menasihatkan agar anda memperuntukkan 10 hingga 15 peratus kekayaan bersih ke dalam emas fizikal.
+
+Peruntukan ini bertindak sebagai insurans kekayaan apabila berlaku kejatuhan pasaran saham atau krisis perbankan global.
+
+Apabila aset lain merudum, nilai emas fizikal anda akan melonjak mengimbangi keseluruhan harta anda.
+
+Jangan letakkan semua telur kekayaan anda di dalam satu bakul sistem kewangan.
+
+Komen "INSURANS" kalau anda mahu lindungi portfolio kekayaan anda.
+
+Seimbang!`
+  },
+  {
+    id: 1582,
+    siri: "Kisah-03",
+    no: 13,
+    topik: "Zakat & Syariah",
+    tajuk: "Dinar Emas Sebagai Simpanan Orang Bujang",
+    tags: ["kad kredit", "gaji", "dinar", "ringgit", "bujang"],
+    teks: `Zaman bujang adalah tempoh terbaik untuk membina asas kewangan sebelum memikul tanggungjawab keluarga.
+
+Bayangkan anda baru sahaja tamat belajar dan mula bekerja dengan gaji permulaan yang sederhana.
+
+Setiap bulan rakan-rakan anda sibuk menukar telefon pintar baharu dan melancong menggunakan kad kredit.
+
+Sebaliknya, anda memilih untuk menyisihkan sebahagian gaji untuk mengumpul sekeping syiling 1 Dinar emas setiap beberapa bulan.
+
+Guru saya, Tuan Mohd Zulkifli Shafie selalu berpesan bahawa simpanan dinar ketika bujang adalah penyelamat hari perkahwinan.
+
+Apabila tiba masa untuk meminang dan melangsungkan majlis, anda sudah mempunyai aset bernilai ribuan ringgit tanpa perlu membuat pinjaman peribadi.
+
+Masa bujang anda berlalu dengan penuh bermaruah dan berharta.
+
+Komen "BUJANG" kalau anda nak mula kumpul dinar pertama anda.
+
+Berjaya!`
+  },
+  {
+    id: 1583,
+    siri: "Kisah-03",
+    no: 14,
+    topik: "Strategi Emas",
+    tajuk: "Jangan Buka Sarung Plastik Gold Bar",
+    tags: ["susut nilai", "cawangan"],
+    teks: `Satu tindakan kecil boleh mengurangkan nilai jualan balik jongkong emas anda tanpa anda sedari.
+
+Bayangkan anda baru sahaja menerima jongkong emas 10 gram yang cantik berkilau daripada cawangan Public Gold.
+
+Kerana terlalu teruja nak pegang permukaan emas tulen itu, anda terus mengoyakkan sarung plastik pelindung atau sijilnya.
+
+Apabila anda mahu menjualnya semula nanti, ia akan dikategorikan sebagai emas terpakai dengan potongan susut nilai yang lebih tinggi.
+
+Guru saya, Tuan Mohd Zulkifli Shafie sentiasa mengingatkan penyimpan emas agar menjaga keadaan fizikal emas dengan rapi.
+
+Jangan buka sarung plastik pelindung, jangan bengkokkan, dan simpan di tempat yang kering serta selamat.
+
+Penjagaan yang rapi memastikan anda mendapat harga belian balik tertinggi apabila memerlukannya.
+
+Komen "JAGA" kalau anda baru tahu tip penjagaan jongkong emas ini.
+
+Terpelihara!`
+  },
+  {
+    id: 1584,
+    siri: "Kisah-03",
+    no: 15,
+    topik: "Kewangan Peribadi",
+    tajuk: "Kenapa Orang Kaya Simpan Emas Di Luar Negara",
+    tags: ["susut nilai", "anak"],
+    teks: `Pernahkah anda terfikir mengapa bank pusat di seluruh dunia terus memborong beratus-ratus tan emas setiap tahun?
+
+Cuba anda bayangkan sebuah bilik kebal gergasi yang menyimpan rizab emas negara-negara kuasa besar dunia.
+
+Mereka sendiri mencetak wang kertas, tetapi mereka tidak menyimpan kekayaan negara dalam bentuk wang kertas negara lain.
+
+Guru saya, Tuan Mohd Zulkifli Shafie mendedahkan rahsia ini kepada semua anak muridnya.
+
+Bank pusat tahu bahawa wang fiat boleh dimanipulasi dan susut nilai, sedangkan emas adalah aset rizab terakhir yang tiada risiko pihak ketiga.
+
+Jika bank pusat pun menyimpan emas untuk keselamatan negara, apatah lagi kita sebagai ketua keluarga.
+
+Ikut jejak langkah penyimpan kekayaan sebenar dunia hari ini.
+
+Komen "RIZAB" kalau anda mahu bina rizab emas untuk keluarga anda.
+
+Bijak!`
+  },
+  {
+    id: 1585,
+    siri: "Kisah-03",
+    no: 16,
+    topik: "Keluarga",
+    tajuk: "Emas Kalis Status Muflis & Sitaan",
+    tags: ["hutang", "rumah"],
+    teks: `Ujian kewangan dalam perniagaan boleh melanda sesiapa sahaja tanpa mengira pangkat dan darjat.
+
+Bayangkan seorang usahawan yang berdepan tuntutan mahkamah sehingga semua harta atas namanya disita dan akaun bank dibekukan.
+
+Rumah dan kereta dilelong untuk melangsaikan hutang syarikat yang gagal.
+
+Namun beliau masih mampu memulakan hidup baharu bersama keluarga dengan bermaruah.
+
+Guru saya, Tuan Mohd Zulkifli Shafie menjelaskan bahawa emas fizikal tiada dalam rekod awam atau sistem perbankan.
+
+Ia adalah aset privasi mutlak yang tidak dapat dikesan atau dibekukan secara automatik oleh mana-mana institusi.
+
+Emas fizikal adalah talian hayat terakhir apabila segala aset lain terhenti.
+
+Komen "PRIVASI" kalau anda faham kelebihan aset fizikal luar sistem.
+
+Selamat!`
+  },
+  {
+    id: 1586,
+    siri: "Kisah-03",
+    no: 17,
+    topik: "Kewangan Peribadi",
+    tajuk: "Hentikan Tabiat Menyimpan Di Dalam Tabung Tin",
+    tags: ["rumah"],
+    teks: `Menyimpan syiling atau wang kertas di dalam tabung tin di rumah nampak comel tetapi sebenarnya merugikan.
+
+Cuba anda bayangkan anda menyimpan RM5,000 dalam bentuk wang kertas di bawah bantal selama 10 tahun.
+
+Hari ini anda buka semula tabung tersebut dan mendapati jumlahnya masih kekal RM5,000.
+
+Tetapi apabila anda bawa wang itu ke pasar raya, ia hanya mampu membeli separuh daripada barang yang anda boleh beli 10 tahun lalu.
+
+Guru saya, Tuan Mohd Zulkifli Shafie menyebut wang kertas yang disimpan lama di rumah sebagai kekayaan yang sedang mereput.
+
+Sebaliknya, jika anda tukarkan RM5,000 itu kepada emas fizikal 10 tahun lalu, nilainya kini telah melonjak lebih dua kali ganda.
+
+Jangan simpan wang kertas untuk jangka masa panjang di dalam rumah.
+
+Komen "TUKAR" kalau anda nak alihkan duit tabung anda kepada emas.
+
+Untung!`
+  },
+  {
+    id: 1587,
+    siri: "Kisah-03",
+    no: 18,
+    topik: "Strategi Emas",
+    tajuk: "Beli Emas Ketika Harga Naik Atau Turun?",
+    tags: ["sejarah"],
+    teks: `Ramai orang keliru setiap kali melihat berita harga emas mencatatkan rekod tertinggi dalam sejarah.
+
+Bayangkan anda berdiri di hadapan skrin telefon melihat harga emas hari ini lebih tinggi berbanding bulan lepas.
+
+Dalam hati anda berbisik untuk menunggu harga jatuh sedikit sebelum mula membeli.
+
+Enam bulan berlalu, harga emas terus mendaki naik dan anda masih belum memiliki walau 1 gram pun.
+
+Pesan guru saya, Tuan Mohd Zulkifli Shafie sangat ringkas untuk anda pegang.
+
+Untuk penyimpan jangka panjang, harga emas naik kita beli, harga emas turun kita beli lebih banyak.
+
+Tugas anda bukan meneka harga, tetapi memastikan bilangan gram anda bertambah setiap bulan.
+
+Komen "TAMBAH" kalau anda mahu fokus tambah gram tanpa stres.
+
+Konsisten!`
+  },
+  {
+    id: 1588,
+    siri: "Kisah-03",
+    no: 19,
+    topik: "Zakat & Syariah",
+    tajuk: "Kisah Peniaga Kedai Runcit & Emas Pajak",
+    tags: ["ar-rahnu", "pajak", "syariah", "tunai"],
+    teks: `Modal pusingan adalah nyawa bagi setiap peniaga kecil dan sederhana.
+
+Bayangkan anda seorang peniaga yang mendapat tempahan besar daripada pelanggan tetapi kekurangan modal tunai untuk membeli bahan mentah.
+
+Jika anda memohon pinjaman bank, proses kelulusan mengambil masa berbulan-bulan dan tempahan itu pasti terlepas.
+
+Namun kerana anda rajin menabung emas hasil keuntungan harian perniagaan anda.
+
+Guru saya, Tuan Mohd Zulkifli Shafie mengajar teknik menggunakan pajak gadai patuh syariah Ar-Rahnu.
+
+Anda hanya perlu mencagarkan emas fizikal anda untuk mendapatkan tunai segera dalam masa 15 minit tanpa perlu menjual aset anda.
+
+Selepas mendapat bayaran pelanggan, anda tebus semula emas anda dengan tenang.
+
+Komen "NIAGA" kalau anda peniaga yang nak guna emas sebagai tabung modal.
+
+Pantas!`
+  },
+  {
+    id: 1589,
+    siri: "Kisah-03",
+    no: 20,
+    topik: "Keluarga",
+    tajuk: "Anak Muda & Perangkap Gaya Hidup Mewah",
+    tags: ["gap", "gaji", "anak"],
+    teks: `Generasi muda hari ini terdedah kepada tekanan media sosial untuk kelihatan kaya sebelum waktunya.
+
+Cuba anda bayangkan seorang eksekutif muda yang bergaji RM3,500 tetapi menanggung ansuran kereta mewah dan gajet terkini.
+
+Di media sosial hidupnya nampak bergaya, tetapi baki simpanannya setiap bulan sentiasa negatif.
+
+Guru saya, Tuan Mohd Zulkifli Shafie sering berpesan agar kita mendahulukan pembinaan aset berbanding gaya hidup.
+
+Kawal nafsu berbelanja dan asingkan sekurang-kurangnya 10 peratus daripada gaji ke dalam Akaun Emas GAP setiap bulan.
+
+Biar kelihatan sederhana hari ini asalkan anda memiliki ratusan gram emas di belakang tabir.
+
+Kekayaan sebenar adalah apa yang anda simpan, bukan apa yang anda pamerkan.
+
+Komen "SEDERHANA" kalau anda pilih untuk bina kekayaan sebenar.
+
+Berharta!`
+  },
+  {
+    id: 1590,
+    siri: "Kisah-03",
+    no: 21,
+    topik: "Strategi Emas",
+    tajuk: "Kenapa Harga Beli Dan Harga Jual Emas Berbeza?",
+    tags: ["susut nilai", "spread"],
+    teks: `Ramai pembeli kali pertama terkejut apabila melihat harga belian dan harga jualan balik emas mempunyai perbezaan.
+
+Bayangkan anda membeli seketul emas berharga RM400 hari ini, dan apabila anda semak harga jualan balik ia bernilai RM365.
+
+Perbezaan inilah yang dinamakan susut nilai atau spread bagi menampung kos tempaan dan operasi syarikat.
+
+Guru saya, Tuan Mohd Zulkifli Shafie menjelaskan bahawa susut nilai ini hanya berlaku sekali sahaja seumur hidup.
+
+Sebaik sahaja kenaikan harga emas melepasi peratusan spread tersebut, keseluruhan kenaikan selepas itu adalah keuntungan bersih anda.
+
+Malah semakin besar berat jongkong emas yang anda beli, semakin rendah peratusan susut nilainya.
+
+Faham konsep spread supaya anda lebih yakin menyimpan emas jangka panjang.
+
+Komen "SPREAD" kalau anda nak tahu saiz emas dengan susut nilai paling rendah.
+
+Faham!`
+  },
+  {
+    id: 1591,
+    siri: "Kisah-03",
+    no: 22,
+    topik: "Kenapa Emas",
+    tajuk: "Emas Sebagai Hadiah Persaraan Ibu Bapa",
+    tags: ["gap", "dinar", "kecemasan", "tunai"],
+    teks: `Ibu bapa kita telah mengorbankan masa muda mereka untuk membesarkan kita sehingga berjaya.
+
+Cuba anda bayangkan wajah ayah dan ibu anda apabila menerima sekeping syiling 1 Dinar emas daripada tangan anda.
+
+Berbanding wang tunai yang mungkin mereka simpan di bawah tikar atau habis dibelanjakan untuk cucu.
+
+Kepingan dinar emas itu akan menjadi simpanan kecemasan bernilai tinggi untuk hari tua mereka.
+
+Guru saya, Tuan Mohd Zulkifli Shafie menggalakkan anak-anak menghadiahkan emas kepada ibu bapa sebagai tanda penghargaan.
+
+Anda boleh kumpul sedikit demi sedikit dalam akaun GAP dan keluarkan fizikalnya apabila pulang ke kampung.
+
+Gembirakan hati orang tua anda dengan hadiah yang terus meningkat nilainya.
+
+Komen "IBUAYAH" kalau anda berniat hadiahkan emas untuk mereka.
+
+Mulianya!`
+  },
+  {
+    id: 1592,
+    siri: "Kisah-03",
+    no: 23,
+    topik: "Penipuan & Keselamatan",
+    tajuk: "Jangan Terpedaya Skim Emas Pulangan Tetap",
+    tags: ["kwsp", "skim", "syariah", "tunai"],
+    teks: `Setiap tahun pasti muncul skim pelaburan emas yang menjanjikan hibah bulanan sehingga 10 peratus.
+
+Bayangkan anda melihat rakan sekerja anda menerima duit tunai setiap bulan kononnya hasil keuntungan perdagangan emas.
+
+Anda pun mengeluarkan wang simpanan KWSP anda untuk melabur dalam skim tersebut.
+
+Pada bulan keempat, bayaran terhenti dan penganjur syarikat terus lesap tanpa jejak.
+
+Guru saya, Tuan Mohd Zulkifli Shafie memberi amaran keras tentang skim seperti ini.
+
+Dalam jual beli emas patuh syariah, tiada istilah untung tetap bulanan tanpa usaha perniagaan yang jelas.
+
+Sentiasa pegang prinsip beli emas mesti dapat emas fizikal di tangan.
+
+Komen "WASPADA" kalau anda mahu elakkan diri daripada jerat scammer.
+
+Selamat!`
+  },
+  {
+    id: 1593,
+    siri: "Kisah-03",
+    no: 24,
+    topik: "Zakat & Syariah",
+    tajuk: "Cara Semak Zakat Emas Simpanan Dengan Mudah",
+    tags: ["gap", "zakat", "anak"],
+    teks: `Ramai umat Islam takut menyimpan emas dalam jumlah yang banyak kerana risau tentang urusan zakat.
+
+Bayangkan anda memiliki simpanan emas fizikal melebihi paras nisab 85 gram selama cukup setahun haul.
+
+Sebenarnya, membayar zakat emas adalah tanda bahawa anda sudah tergolong dalam kumpulan pembayar zakat yang diberkati.
+
+Guru saya, Tuan Mohd Zulkifli Shafie sentiasa mengingatkan anak muridnya bahawa zakat menyucikan dan menyuburkan harta.
+
+Kadar zakat emas simpanan hanyalah 2.5 peratus daripada nilai semasa emas tersebut.
+
+Anda boleh menjual sebahagian kecil gram daripada akaun GAP untuk melunaskan zakat dengan sangat mudah.
+
+Harta yang dizakatkan pasti dilindungi keberkatannya oleh Allah.
+
+Komen "ZAKAT" kalau anda impikan tahap simpanan emas sehingga layak berzakat.
+
+Berkat!`
+  },
+  {
+    id: 1594,
+    siri: "Kisah-03",
+    no: 25,
+    topik: "Strategi Emas",
+    tajuk: "Rahsia Membina 100 Gram Emas Pertama",
+    tags: ["gap", "gaji", "bonus", "ringgit", "anak", "kecemasan", "auto-debit", "disiplin"],
+    teks: `Mencapai 100 gram emas pertama adalah titik perubahan besar bagi setiap penyimpan emas.
+
+Cuba anda bayangkan anda memegang sekeping jongkong emas seberat 100 gram yang padu di tapak tangan anda.
+
+Nilainya mencecah puluhan ribu ringgit dan cukup untuk menjadi benteng kecemasan keluarga anda.
+
+Bagaimana cara mencapainya jika anda hanya orang biasa yang makan gaji?
+
+Guru saya, Tuan Mohd Zulkifli Shafie mengajar kaedah disiplin 1 gram 1 bulan menggunakan GAP Auto-Debit.
+
+Gabungkan simpanan bulanan anda dengan duit bonus tahunan, duit raya anak, dan lebihan perbelanjaan.
+
+Sebelum anda sedar, simpanan anda sudah pun mencecah 100 gram pertama.
+
+Komen "100G" kalau anda nak saya bimbing anda capai 100 gram pertama.
+
+Capai!`
+  },
+  {
+    id: 1595,
+    siri: "Kisah-03",
+    no: 26,
+    topik: "Bisnes & Dealer",
+    tajuk: "Peranan Dealer Public Gold Sebagai Pendidik",
+    tags: ["dealer", "g100", "kilang"],
+    teks: `Anda mungkin tertanya-tanya mengapa dealer Public Gold rajin berkongsi ilmu kewangan secara percuma setiap hari.
+
+Bayangkan anda ingin memulakan simpanan emas tetapi tiada siapa yang sudi membimbing anda cara beli, simpan, dan jual semula.
+
+Tanpa bimbingan yang betul, ramai penyimpan tersalah beli produk dan akhirnya kerugian.
+
+Guru saya, Tuan Mohd Zulkifli Shafie melatih semua dealer di bawah rangkaian G100 Network untuk menjadi pendidik emas.
+
+Kami membantu anda membuka akaun secara percuma, menyusun matlamat kewangan, dan membimbing anda seumur hidup tanpa caj tambahan.
+
+Anda mendapat emas pada harga kilang terus daripada Public Gold sambil menerima bimbingan penuh.
+
+Pilih pembimbing yang aktif dan komited menjaga kebajikan simpanan anda.
+
+Komen "DEALER" kalau anda mahu saya bantu bimbing simpanan emas anda.
+
+Bimbing!`
+  },
+  {
+    id: 1596,
+    siri: "Kisah-03",
+    no: 27,
+    topik: "Kenapa Emas",
+    tajuk: "Kenapa Emas Laku Di Seluruh Pelusuk Dunia",
+    tags: ["dinar", "ringgit", "kecemasan", "tunai"],
+    teks: `Pernahkah anda membawa wang Ringgit Malaysia ke negara luar dan sukar menukarnya di pengurup wang?
+
+Bayangkan anda sedang mengembara ke luar negara dan berlaku kecemasan yang memerlukan wang tunai tempatan segera.
+
+Mata wang negara kecil kadangkala ditolak atau dikenakan kadar tukaran yang sangat merugikan.
+
+Sebaliknya, jika anda membawa kepingan dinar atau jongkong emas tulen bersama anda.
+
+Guru saya, Tuan Mohd Zulkifli Shafie menyebut emas sebagai bahasa kewangan antarabangsa yang difahami seluruh manusia.
+
+Di mana sahaja anda pergi, dari Kuala Lumpur hingga ke Makkah atau London, emas sentiasa diterima dan laku ditukar kepada tunai.
+
+Emas memberikan kebebasan bergerak tanpa sempadan mata wang.
+
+Komen "GLOBAL" kalau anda kagum dengan kuasa penerimaan emas di seluruh dunia.
+
+Laku!`
+  },
+  {
+    id: 1597,
+    siri: "Kisah-03",
+    no: 28,
+    topik: "Strategi Emas",
+    tajuk: "Jangan Bandingkan Emas Dengan Saham Atau Kripto",
+    tags: ["saham", "bisnes"],
+    teks: `Setiap instrumen kewangan mempunyai peranan berbeza dalam membina kekayaan seseorang.
+
+Bayangkan anda cuba menggunakan tukul besi untuk memotong kayu, sudah tentu hasilnya tidak menjadi.
+
+Begitu juga apabila anda membandingkan simpanan emas dengan pelaburan saham atau mata wang kripto.
+
+Guru saya, Tuan Mohd Zulkifli Shafie menegaskan bahawa saham dan kripto bertujuan menggandakan kekayaan dengan risiko turun naik yang tinggi.
+
+Manakala emas berfungsi sebagai pelindung kekayaan dan benteng pertahanan terakhir yang stabil.
+
+Orang yang bijak menggunakan keuntungan daripada perniagaan atau pelaburan berisiko untuk dikunci ke dalam emas fizikal.
+
+Gunakan setiap alat kewangan mengikut fungsi asalnya.
+
+Komen "KUNCI" kalau anda mahu kunci keuntungan bisnes anda ke dalam emas.
+
+Tepat!`
+  },
+  {
+    id: 1598,
+    siri: "Kisah-03",
+    no: 29,
+    topik: "Kewangan Peribadi",
+    tajuk: "Langkah Kecil Hari Ini Mengubah Nasib 10 Tahun Lagi",
+    tags: ["gap", "hutang"],
+    teks: `Perubahan besar dalam kewangan keluarga tidak pernah berlaku secara tiba-tiba dalam satu malam.
+
+Cuba anda bayangkan diri anda pada hari ini dibandingkan dengan rakan sebaya anda 10 tahun akan datang.
+
+Hari ini anda bermula dengan langkah kecil menabung RM100 ke dalam Akaun Emas GAP Public Gold.
+
+Rakan anda pula mentertawakan langkah kecil anda kerana menyangka RM100 tidak akan mengubah apa-apa.
+
+Guru saya, Tuan Mohd Zulkifli Shafie sering mengingatkan bahawa kuasa konsistensi bulanan sangat luar biasa.
+
+Selepas 10 tahun, anda memiliki ratusan gram aset fizikal yang bebas hutang, manakala rakan anda masih mencari alasan untuk bermula.
+
+Mulakan langkah pertama anda hari ini walaupun sekecil RM100.
+
+Komen "BERMULA" kalau anda sudah bersedia ambil tindakan hari ini.
+
+Berjaya!`
+  },
+  {
+    id: 1599,
+    siri: "Kisah-03",
+    no: 30,
+    topik: "Bisnes & Dealer",
+    tajuk: "Pesanan Terakhir Mentor Untuk Penyimpan Emas",
+    tags: ["skim", "disiplin", "tunai"],
+    teks: `Jika anda hanya mampu ingat satu sahaja pesanan daripada seluruh perkongsian saya hari ini, peganglah ayat ini.
+
+Bayangkan anda mempunyai peti besi yang penuh dengan jongkong emas, tetapi anda tidak mempunyai ilmu menguruskannya.
+
+Suatu hari anda mungkin menjual semua emas itu hanya kerana terpengaruh dengan emosi atau skim cepat kaya.
+
+Pesan paling keramat daripada guru saya, Tuan Mohd Zulkifli Shafie ialah bukan emas yang menjadikan kita kaya.
+
+Tetapi ilmu pengurusan kewangan yang betul dan disiplin diri kitalah yang mengubah tahap kewangan kita.
+
+Teruskan menuntut ilmu, jaga aliran tunai anda, dan tambah gram emas anda secara konsisten.
+
+Saya sedia membimbing anda langkah demi langkah dari mula sehingga berjaya.
+
+Komen "SAYA BERSEDIA" kalau anda nak saya kongsikan langkah pertama sekarang.
+
+Ilmu!`
+  },
+  {
+    id: 1600,
+    siri: "Kisah-04",
+    no: 1,
+    topik: "Strategi Emas",
+    tajuk: "Tunggu Harga Turun Macam Tunggu Bas Terlepas",
+    tags: [],
+    teks: `Ramai orang terlepas peluang mengumpul ratusan gram emas hanya kerana satu tabiat.
+
+Cuba anda bayangkan anda berdiri di perhentian bas pada waktu pagi untuk ke tempat kerja.
+
+Bas pertama tiba tepat pada masanya, tetapi anda biarkan ia berlalu kerana menyangka bas kedua akan tiba lebih cepat dan lebih selesa.
+
+Dua jam berlalu, tiada lagi bas yang berhenti dan anda akhirnya terpaksa berjalan kaki di bawah terik matahari.
+
+Guru saya, Tuan Mohd Zulkifli Shafie mengingatkan bahawa menunggu harga emas jatuh murah adalah kesilapan klasik penyimpan baharu.
+
+Dalam jangka masa panjang, harga emas sentiasa mendaki naik seiring penyusutan kuasa beli wang kertas.
+
+Jangan biarkan masa berlalu tanpa anda memiliki walau segram pun aset fizikal.
+
+Komen "MULA" kalau anda nak kunci 1 gram pertama anda hari ini.
+
+Bertindak!`
+  },
+  {
+    id: 1601,
+    siri: "Kisah-04",
+    no: 2,
+    topik: "Kenapa Emas",
+    tajuk: "Duit Dalam Bank Macam Ais Batu Di Tengah Panas",
+    tags: ["inflasi"],
+    teks: `Menyimpan wang kertas dalam jumlah besar untuk tempoh bertahun-tahun umpama menyimpan ais batu.
+
+Cuba anda bayangkan anda meletakkan seketul ais batu yang besar di atas meja di bawah cahaya matahari pagi.
+
+Setiap jam yang berlalu, saiz ais batu itu semakin mengecil dan mencair tanpa anda sedari.
+
+Menjelang petang, yang tinggal di atas meja hanyalah lopak air yang tidak lagi mampu menyejukkan dahaga anda.
+
+Guru saya, Tuan Mohd Zulkifli Shafie menyamakan wang kertas dengan ais batu yang mencair dimakan inflasi.
+
+Sebaliknya, menukarkan wang simpanan jangka panjang kepada emas fizikal ibarat menyimpan batu permata yang kekal padu sepanjang zaman.
+
+Lindungi hasil titik peluh anda sebelum kuasa belinya terus mencair.
+
+Komen "LINDUNG" kalau anda mahu selamatkan simpanan anda daripada inflasi.
+
+Padu!`
+  },
+  {
+    id: 1602,
+    siri: "Kisah-04",
+    no: 3,
+    topik: "Kewangan Peribadi",
+    tajuk: "Kisah Gaji Naik Tapi Simpanan Tetap Kosong",
+    tags: ["gap", "gaji"],
+    teks: `Pernahkah anda terfikir mengapa gaji anda hari ini jauh lebih tinggi berbanding lima tahun lepas, tetapi simpanan masih sifar?
+
+Bayangkan hari ini anda menerima surat kenaikan gaji tahunan daripada majikan anda dengan senyuman lebar.
+
+Namun tanpa anda sedari, perbelanjaan harian, harga barang dapur, dan komitmen gaya hidup turut meningkat secara senyap.
+
+Hujung bulan, baki akaun bank anda tetap kembali kepada angka yang sama seperti lima tahun lalu.
+
+Pesan guru saya, Tuan Mohd Zulkifli Shafie, penyakit kewangan paling bahaya ialah apabila pendapatan naik tetapi aset tidak bertambah.
+
+Kunci sebahagian daripada kenaikan gaji anda terus ke dalam Akaun Emas GAP setiap bulan supaya kekayaan anda benar-benar melekat.
+
+Biar kerja keras anda meninggalkan kesan harta yang nyata.
+
+Komen "KUNCI" kalau anda nak mula asingkan kenaikan gaji ke dalam emas.
+
+Melekat!`
+  },
+  {
+    id: 1603,
+    siri: "Kisah-04",
+    no: 4,
+    topik: "Keluarga",
+    tajuk: "Emas Sebagai Benteng Bila Pasangan Diuji Sakit",
+    tags: ["kecemasan", "tunai"],
+    teks: `Kita sentiasa merancang masa depan yang indah, namun ujian kesihatan boleh datang tanpa memberi amaran.
+
+Cuba anda bayangkan suatu pagi pasangan anda disahkan menghidap penyakit serius dan memerlukan rawatan susulan segera.
+
+Pendapatan bulanan keluarga terjejas kerana salah seorang terpaksa bercuti panjang untuk menjaga urusan rawatan.
+
+Dalam keadaan emosi yang tertekan, perkara terakhir yang anda mahu fikirkan ialah masalah kekurangan wang tunai.
+
+Guru saya, Tuan Mohd Zulkifli Shafie sentiasa menekankan bahawa emas fizikal adalah dana kecemasan teragung keluarga.
+
+Setiap kepingan emas yang anda kumpul hari ini boleh dicairkan atau dipajak serta-merta untuk menampung kos sara hidup keluarga.
+
+Bina benteng perlindungan sementara anda masih sihat dan bertenaga.
+
+Komen "BENTENG" kalau anda mahu lindungi masa depan pasangan dan anak-anak.
+
+Tenang!`
+  },
+  {
+    id: 1604,
+    siri: "Kisah-04",
+    no: 5,
+    topik: "Strategi Emas",
+    tajuk: "Jangan Jadi Penonton Kenaikan Harga Emas",
+    tags: ["gap", "ringgit"],
+    teks: `Setiap kali harga emas mencatatkan rekod tertinggi baharu, media sosial akan penuh dengan keluhan orang ramai.
+
+Bayangkan anda duduk di hadapan telefon sambil membaca berita harga emas melonjak lagi tahun ini.
+
+Dalam hati anda berbisik alangkah baiknya jika anda mula menabung sejak tiga tahun lepas.
+
+Namun jika anda masih tidak mengambil sebarang tindakan hari ini, tiga tahun akan datang anda akan mengulangi keluhan yang sama.
+
+Kata guru saya, Tuan Mohd Zulkifli Shafie, keuntungan dalam simpanan emas hanya dinikmati oleh mereka yang bertindak, bukan sekadar pemerhati.
+
+Anda tidak perlu bermula dengan modal puluhan ribu ringgit untuk menjadi pemilik emas.
+
+Mulakan dengan serendah RM100 dalam Akaun Emas GAP Public Gold hari ini juga.
+
+Komen "BERTINDAK" kalau anda tak nak lagi sekadar jadi penonton.
+
+Mula!`
+  },
+  {
+    id: 1605,
+    siri: "Kisah-04",
+    no: 6,
+    topik: "Barang Kemas",
+    tajuk: "Perbezaan Emas 999.9 Dengan Emas Perhiasan 916",
+    tags: ["barang kemas", "susut nilai", "dinar", "916", "999", "kecemasan", "tunai"],
+    teks: `Ramai pembeli baharu keliru antara menyimpan jongkong emas 999.9 dengan membeli barang kemas 916.
+
+Cuba anda bayangkan anda pergi ke kedai emas biasa dan membeli seutas rantai tangan berharga RM3,000 termasuk upah tukang.
+
+Apabila anda mahu menjualnya semula untuk mendapatkan tunai kecemasan, kedai emas memotong susut nilai antara 25 hingga 30 peratus.
+
+Sebaliknya, jika anda mengumpul jongkong emas tulen 999.9 atau Dinar Public Gold.
+
+Guru saya, Tuan Mohd Zulkifli Shafie menjelaskan bahawa susut nilainya jauh lebih rendah sekitar 6 hingga 9 peratus sahaja dan tiada kos upah tukang.
+
+Barang kemas adalah untuk dipakai sebagai perhiasan, manakala emas 999.9 adalah untuk simpanan dan pelaburan jangka panjang.
+
+Pilih jenis emas yang tepat mengikut matlamat kewangan anda.
+
+Komen "999" kalau anda nak fokus kumpul emas pelaburan susut nilai rendah.
+
+Tepat!`
+  },
+  {
+    id: 1606,
+    siri: "Kisah-04",
+    no: 7,
+    topik: "Bisnes & Dealer",
+    tajuk: "Kenapa Orang Berniaga Wajib Simpan Emas",
+    tags: ["ar-rahnu", "gaji", "ringgit", "bisnes", "tunai"],
+    teks: `Peniaga sering terperangkap dengan ilusi melihat wang tunai yang banyak di dalam akaun perniagaan.
+
+Bayangkan bulan ini jualan bisnes anda melonjak tinggi dan baki akaun syarikat mencecah puluhan ribu ringgit.
+
+Kerana rasa selesa, anda mula menukar kereta baharu dan berbelanja tanpa menyedari musim jualan perlahan bakal tiba.
+
+Apabila pasaran merudum, anda terpaksa meminjam wang untuk membayar gaji pekerja dan sewa kedai.
+
+Guru saya, Tuan Mohd Zulkifli Shafie menasihatkan setiap usahawan agar mengalihkan sekurang-kurangnya 10 peratus keuntungan bersih ke dalam emas fizikal.
+
+Emas itu bertindak sebagai rizab penyelamat syarikat dan modal pusingan pantas melalui Ar-Rahnu ketika diperlukan.
+
+Asingkan keuntungan bisnes daripada akaun operasi supaya ia tidak hangus begitu sahaja.
+
+Komen "USAHAWAN" kalau anda peniaga yang nak bina rizab syarikat.
+
+Kukuh!`
+  },
+  {
+    id: 1607,
+    siri: "Kisah-04",
+    no: 8,
+    topik: "Keluarga",
+    tajuk: "Kisah Simpanan Duit Raya Anak Yang Hilang",
+    tags: ["gap", "dinar", "ringgit", "anak"],
+    teks: `Setiap kali musim perayaan, anak-anak kita menerima ratusan ringgit duit raya daripada saudara-mara.
+
+Cuba anda bayangkan apa yang berlaku kepada duit raya anak anda tiga tahun yang lalu.
+
+Jika anda simpan dalam sampul atau tercampur dengan duit belanja harian anda, besar kemungkinan duit itu sudah habis tanpa jejak.
+
+Sebaliknya, bayangkan anda terus memasukkan duit raya tersebut ke dalam akaun GAP Junior atas nama anak anda.
+
+Guru saya, Tuan Mohd Zulkifli Shafie sendiri mengamalkan cara ini untuk kesemua lapan orang anak beliau.
+
+Setiap tahun duit raya mereka bertukar menjadi kepingan dinar dan jongkong emas fizikal yang kekal nilainya sehingga mereka dewasa.
+
+Jadilah pengurus amanah yang bijak untuk harta anak-anak anda.
+
+Komen "DUITRAYA" kalau anda nak mula tukarkan duit anak kepada emas.
+
+Amanah!`
+  },
+  {
+    id: 1608,
+    siri: "Kisah-04",
+    no: 9,
+    topik: "Kewangan Peribadi",
+    tajuk: "Emas Membeli Ketenangan Fikiran Di Waktu Malam",
+    tags: ["rumah", "kecemasan"],
+    teks: `Kekayaan sebenar tidak diukur pada kereta mewah yang dipandu, tetapi pada lena tidur anda di waktu malam.
+
+Cuba anda bayangkan anda berbaring di atas katil pada pukul 12 tengah malam sebelum melelapkan mata.
+
+Fikiran anda langsung tidak terganggu memikirkan bagaimana mahu membayar bil kecemasan atau kos membaiki rumah jika berlaku kerosakan.
+
+Kerana anda tahu di belakang anda ada simpanan emas fizikal yang mencukupi untuk menampung keperluan keluarga selama setahun.
+
+Guru saya, Tuan Mohd Zulkifli Shafie selalu menyebut bahawa emas memberikan ketenangan emosi yang tidak mampu dibeli dengan wang.
+
+Apabila emosi anda tenang, anda dapat membuat keputusan kerjaya dan perniagaan yang jauh lebih bijak.
+
+Bina ketenangan hidup anda satu gram demi satu gram bermula hari ini.
+
+Komen "TENANG" kalau anda mahukan kebebasan daripada tekanan kewangan.
+
+Damai!`
+  },
+  {
+    id: 1609,
+    siri: "Kisah-04",
+    no: 10,
+    topik: "Kewangan Peribadi",
+    tajuk: "Jangan Pinjam Bank Untuk Beli Emas",
+    tags: ["hutang", "kecemasan"],
+    teks: `Semangat untuk mengumpul emas dengan cepat kadangkala membuatkan seseorang mengambil jalan pintas yang berbahaya.
+
+Bayangkan anda memohon pinjaman peribadi bank sebanyak RM20,000 semata-mata untuk membeli jongkong emas sekaligus.
+
+Setiap bulan anda terpaksa menanggung bayaran ansuran pinjaman beserta kadar faedah yang tinggi.
+
+Jika berlaku kecemasan dan harga emas ketika itu belum cukup tinggi, anda terpaksa menjual emas tersebut dalam keadaan rugi.
+
+Larangan keras daripada guru saya, Tuan Mohd Zulkifli Shafie ialah jangan sesekali berhutang untuk membeli emas.
+
+Gunakan duit lebihan pendapatan bulanan anda sendiri secara konsisten walaupun bermula dengan nilai RM100.
+
+Simpanan emas sepatutnya membebaskan anda daripada hutang, bukan menambah beban baharu.
+
+Komen "BEBAS" kalau anda setuju simpan emas guna duit lebihan sendiri.
+
+Selamat!`
+  },
+  {
+    id: 1610,
+    siri: "Kisah-04",
+    no: 11,
+    topik: "Penipuan & Keselamatan",
+    tajuk: "Cara Mudah Elak Terbeli Emas Palsu",
+    tags: ["ar-rahnu", "palsu", "cawangan"],
+    teks: `Kebimbangan utama pembeli baharu ialah takut tertipu membeli jongkong emas palsu yang disadur nipis.
+
+Bayangkan anda membeli seketul jongkong emas daripada pihak tidak dikenali tanpa sebarang sijil ketulenan yang sah.
+
+Apabila anda membawanya ke kaunter Ar-Rahnu untuk diuji menggunakan mesin ketumpatan, pegawai memaklumkan ia hanyalah logam tembaga bersadur emas.
+
+Segala wang simpanan anda hangus sekelip mata akibat kelalaian memilih saluran belian.
+
+Guru saya, Tuan Mohd Zulkifli Shafie mewajibkan kita membeli terus daripada pengeluar diiktiraf seperti Public Gold.
+
+Setiap produk Public Gold mempunyai nombor siri unik, sijil ketulenan yang disahkan assayer bertauliah, dan diiktiraf di seluruh cawangan Ar-Rahnu.
+
+Jangan ambil risiko mempertaruhkan wang titik peluh anda.
+
+Komen "TULEN" kalau anda mahu beli emas terus daripada syarikat diiktiraf.
+
+Sahih!`
+  },
+  {
+    id: 1611,
+    siri: "Kisah-04",
+    no: 12,
+    topik: "Strategi Emas",
+    tajuk: "Kenapa Harga Emas Naik Bila Dunia Bergolak?",
+    tags: ["saham", "krisis"],
+    teks: `Setiap kali berlaku peperangan atau ketegangan geopolitik dunia, berita pasti melaporkan harga emas melonjak mendadak.
+
+Cuba anda bayangkan pelabur-pelabur besar dunia mula menarik keluar modal mereka daripada pasaran saham yang tidak menentu.
+
+Ke manakah mereka memindahkan kekayaan bernilai bilion dolar tersebut untuk berlindung?
+
+Mereka memborong emas fizikal kerana emas adalah satu-satunya aset yang tidak bergantung pada janji mana-mana kerajaan.
+
+Guru saya, Tuan Mohd Zulkifli Shafie menerangkan bahawa emas adalah aset perlindungan selamat ketika dunia dilanda krisis.
+
+Apabila ketidaktentuan ekonomi berlaku, nilai wang kertas terancam tetapi nilai emas terus mengukuh.
+
+Sediakan payung emas untuk keluarga anda sebelum ribut ekonomi melanda.
+
+Komen "LINDUNG" kalau anda mahu bina aset kalis krisis dunia.
+
+Kukuh!`
+  },
+  {
+    id: 1612,
+    siri: "Kisah-04",
+    no: 13,
+    topik: "Kewangan Peribadi",
+    tajuk: "Tukar Tabiat Beli Kopi Mahal Kepada Gram Emas",
+    tags: ["gap", "ringgit"],
+    teks: `Perubahan besar dalam kewangan bermula daripada mengawal perbelanjaan kecil yang berulang setiap hari.
+
+Bayangkan anda membelanjakan RM15 setiap hari bekerja untuk membeli kopi berjenama dan snek petang.
+
+Dalam sebulan, tanpa anda sedari, lebih RM300 telah habis mengalir begitu sahaja tanpa meninggalkan sebarang nilai.
+
+Cuba anda kurangkan kekerapan itu dan alihkan RM150 sebulan ke dalam Akaun Emas GAP Public Gold.
+
+Guru saya, Tuan Mohd Zulkifli Shafie sering mengingatkan bahawa kekayaan dibina dengan menukar perbelanjaan hangus kepada aset kekal.
+
+Selepas tiga tahun, duit kopi tersebut telah bertukar menjadi puluhan gram emas fizikal yang bernilai ribuan ringgit.
+
+Kawal perbelanjaan kecil hari ini demi keselesaan besar pada masa hadapan.
+
+Komen "UBAH" kalau anda nak tukar tabiat bocor kepada simpanan emas.
+
+Bijak!`
+  },
+  {
+    id: 1613,
+    siri: "Kisah-04",
+    no: 14,
+    topik: "Kewangan Peribadi",
+    tajuk: "Emas Membantu Anda Disiplin Menyimpan Tanpa Gagal",
+    tags: ["gap", "psikologi", "disiplin", "hujung minggu"],
+    teks: `Ramai orang gagal menyimpan wang bukan kerana tiada ilmu, tetapi kerana terlalu mudah mengeluarkan semula simpanan.
+
+Bayangkan anda membuka akaun simpanan biasa di bank dan berazam tidak akan menyentuh duit tersebut.
+
+Namun apabila melihat promosi jualan murah hujung minggu, anda hanya perlukan sepuluh saat untuk memindahkan duit itu dan berbelanja.
+
+Berbeza apabila anda menyimpan emas fizikal di dalam peti simpanan atau akaun GAP Public Gold.
+
+Guru saya, Tuan Mohd Zulkifli Shafie menjelaskan bahawa emas mempunyai aura psikologi yang membuatkan pemiliknya sayang untuk menjualnya.
+
+Anda hanya akan mencairkan emas tersebut apabila benar-benar berdepan keperluan mendesak atau mencapai matlamat besar.
+
+Gunakan kelebihan psikologi emas untuk mengunci kekayaan anda.
+
+Komen "DISIPLIN" kalau simpanan bank anda selalu bocor sebelum hujung bulan.
+
+Kebal!`
+  },
+  {
+    id: 1614,
+    siri: "Kisah-04",
+    no: 15,
+    topik: "Strategi Emas",
+    tajuk: "Jangan Jual Emas Hanya Kerana Harga Naik Sedikit",
+    tags: ["haji", "hartanah", "kecemasan", "disiplin", "tunai"],
+    teks: `Kesilapan biasa penyimpan baharu ialah tergesa-gesa menjual emas sebaik sahaja melihat keuntungan RM50.
+
+Bayangkan anda telah menyimpan sekeping jongkong emas 10 gram selama setahun dengan penuh disiplin.
+
+Apabila harga emas naik sedikit, anda terus menjualnya untuk mendapatkan wang tunai dan membelanjakannya untuk membeli gajet.
+
+Enam bulan kemudian, harga emas melonjak jauh lebih tinggi dan anda menyesal kerana sudah tiada lagi emas di tangan.
+
+Pesan guru saya, Tuan Mohd Zulkifli Shafie, jangan jual emas kecuali untuk tiga tujuan utama sahaja.
+
+Pertama untuk menukarnya kepada aset lain seperti hartanah, kedua untuk mencapai matlamat seperti Haji, dan ketiga untuk kecemasan selepas tunai habis.
+
+Pegang emas anda selama mungkin agar kuasa kompaunnya bekerja untuk anda.
+
+Komen "PEGANG" kalau anda faham bila masa sebenar untuk menjual emas.
+
+Matlamat!`
+  },
+  {
+    id: 1615,
+    siri: "Kisah-04",
+    no: 16,
+    topik: "Kewangan Peribadi",
+    tajuk: "Kisah Pencen Swasta Tanpa Dana Pencen Kerajaan",
+    tags: ["inflasi", "gaji", "kwsp"],
+    teks: `Pekerja sektor swasta menghadapi cabaran besar apabila tamat tempoh perkhidmatan pada usia persaraan.
+
+Cuba anda bayangkan hari terakhir anda melangkah keluar dari pejabat selepas 30 tahun bekerja.
+
+Tiada lagi gaji bulanan yang masuk secara automatik seperti kakitangan kerajaan yang menerima pencen.
+
+Jika anda hanya bergantung pada simpanan KWSP tanpa perancangan tambahan, dana tersebut berisiko habis dalam masa beberapa tahun sahaja.
+
+Guru saya, Tuan Mohd Zulkifli Shafie menggalakkan pekerja swasta membina tabung pencen kedua melalui simpanan emas konsisten.
+
+Jika anda menabung 1 gram setiap bulan selama 25 tahun bekerja, anda akan bersara dengan 300 gram emas bebas inflasi.
+
+Rancang persaraan anda sendiri sementara anda masih mempunyai gaji bulanan.
+
+Komen "SWASTA" kalau anda pekerja swasta yang nak bina tabung persaraan.
+
+Terjamin!`
+  },
+  {
+    id: 1616,
+    siri: "Kisah-04",
+    no: 17,
+    topik: "Public Gold & GAP",
+    tajuk: "Kenapa Public Gold Menjadi Pilihan Utama Di Malaysia?",
+    tags: ["susut nilai", "penipuan", "syariah", "cawangan"],
+    teks: `Memilih syarikat emas yang salah boleh menyebabkan anda kerugian pada susut nilai atau risiko penipuan.
+
+Bayangkan anda melabur dalam sebuah syarikat kecil yang tiba-tiba menutup operasi selepas dua tahun beroperasi.
+
+Anda terpaksa mencari kedai emas lain yang hanya mahu membeli emas anda pada harga lebur yang sangat rendah.
+
+Sebab itulah guru saya, Tuan Mohd Zulkifli Shafie memilih dan membimbing masyarakat melalui Public Gold sejak tahun 2010.
+
+Public Gold mempunyai lebih 20 cawangan di seluruh negara, sistem pembelian 24 jam, pengesahan patuh syariah, dan jaminan belian balik walaupun emas calar.
+
+Malah lebih dua juta pelanggan telah mempercayai platform ini untuk membina simpanan emas mereka.
+
+Pastikan anda bermula di landasan yang kukuh dan dipercayai.
+
+Komen "PUBLICGOLD" kalau anda nak saya bantu daftarkan akaun percuma.
+
+Dipercayai!`
+  },
+  {
+    id: 1617,
+    siri: "Kisah-04",
+    no: 18,
+    topik: "Kewangan Peribadi",
+    tajuk: "Bina Tabung Baik Pulih Rumah Tanpa Pinjaman",
+    tags: ["hutang", "kad kredit", "rumah", "kecemasan", "tunai"],
+    teks: `Setiap pemilik rumah pasti akan berdepan kos penyelenggaraan besar selepas beberapa tahun menduduki kediaman.
+
+Bayangkan suatu hari bumbung rumah anda bocor teruk atau sistem paip utama pecah dan memerlukan kos pembaikan RM8,000.
+
+Jika anda tidak mempunyai tabung khas, anda mungkin terpaksa menggunakan kad kredit dengan kadar faedah yang tinggi.
+
+Sebaliknya, bayangkan anda telah mewujudkan tabung penyelenggaraan rumah dalam bentuk gram emas sejak hari pertama berpindah.
+
+Mengikut prinsip pengurusan kewangan guru saya, Tuan Mohd Zulkifli Shafie, setiap matlamat jangka sederhana patut disimpan dalam emas.
+
+Anda hanya perlu mencairkan sebahagian gram emas tersebut untuk melangsaikan bayaran kontraktor secara tunai.
+
+Rumah kembali selesa tanpa menambah sebarang komitmen hutang bulanan.
+
+Komen "RUMAH" kalau anda nak bina tabung kecemasan kediaman anda.
+
+Selesa!`
+  },
+  {
+    id: 1618,
+    siri: "Kisah-04",
+    no: 19,
+    topik: "Strategi Emas",
+    tajuk: "Simpanan Emas Untuk Suri Rumah Sepenuh Masa",
+    tags: ["gap", "rumah"],
+    teks: `Suri rumah adalah pengurus kewangan paling penting dalam memastikan kestabilan ekonomi sesebuah keluarga.
+
+Bayangkan seorang suri rumah yang setiap bulan menerima wang belanja dapur daripada suaminya.
+
+Dengan pengurusan yang cermat, beliau menyisihkan baki RM100 setiap bulan tanpa menjejaskan keperluan makan minum keluarga.
+
+Duit tersebut terus dimasukkan ke dalam Akaun Emas GAP miliknya sendiri secara atas talian dari rumah.
+
+Guru saya, Tuan Mohd Zulkifli Shafie berkongsi banyak kisah suri rumah yang berjaya mengumpul puluhan gram emas hasil berjimat cermat.
+
+Simpanan tersembunyi ini akhirnya menjadi penyelamat besar apabila suami menghadapi masalah kewangan di tempat kerja.
+
+Suri rumah juga mampu memiliki harta sendiri apabila mempunyai ilmu yang betul.
+
+Komen "SURIRUMAH" kalau anda nak mula menabung emas dari rumah.
+
+Hebat!`
+  },
+  {
+    id: 1619,
+    siri: "Kisah-04",
+    no: 20,
+    topik: "Strategi Emas",
+    tajuk: "Jangan Terlalu Taksub Dengan Harga Emas Harian",
+    tags: ["disiplin"],
+    teks: `Memeriksa harga emas setiap pagi tidak akan menambah walau satu miligram pun berat simpanan anda.
+
+Bayangkan seorang penyimpan emas yang setiap hari resah melihat carta turun naik harga emas dunia di telefon.
+
+Apabila harga turun sedikit dia berasa rugi, apabila harga naik dia berasa menyesal tidak membeli lebih banyak semalam.
+
+Emosi yang tidak stabil ini hanya memenatkan minda dan mengganggu fokus kerja hakiki anda.
+
+Nasihat guru saya, Tuan Mohd Zulkifli Shafie sangat menenangkan jiwa.
+
+Bagi penyimpan jangka panjang, tutup aplikasi graf harian dan fokus sahaja pada pertambahan bilangan gram setiap bulan.
+
+Biar masa dan disiplin yang bekerja menggandakan nilai kekayaan anda.
+
+Komen "FOKUS" kalau anda nak simpan emas dengan hati yang lapang.
+
+Tenang!`
+  },
+  {
+    id: 1620,
+    siri: "Kisah-04",
+    no: 21,
+    topik: "Keluarga",
+    tajuk: "Emas Sebagai Modal Pendidikan Kemahiran Anak",
+    tags: ["ringgit", "anak"],
+    teks: `Selain yuran universiti, anak-anak kita juga memerlukan dana untuk mengembangkan bakat dan kemahiran mereka.
+
+Cuba anda bayangkan anak anda menunjukkan minat mendalam dalam bidang pengaturcaraan komputer atau kejuruteraan robotik.
+
+Namun kos membeli peralatan komputer berprestasi tinggi dan menyertai kursus khas mencecah ribuan ringgit.
+
+Kerana anda telah menyediakan tabung emas khusus untuk masa depan anak sejak mereka kecil.
+
+Guru saya, Tuan Mohd Zulkifli Shafie menegaskan bahawa simpanan emas memberi ibu bapa kuasa untuk menyokong potensi terbaik anak.
+
+Anda mampu menyediakan peluang pendidikan terbaik tanpa perlu menolak impian mereka atas alasan kekangan wang.
+
+Laburkan dalam masa depan anak anda bermula dengan 1 gram pertama.
+
+Komen "POTENSI" kalau anda nak sediakan dana terbaik untuk anak-anak.
+
+Terjamin!`
+  },
+  {
+    id: 1621,
+    siri: "Kisah-04",
+    no: 22,
+    topik: "Kenapa Emas",
+    tajuk: "Kenapa Emas Tidak Perlukan Penyelenggaraan?",
+    tags: ["gap", "rumah", "999", "cukai"],
+    teks: `Setiap aset fizikal mempunyai kos penjagaan yang berbeza sepanjang tempoh anda memilikinya.
+
+Bayangkan anda membeli sebuah kereta mewah atau memiliki beberapa buah rumah sewa.
+
+Anda perlu membayar cukai jalan, insurans tahunan, cukai pintu, dan kos membaiki kerosakan yang berlaku saban tahun.
+
+Bandingkan pula dengan memiliki sekeping jongkong emas tulen 999.9 di dalam simpanan anda.
+
+Guru saya, Tuan Mohd Zulkifli Shafie menerangkan bahawa emas tidak berkarat, tidak lapuk, tidak rosak, dan tidak memerlukan kos penyelenggaraan.
+
+Malah jika anda menyimpannya di dalam Akaun Emas GAP Public Gold, kos simpanannya adalah percuma tanpa had masa.
+
+Emas adalah aset fizikal paling ringkas dan mudah diuruskan oleh sesiapa sahaja.
+
+Komen "MUDAH" kalau anda sukakan aset yang bebas kos penyelenggaraan.
+
+Ringkas!`
+  },
+  {
+    id: 1622,
+    siri: "Kisah-04",
+    no: 23,
+    topik: "Kewangan Peribadi",
+    tajuk: "Cara Mengelak Duit Bonus Tahunan Hangus Begitu Saja",
+    tags: ["bonus", "durian"],
+    teks: `Setiap kali hujung tahun atau musim pembayaran bonus tiba, pusat beli-belah pasti sesak dengan orang ramai.
+
+Bayangkan anda menerima bonus tahunan sebanyak RM5,000 hasil kerja keras sepanjang tahun.
+
+Tanpa perancangan awal, duit tersebut habis digunakan untuk menukar aksesori kereta, makan mewah, dan membeli barang kehendak.
+
+Sebulan kemudian, baki bonus itu sifar dan anda kembali menunggu bonus tahun hadapan.
+
+Pesan guru saya, Tuan Mohd Zulkifli Shafie, setiap kali mendapat durian runtuh atau bonus, terus tukarkan separuh daripadanya kepada emas.
+
+Dengan cara ini, anda masih dapat menikmati hasil titik peluh anda sambil memastikan sebahagian besar bonus tersebut kekal menjadi harta.
+
+Ubah cara anda menguruskan bonus tahun ini agar tidak menyesal kemudian hari.
+
+Komen "BONUS" kalau anda nak kunci duit bonus anda dalam bentuk emas.
+
+Kekal!`
+  },
+  {
+    id: 1623,
+    siri: "Kisah-04",
+    no: 24,
+    topik: "Kewangan Peribadi",
+    tajuk: "Emas Membantu Anda Berkata Tidak Pada Hutang Jahat",
+    tags: ["hutang", "kad kredit", "anak", "kecemasan", "tunai"],
+    teks: `Ramai orang terjebak dengan hutang kad kredit dan pinjaman peribadi hanya kerana tiada simpanan kecemasan.
+
+Cuba anda bayangkan telefon pintar anda terjatuh dan rosak teruk sedangkan ia sangat penting untuk urusan kerja harian.
+
+Jika poket anda kosong, jurujual akan memujuk anda membeli telefon baharu secara ansuran bulanan selama tiga tahun.
+
+Akhirnya anda membayar harga jauh lebih mahal disebabkan kadar faedah yang tersembunyi.
+
+Guru saya, Tuan Mohd Zulkifli Shafie melatih anak muridnya hidup bebas daripada hutang jahat dengan membina tabung emas.
+
+Apabila mempunyai simpanan emas, anda sentiasa mampu membeli keperluan secara tunai dengan harga diskaun terbaik.
+
+Bebaskan diri anda daripada belenggu bayaran ansuran bulanan.
+
+Komen "TUNAI" kalau anda mahu hidup bebas daripada hutang konsumtif.
+
+Merdeka!`
+  },
+  {
+    id: 1624,
+    siri: "Kisah-04",
+    no: 25,
+    topik: "Bisnes & Dealer",
+    tajuk: "Rahsia Membina Rangkaian Pendapatan Pasif Bersama G100",
+    tags: ["rumah", "dealer", "g100"],
+    teks: `Pernahkah anda terfikir bagaimana anda boleh menjana pendapatan tambahan sambil membantu orang lain menyimpan emas?
+
+Bayangkan anda berkongsi kebaikan menabung emas dengan rakan sekerja dan ahli keluarga anda.
+
+Setiap kali mereka menabung di Public Gold di bawah bimbingan anda, syarikat membayar insentif komisen terus ke akaun anda.
+
+Di bawah sistem G100 Network yang diasaskan oleh guru saya, Tuan Mohd Zulkifli Shafie.
+
+Anda dibekalkan dengan latihan lengkap, bahan perkongsian, dan sistem sokongan untuk membina empayar perniagaan emas dari rumah.
+
+Anda tidak perlu menyimpan stok di rumah dan tidak perlu menguruskan penghantaran barang.
+
+Jadikan minat anda berkongsi ilmu kewangan sebagai sumber pendapatan kedua yang berkat.
+
+Komen "BISNESPG" kalau anda nak tahu syarat menjadi dealer Public Gold.
+
+Peluang!`
+  },
+  {
+    id: 1625,
+    siri: "Kisah-04",
+    no: 26,
+    topik: "Kewangan Peribadi",
+    tajuk: "Kenapa Emas Sesuai Untuk Orang Yang Boros?",
+    tags: ["tunai"],
+    teks: `Jika anda seorang yang sukar mengawal nafsu berbelanja apabila melihat duit tunai, emas adalah ubat paling mujarab.
+
+Bayangkan setiap kali melihat baki RM500 dalam akaun bank, fikiran anda mula merancang untuk membeli baju atau gajet baharu.
+
+Namun apabila anda menukarkan RM500 tersebut kepada sekeping jongkong emas 1 gram Public Gold.
+
+Sifat semula jadi manusia akan berasa sayang untuk menjual aset tersebut semata-mata untuk membeli barang kehendak.
+
+Guru saya, Tuan Mohd Zulkifli Shafie sering menyarankan orang yang boros supaya segera menukar duit tunai kepada emas.
+
+Lama-kelamaan, tabiat boros anda akan bertukar menjadi ketagihan baharu iaitu ketagihan menambah koleksi gram emas.
+
+Rawat kebocoran kewangan anda dengan menukar bentuk simpanan anda.
+
+Komen "BOROS" kalau anda nak ubah tabiat berbelanja kepada menyimpan.
+
+Sembuh!`
+  },
+  {
+    id: 1626,
+    siri: "Kisah-04",
+    no: 27,
+    topik: "Kewangan Peribadi",
+    tajuk: "Jangan Tunggu Kaya Baru Nak Simpan Emas",
+    tags: ["gap", "gaji", "ringgit", "kilang"],
+    teks: `Salah faham paling besar dalam masyarakat kita ialah menyangka emas hanya untuk golongan kaya dan berpendapatan tinggi.
+
+Cuba anda bayangkan seorang operator kilang atau kerani biasa yang memulakan simpanan dengan RM100 sebulan.
+
+Beliau tidak menunggu gaji mencecah puluhan ribu ringgit baru mahu membuka akaun emas.
+
+Sebaliknya, beliau menabung secara konsisten sedikit demi sedikit setiap bulan tanpa pernah ponteng.
+
+Guru saya, Tuan Mohd Zulkifli Shafie sering menegaskan bahawa kita tidak perlu kaya untuk mula menyimpan emas, tetapi kita perlu menyimpan emas untuk menjadi kaya.
+
+Sistem Akaun Emas GAP Public Gold direka khusus agar semua lapisan masyarakat mampu memiliki emas fizikal.
+
+Mulakan dengan kemampuan anda hari ini dan biarkan masa membina kekayaan anda.
+
+Komen "MAMPU" kalau anda nak mula menabung serendah RM100 hari ini.
+
+Boleh!`
+  },
+  {
+    id: 1627,
+    siri: "Kisah-04",
+    no: 28,
+    topik: "Kenapa Emas",
+    tajuk: "Kisah Kejatuhan Mata Wang Dunia Dalam Sejarah",
+    tags: ["sejarah"],
+    teks: `Sejarah membuktikan bahawa tiada satu pun mata wang kertas di dunia yang kekal bertahan selama-lamanya.
+
+Cuba anda bayangkan penduduk di negara yang mengalami hiperinflasi di mana sekeping roti berharga jutaan unit mata wang tempatan.
+
+Orang ramai terpaksa membawa wang kertas di dalam kereta sorong semata-mata untuk membeli barang keperluan harian.
+
+Dalam keadaan ekonomi yang lumpuh itu, hanya mereka yang memiliki emas fizikal mampu meneruskan kehidupan dengan selesa.
+
+Guru saya, Tuan Mohd Zulkifli Shafie mengingatkan kita agar sentiasa belajar daripada sejarah ekonomi dunia.
+
+Menyimpan sebahagian harta dalam bentuk emas adalah langkah berjaga-jaga yang paling rasional bagi setiap ketua keluarga.
+
+Jangan pertaruhkan seluruh masa depan keluarga anda pada sekeping kertas.
+
+Komen "SEJARAH" kalau anda mahu lindungi masa depan kewangan keluarga.
+
+Waspada!`
+  },
+  {
+    id: 1628,
+    siri: "Kisah-04",
+    no: 29,
+    topik: "Strategi Emas",
+    tajuk: "Hadiahkan Diri Sendiri Aset Setiap Hujung Bulan",
+    tags: [],
+    teks: `Kita sering menghadiahkan penat lelah bekerja kita kepada pemilik kedai makan, syarikat telekomunikasi, dan bank.
+
+Bayangkan pada hujung bulan ini, selepas anda melangsaikan semua bil dan komitmen wajib keluarga.
+
+Anda menghadiahkan diri anda sendiri sekeping jongkong emas 1 gram sebagai tanda penghargaan atas usaha keras anda.
+
+Anda pegang kepingan emas itu dan berasa bangga kerana mempunyai bukti nyata hasil kerja anda bulan ini.
+
+Guru saya, Tuan Mohd Zulkifli Shafie mengajar prinsip bayar diri sendiri terlebih dahulu sebelum berbelanja untuk orang lain.
+
+Apabila anda menjadikan simpanan emas sebagai hadiah bulanan, anda akan sentiasa bersemangat untuk bekerja dan menambah pendapatan.
+
+Hargai diri anda dengan aset yang kekal bernilai sepanjang hayat.
+
+Komen "HADIAH" kalau anda nak mula hadiahkan 1 gram emas untuk diri sendiri.
+
+Bangga!`
+  },
+  {
+    id: 1629,
+    siri: "Kisah-04",
+    no: 30,
+    topik: "Strategi Emas",
+    tajuk: "Satu Keputusan Kecil Hari Ini Menentukan 5 Tahun Akan Datang",
+    tags: ["ringgit"],
+    teks: `Lima tahun dari sekarang akan tetap tiba sama ada anda bersedia ataupun tidak.
+
+Cuba anda bayangkan diri anda berdiri di hadapan cermin tepat lima tahun dari hari ini.
+
+Jika anda bertindak membuka akaun dan menabung 1 gram sebulan bermula hari ini, anda sudah memiliki 60 gram emas fizikal.
+
+Nilainya ketika itu sudah mencecah puluhan ribu ringgit dan menjadi benteng kukuh untuk keluarga anda.
+
+Pesan guru saya, Tuan Mohd Zulkifli Shafie, perbezaan antara orang yang berjaya dengan orang yang masih di takuk lama hanyalah pada tindakan pertama.
+
+Jangan tangguhkan lagi niat baik anda untuk membina kewangan yang lebih sihat dan diberkati.
+
+Saya sedia membimbing anda langkah demi langkah dari mula sehingga anda berjaya.
+
+Komen "SAYA NAK" kalau anda bersedia mulakan 1 gram pertama anda hari ini.
+
+Bertindak!`
+  },
+  {
+    id: 1630,
+    siri: "Kisah-05",
+    no: 1,
+    topik: "Kenapa Emas",
+    tajuk: "Duit Kertas Dalam Dompet Macam Air Dalam Penapis",
+    tags: ["gap", "gaji", "tunai"],
+    teks: `Gaji masuk setiap hujung bulan, tetapi menjelang minggu kedua baki akaun bank anda sudah mula kering.
+
+Cuba anda bayangkan anda cuba menadah air paip yang deras menggunakan sehelai penapis teh yang berlubang halus.
+
+Seberapa banyak pun air yang anda curahkan dari atas, semuanya tetap mengalir keluar di bahagian bawah tanpa bertakung.
+
+Begitulah nasib wang kertas apabila dibiarkan terdedah dalam akaun perbelanjaan harian tanpa ditukar kepada aset.
+
+Guru saya, Tuan Mohd Zulkifli Shafie mengajar bahawa emas berfungsi sebagai bekas kedap udara yang mengunci aliran tunai anda.
+
+Sebaik sahaja anda menukarkan wang kepada gram emas dalam Akaun Emas GAP, kebocoran kewangan anda berhenti serta-merta.
+
+Tutup kebocoran gaji anda hari ini sebelum penat lelah anda hilang tanpa jejak.
+
+Komen "KUNCI" kalau anda mahu mula menampal kebocoran simpanan bulanan anda.
+
+Terkawal!`
+  },
+  {
+    id: 1631,
+    siri: "Kisah-05",
+    no: 2,
+    topik: "Keluarga",
+    tajuk: "Emas Sebagai Payung Sebelum Hujan Ekonomi Melanda",
+    tags: ["rumah", "krisis"],
+    teks: `Tiada sesiapa membeli payung ketika ribut petir sudah membadai di luar rumah.
+
+Cuba anda bayangkan anda memandu pulang dari tempat kerja di bawah langit yang cerah pada waktu petang.
+
+Tiba-tiba awan hitam berarak laju, hujan lebat mencurah turun, dan anda terpaksa meredah banjir kilat tanpa sebarang persediaan.
+
+Dalam dunia kewangan, krisis ekonomi, kenaikan kos sara hidup, dan pemberhentian kerja juga datang tanpa memberi notis awal.
+
+Guru saya, Tuan Mohd Zulkifli Shafie mengingatkan bahawa masa terbaik menyediakan payung emas ialah ketika poket anda masih selesa.
+
+Simpanan emas fizikal yang anda kumpul sedikit demi sedikit hari ini akan menjadi penyelamat ketika hujan kewangan turun nanti.
+
+Sediakan payung sementara matahari masih bersinar terang di atas kepala anda.
+
+Komen "PAYUNG" kalau anda nak bina perlindungan kewangan keluarga hari ini.
+
+Bersedia!`
+  },
+  {
+    id: 1632,
+    siri: "Kisah-05",
+    no: 3,
+    topik: "Kewangan Peribadi",
+    tajuk: "Kenapa Orang Kaya Simpan Emas Walaupun Ada Banyak Aset?",
+    tags: ["gap", "hartanah", "saham", "krisis", "ringgit", "tunai"],
+    teks: `Golongan hartawan memiliki hartanah, saham, dan perniagaan besar, namun mereka tetap menyimpan jongkong emas fizikal.
+
+Bayangkan seorang pemilik empayar perniagaan yang mempunyai aset bernilai jutaan ringgit di atas kertas.
+
+Apabila berlaku krisis kecairan atau pasaran saham merudum teruk, aset hartanah tidak boleh dijual dalam masa satu hari.
+
+Pada saat genting itulah jongkong emas fizikal di dalam peti simpanan menjadi penyelamat tunai paling pantas.
+
+Guru saya, Tuan Mohd Zulkifli Shafie menjelaskan bahawa emas adalah aset mudah cair yang tidak terikat pada sistem perbankan.
+
+Anda tidak perlu menunggu menjadi jutawan untuk meniru tabiat kewangan golongan kaya ini.
+
+Mulakan tabung emas anda sendiri serendah RM100 melalui Akaun Emas GAP Public Gold.
+
+Komen "HARTAWAN" kalau anda nak mula amalkan tabiat kewangan orang kaya.
+
+Bijak!`
+  },
+  {
+    id: 1633,
+    siri: "Kisah-05",
+    no: 4,
+    topik: "Kenapa Emas",
+    tajuk: "Kisah Tabung Umrah Yang Semakin Cukup Dengan Emas",
+    tags: ["inflasi", "haji", "999"],
+    teks: `Kos mengerjakan ibadah Umrah dan Haji meningkat setiap beberapa tahun disebabkan faktor inflasi dan kadar tukaran mata wang.
+
+Cuba anda bayangkan anda menyimpan wang kertas sebanyak RM8,000 di dalam tabung khas sejak lima tahun yang lalu.
+
+Hari ini apabila anda menyemak pakej Umrah terkini, jumlah RM8,000 itu tidak lagi mencukupi untuk menampung kos penuh.
+
+Sebaliknya, bayangkan jika lima tahun lepas anda menukarkan RM8,000 tersebut kepada kepingan emas 999.9.
+
+Guru saya, Tuan Mohd Zulkifli Shafie berkongsi bahawa kuasa beli emas sentiasa mendahului kenaikan kos ibadah dari zaman ke zaman.
+
+Berat emas yang sama bukan sahaja mampu menampung kos pakej terkini, malah meninggalkan lebihan duit belanja di tanah suci.
+
+Kunci matlamat ibadah anda dalam bentuk gram emas supaya impian anda tidak dimakan inflasi.
+
+Komen "UMRAH" kalau anda ada impian menjejakkan kaki ke Tanah Suci.
+
+Makbul!`
+  },
+  {
+    id: 1634,
+    siri: "Kisah-05",
+    no: 5,
+    topik: "Public Gold & GAP",
+    tajuk: "Jangan Biar Emosi Mengawal Keputusan Beli Emas",
+    tags: ["gap", "auto-debit", "disiplin"],
+    teks: `Ramai penyimpan baharu gagal membina aset kerana terlalu mengikut emosi semasa melihat pergerakan harga harian.
+
+Bayangkan anda melihat harga emas turun sedikit pada pagi Isnin, lalu anda menangguhkan belian kerana berharap harga jatuh lebih rendah.
+
+Pada hari Rabu, harga emas melonjak naik semula dan anda pula berasa kecewa lalu terus membatalkan niat untuk menyimpan.
+
+Akhirnya setahun berlalu dan anda masih tidak memiliki walau segram pun emas di dalam akaun anda.
+
+Pesan guru saya, Tuan Mohd Zulkifli Shafie, penyimpan emas yang berjaya tidak meneka harga, tetapi menetapkan jadual belian bulanan.
+
+Gunakan kemudahan Auto-Debit Akaun Emas GAP Public Gold supaya simpanan anda berjalan secara automatik setiap bulan.
+
+Singkirkan gangguan emosi dan biarkan disiplin membina kekayaan anda.
+
+Komen "AUTODEBIT" kalau anda nak simpan emas secara konsisten tanpa emosi.
+
+Konsisten!`
+  },
+  {
+    id: 1635,
+    siri: "Kisah-05",
+    no: 6,
+    topik: "Strategi Emas",
+    tajuk: "Perbezaan Antara Penyimpan Emas Dengan Spekulator Harga",
+    tags: [],
+    teks: `Cara anda melihat emas akan menentukan sama ada anda tidur lena atau sentiasa hidup dalam tekanan.
+
+Bayangkan seorang spekulator yang membeli emas hari ini dengan harapan mahu menjualnya semula minggu hadapan untuk mengaut untung cepat.
+
+Setiap jam dia memeriksa graf pasaran dunia dengan jantung berdebar dan emosi yang terganggu setiap kali harga menyusut.
+
+Bandingkan pula dengan seorang penyimpan emas jangka panjang yang fokus menambah bilangan gram setiap bulan.
+
+Guru saya, Tuan Mohd Zulkifli Shafie menegaskan bahawa keuntungan sebenar emas dinikmati oleh penyimpan yang sabar sekurang-kurangnya dua tahun.
+
+Apabila anda menukar fokus daripada mengejar harga kepada mengumpul berat gram, simpanan anda akan berkembang dengan tenang.
+
+Jadilah penyimpan emas berilmu, bukan pemain spekulasi yang gelisah.
+
+Komen "PENYIMPAN" kalau anda nak fokus kumpul gram untuk jangka panjang.
+
+Tenang!`
+  },
+  {
+    id: 1636,
+    siri: "Kisah-05",
+    no: 7,
+    topik: "Keluarga",
+    tajuk: "Emas Sebagai Dana Persiapan Kelahiran Cahaya Mata",
+    tags: ["gap", "gaji", "rumah", "ringgit", "tunai"],
+    teks: `Menyambut kelahiran bayi baharu membawa kegembiraan besar, namun kos persiapannya juga memerlukan perancangan rapi.
+
+Cuba anda bayangkan pasangan muda yang baru mendirikan rumah tangga dan merancang untuk menimang cahaya mata.
+
+Kos pemeriksaan bulanan, kelengkapan bayi, dan penjagaan semasa berpantang boleh mencecah ribuan ringgit.
+
+Jika pasangan ini mula menabung 1 gram emas setiap bulan sejak awal perkahwinan melalui Akaun Emas GAP.
+
+Guru saya, Tuan Mohd Zulkifli Shafie mencadangkan simpanan emas sebagai tabung khas persediaan keluarga muda.
+
+Apabila tiba hari kelahiran, mereka mempunyai dana tunai yang mencukupi tanpa perlu mengusik gaji bulanan atau berhutang.
+
+Rancang kehadiran zuriat anda dengan persiapan kewangan yang kukuh dan teratur.
+
+Komen "KELUARGA" kalau anda nak bina tabung persediaan keluarga muda.
+
+Bahagia!`
+  },
+  {
+    id: 1637,
+    siri: "Kisah-05",
+    no: 8,
+    topik: "Zakat & Syariah",
+    tajuk: "Kenapa Emas Dinar Sesuai Untuk Tabung Pendidikan?",
+    tags: ["hutang", "dinar", "anak"],
+    teks: `Setiap ibu bapa mengimpikan anak-anak mereka melangkah ke menara gading tanpa dibebani hutang pendidikan.
+
+Bayangkan anak anda baru berusia tiga tahun hari ini dan anda mula menabung sekeping 1 Dinar emas setiap tahun untuknya.
+
+Dalam tempoh 15 tahun sehingga anak anda tamat persekolahan, anda telah mengumpul 15 keping Dinar emas tulen.
+
+Ketika yuran pengajian universiti melonjak berkali ganda pada masa hadapan, nilai 15 Dinar itu turut meningkat seiring zaman.
+
+Guru saya, Tuan Mohd Zulkifli Shafie sendiri mempraktikkan simpanan emas pendidikan untuk semua anak beliau sejak kecil.
+
+Anak anda dapat menyambung pengajian dengan tenang tanpa perlu memulakan alam dewasa dengan beban hutang pinjaman.
+
+Hadiahkan masa depan pendidikan bebas hutang untuk anak-anak anda bermula sekarang.
+
+Komen "DINAR" kalau anda nak mula bina tabung pendidikan anak anda.
+
+Cemerlang!`
+  },
+  {
+    id: 1638,
+    siri: "Kisah-05",
+    no: 9,
+    topik: "Penipuan & Keselamatan",
+    tajuk: "Jangan Terpedaya Dengan Skim Pelaburan Emas Pulangan Tetap",
+    tags: ["penipuan", "skim", "syariah"],
+    teks: `Setiap tahun pasti ada masyarakat kita yang menjadi mangsa penipuan skim pelaburan emas berjanji manis.
+
+Bayangkan seseorang menawarkan anda melabur sejumlah wang dan menjanjikan dividen bulanan tetap tanpa anda perlu memegang emas fizikal.
+
+Pada bulan pertama dan kedua, bayaran masuk lancar sehingga membuatkan anda teruja menambah modal lebih besar.
+
+Namun pada bulan keempat, syarikat tersebut lesap bersama wang simpanan anda tanpa meninggalkan sebarang kesan.
+
+Amaran tegas daripada guru saya, Tuan Mohd Zulkifli Shafie ialah jual beli emas tulen mesti melibatkan penyerahan emas fizikal yang nyata.
+
+Di Public Gold, setiap sen yang anda bayar terus ditukarkan kepada hak milik gram emas fizikal yang boleh anda keluarkan bila-bila masa.
+
+Jangan gadaikan wang hasil titik peluh anda kepada skim cepat kaya bertopengkan emas.
+
+Komen "FIZIKAL" kalau anda nak simpan emas tulen yang sah dan patuh syariah.
+
+Selamat!`
+  },
+  {
+    id: 1639,
+    siri: "Kisah-05",
+    no: 10,
+    topik: "Zakat & Syariah",
+    tajuk: "Cara Ar-Rahnu Membantu Anda Tanpa Perlu Jual Emas",
+    tags: ["ar-rahnu", "pajak", "kecemasan", "tunai"],
+    teks: `Ramai orang menyangka apabila menyimpan emas, satu-satunya cara mendapatkan tunai kecemasan ialah dengan menjualnya.
+
+Cuba anda bayangkan anda mempunyai jongkong emas 20 gram dan tiba-tiba memerlukan wang tunai segera untuk modal pusingan.
+
+Jika anda menjual emas tersebut, anda akan kehilangan aset berharga yang telah lama anda kumpul dengan susah payah.
+
+Sebaliknya, anda boleh membawa jongkong emas itu ke kaunter pajak gadai Islamik atau Ar-Rahnu.
+
+Guru saya, Tuan Mohd Zulkifli Shafie menjelaskan bahawa Ar-Rahnu membolehkan anda memperoleh pinjaman tunai bercagarkan emas anda sendiri.
+
+Selepas urusan kecemasan selesai dan anda menebusnya semula, jongkong emas kesayangan anda kembali ke tangan dalam keadaan sempurna.
+
+Inilah kehebatan emas fizikal yang berfungsi sebagai aset dan alat kecairan pantas.
+
+Komen "ARRAHNU" kalau anda baru tahu emas boleh dipajak tanpa perlu dijual.
+
+Fleksibel!`
+  },
+  {
+    id: 1640,
+    siri: "Kisah-05",
+    no: 11,
+    topik: "Public Gold & GAP",
+    tajuk: "Tukar Duit Lebihan Syiling Dan Wang Kecil Kepada Emas",
+    tags: ["gap", "gaji", "rumah", "ringgit"],
+    teks: `Ramai orang memandang rendah kuasa simpanan wang kecil yang berbaki di dalam poket setiap hari.
+
+Bayangkan setiap kali pulang ke rumah, anda mengasingkan wang kertas RM5 atau RM10 yang berbaki di dalam dompet anda.
+
+Anda masukkan ke dalam sebuah bekas bertutup dan tidak mengusiknya sepanjang bulan.
+
+Apabila jumlahnya mencecah RM100 pada hujung bulan, anda terus memindahkannya ke dalam Akaun Emas GAP Public Gold.
+
+Guru saya, Tuan Mohd Zulkifli Shafie membuktikan bahawa tabiat kecil yang dilakukan secara berterusan mampu menghasilkan ribuan ringgit.
+
+Tanpa anda berasa terbeban dengan potongan gaji bulanan, koleksi gram emas anda bertambah secara senyap.
+
+Mulakan langkah kecil hari ini kerana setiap jongkong besar bermula daripada gram yang pertama.
+
+Komen "TABUNG" kalau anda nak tukar duit baki harian kepada emas fizikal.
+
+Berjaya!`
+  },
+  {
+    id: 1641,
+    siri: "Kisah-05",
+    no: 12,
+    topik: "Strategi Emas",
+    tajuk: "Kenapa Harga Emas Sentiasa Lebih Mahal Selepas 5 Tahun?",
+    tags: ["inflasi"],
+    teks: `Jika anda melihat carta harga emas dalam tempoh seminggu, grafnya kelihatan turun dan naik seperti ombak.
+
+Namun cuba anda bayangkan anda melangkah ke belakang dan melihat carta harga emas untuk tempoh lima hingga sepuluh tahun.
+
+Garisan graf tersebut menunjukkan pendakian yang konsisten dari satu paras tertinggi ke paras tertinggi yang baharu.
+
+Ini bukan kerana emas berubah bentuk, tetapi kerana nilai wang kertas di seluruh dunia sentiasa menyusut akibat cetakan tanpa had.
+
+Guru saya, Tuan Mohd Zulkifli Shafie menerangkan bahawa emas adalah penanda aras nilai sebenar yang kalis inflasi.
+
+Sebab itulah penyimpan emas yang sabar selama lima tahun ke atas sentiasa tersenyum melihat nilai aset mereka.
+
+Beri masa kepada simpanan emas anda untuk bekerja melindungi kekayaan anda.
+
+Komen "5TAHUN" kalau anda bersedia menyimpan emas untuk jangka panjang.
+
+Terbukti!`
+  },
+  {
+    id: 1642,
+    siri: "Kisah-05",
+    no: 13,
+    topik: "Keluarga",
+    tajuk: "Emas Sebagai Hadiah Penghargaan Untuk Ibu Bapa Di Kampung",
+    tags: ["anak", "kecemasan", "tunai"],
+    teks: `Setiap anak pasti mahu membalas jasa ibu bapa yang telah membesarkan kita dengan penuh pengorbanan.
+
+Cuba anda bayangkan wajah gembira ibu anda di kampung apabila anda menghulurkan sekeping emas 1 gram kepadanya.
+
+Berbanding wang tunai yang mungkin disimpan di bawah bantal atau habis dibelanjakan untuk keperluan dapur.
+
+Kepingan emas fizikal itu akan dipegang dan disimpan rapi oleh ibu anda dengan rasa bangga dan dihargai.
+
+Guru saya, Tuan Mohd Zulkifli Shafie sering menggalakkan anak-anak menghadiahkan emas kepada ibu bapa sebagai simpanan hari tua mereka.
+
+Jika suatu hari ibu bapa memerlukan dana kecemasan atau rawatan kesihatan, emas tersebut sentiasa bersedia membantu mereka.
+
+Jadikan simpanan emas sebagai tanda kasih sayang yang kekal bernilai buat orang tua kita.
+
+Komen "IBUBAPA" kalau anda berhajat hadiahkan 1 gram emas untuk ibu bapa.
+
+Berkat!`
+  },
+  {
+    id: 1643,
+    siri: "Kisah-05",
+    no: 14,
+    topik: "Kewangan Peribadi",
+    tajuk: "Jangan Bandingkan Simpanan Anda Dengan Orang Lain",
+    tags: ["gaji"],
+    teks: `Perbandingan yang tidak sihat sering membuatkan seseorang berputus asa sebelum sempat melihat hasil usaha sendiri.
+
+Bayangkan anda melihat rakan di media sosial berkongsi gambar membeli jongkong emas 50 gram sekaligus.
+
+Anda pula hanya mampu menabung RM100 atau 0.25 gram sebulan mengikut kemampuan gaji semasa anda.
+
+Jika anda berasa rendah diri lalu berhenti menabung, anda sebenarnya sedang mensia-siakan masa depan kewangan anda sendiri.
+
+Nasihat guru saya, Tuan Mohd Zulkifli Shafie ialah fokus pada larian kewangan anda sendiri dan jangan terganggu dengan langkah orang lain.
+
+Orang yang menyimpan 1 gram sebulan tanpa henti pasti akan jauh lebih kaya berbanding orang yang langsung tidak bermula.
+
+Konsistensi anda hari ini jauh lebih bernilai daripada jumlah permulaan yang besar.
+
+Komen "KONSISTEN" kalau anda yakin langkah kecil anda akan membuahkan hasil.
+
+Teruskan!`
+  },
+  {
+    id: 1644,
+    siri: "Kisah-05",
+    no: 15,
+    topik: "Strategi Emas",
+    tajuk: "Bagaimana Emas Membantu Anda Membeli Rumah Pertama?",
+    tags: ["gap", "gaji", "hartanah", "rumah", "anak"],
+    teks: `Ramai anak muda sukar membeli rumah pertama bukan kerana gaji tidak layak, tetapi kerana gagal mengumpul wang deposit.
+
+Bayangkan anda menyimpan wang deposit rumah sebanyak RM20,000 di dalam akaun bank biasa selama tiga tahun.
+
+Setiap kali melihat baki yang banyak itu, godaan untuk menukar kereta atau bercuti mewah sentiasa menguji kesabaran anda.
+
+Sebaliknya, bayangkan anda menukarkan simpanan deposit rumah itu ke dalam Akaun Emas GAP Public Gold setiap bulan.
+
+Guru saya, Tuan Mohd Zulkifli Shafie membimbing ramai anak muda mengumpul deposit rumah dengan mengunci simpanan dalam bentuk emas.
+
+Apabila jumlah gram telah mencukupi untuk membayar deposit dan kos guaman, barulah anda mencairkannya untuk memiliki rumah idaman.
+
+Gunakan emas sebagai batu loncatan untuk memiliki aset hartanah pertama anda.
+
+Komen "DEPOSIT" kalau anda nak kumpul deposit rumah pertama guna emas.
+
+Tercapai!`
+  },
+  {
+    id: 1645,
+    siri: "Kisah-05",
+    no: 16,
+    topik: "Kenapa Emas",
+    tajuk: "Kenapa Simpanan Emas Tidak Dikenakan Cukai Keuntungan?",
+    tags: ["cukai", "syariah"],
+    teks: `Ramai pelabur terkejut apabila sebahagian keuntungan pelaburan mereka dipotong oleh pelbagai caj pengurusan dan cukai.
+
+Bayangkan anda bersusah payah mengembangkan modal pelaburan selama bertahun-tahun untuk mencapai sasaran kewangan anda.
+
+Namun apabila tiba masa untuk menuai hasil, keuntungan bersih anda mengecil disebabkan kos tersembunyi.
+
+Bandingkan dengan menyimpan emas fizikal patuh syariah di Malaysia melalui Public Gold.
+
+Guru saya, Tuan Mohd Zulkifli Shafie menerangkan bahawa simpanan emas fizikal di Malaysia bebas daripada cukai keuntungan modal.
+
+Segala kenaikan nilai emas yang berlaku sepanjang tempoh simpanan menjadi milik mutlak anda sepenuhnya.
+
+Simpan aset yang telus, sah di sisi undang-undang, dan memberikan pulangan penuh kepada pemiliknya.
+
+Komen "TELUS" kalau anda sukakan aset yang bebas cukai keuntungan modal.
+
+Untung!`
+  },
+  {
+    id: 1646,
+    siri: "Kisah-05",
+    no: 17,
+    topik: "Bisnes & Dealer",
+    tajuk: "Kisah Peniaga Kecil Yang Selamat Kerana Tabung Emas",
+    tags: ["gap", "disiplin", "hujung minggu", "tunai"],
+    teks: `Perniagaan kecil-kecilan sering berdepan cabaran aliran tunai apabila kos bahan mentah meningkat mendadak.
+
+Cuba anda bayangkan seorang peniaga makanan yang setiap hari mengasingkan RM20 daripada hasil jualan hariannya.
+
+Setiap hujung minggu, duit RM100 yang terkumpul terus ditukarkan kepada gram emas di dalam Akaun Emas GAP.
+
+Selepas dua tahun, tanpa disedari beliau telah memiliki lebih 25 gram emas fizikal hasil disiplin harian tersebut.
+
+Guru saya, Tuan Mohd Zulkifli Shafie menegaskan bahawa kekuatan peniaga bukan pada besarnya kedai, tetapi pada kukuhnya rizab simpanan.
+
+Apabila mesin perniagaan beliau rosak dan perlu diganti segera, simpanan emas itulah yang menyelamatkan perniagaannya tanpa berhutang.
+
+Bina rizab perniagaan anda bermula dengan keuntungan kecil setiap hari.
+
+Komen "PENIAGA" kalau anda nak mula asingkan hasil jualan ke dalam emas.
+
+Kukuh!`
+  },
+  {
+    id: 1647,
+    siri: "Kisah-05",
+    no: 18,
+    topik: "Zakat & Syariah",
+    tajuk: "Emas Sebagai Simbol Kedaulatan Harta Dalam Islam",
+    tags: ["zakat", "saham", "dinar"],
+    teks: `Sejak zaman Rasulullah SAW lagi, emas dan perak telah diiktiraf sebagai mata wang dan penyimpan nilai yang paling adil.
+
+Cuba anda bayangkan seekor kambing pada zaman Nabi berharga satu Dinar emas.
+
+Lebih 1,400 tahun telah berlalu, dan pada hari ini sekeping 1 Dinar emas masih mampu membeli seekor kambing yang sama.
+
+Ini membuktikan bahawa emas memiliki nilai intrinsik yang dikekalkan oleh Allah SWT merentasi zaman dan tamadun.
+
+Guru saya, Tuan Mohd Zulkifli Shafie sering mengingatkan bahawa menyimpan emas adalah salah satu sunnah muamalah yang melindungi umat.
+
+Malah apabila simpanan emas anda mencapai nisab 85 gram selama setahun, anda berpeluang menunaikan zakat emas untuk membantu asnaf.
+
+Kumpul kekayaan yang bukan sahaja menjamin dunia, tetapi juga menyuburkan saham akhirat anda.
+
+Komen "SUNNAH" kalau anda nak jadikan emas sebagai aset berkat keluarga.
+
+Barakah!`
+  },
+  {
+    id: 1648,
+    siri: "Kisah-05",
+    no: 19,
+    topik: "Kewangan Peribadi",
+    tajuk: "Jangan Tangguh Buka Akaun Walaupun Belum Mampu Beli Banyak",
+    tags: ["gaji", "bonus"],
+    teks: `Langkah paling berat dalam apa jua perjalanan kewangan ialah langkah pertama untuk bermula.
+
+Bayangkan anda berhasrat untuk menyimpan emas sejak tahun lepas, tetapi sentiasa menangguhkan pendaftaran akaun.
+
+Anda memberi alasan mahu menunggu bonus hujung tahun atau menunggu gaji naik baru mahu membuka akaun.
+
+Akhirnya masa terus berlalu dan anda masih belum mempunyai platform yang sah untuk mula menabung.
+
+Guru saya, Tuan Mohd Zulkifli Shafie menasihatkan agar anda membuka akaun Public Gold secara percuma hari ini juga.
+
+Dengan akaun yang aktif dan belian pertama serendah RM100, minda anda akan terus terlatih untuk menambah simpanan setiap bulan.
+
+Pecahkan tembok penangguhan anda sekarang dan mulakan langkah pertama anda.
+
+Komen "DAFTAR" kalau anda nak saya bantu aktifkan akaun emas percuma anda.
+
+Mulakan!`
+  },
+  {
+    id: 1649,
+    siri: "Kisah-05",
+    no: 20,
+    topik: "Keluarga",
+    tajuk: "Kenapa Emas Sesuai Untuk Tabung Kahwin Anak Muda?",
+    tags: ["gap", "hutang", "rumah", "anak", "kahwin", "hujung minggu", "tunai"],
+    teks: `Kos majlis perkahwinan dan persiapan memulakan kehidupan berumah tangga semakin meningkat saban tahun.
+
+Cuba anda bayangkan seorang graduan yang baru mendapat pekerjaan pertama dan berhasrat untuk berkahwin dalam masa tiga tahun.
+
+Jika dia menyimpan wang tunai dalam akaun biasa, duit itu mudah bocor untuk menukar telefon baharu atau hiburan hujung minggu.
+
+Sebaliknya, dia menetapkan sasaran menyimpan 1 gram emas setiap bulan melalui Akaun Emas GAP Public Gold.
+
+Guru saya, Tuan Mohd Zulkifli Shafie telah membimbing ribuan anak muda mengumpul dana perkahwinan bebas hutang melalui emas.
+
+Selepas tiga tahun, 36 gram emas tersebut bukan sahaja cukup menampung kos majlis, malah menghindarkan pasangan daripada pinjaman peribadi.
+
+Mulakan alam rumah tangga anda dengan langkah kewangan yang bijak dan bebas hutang.
+
+Komen "KAHWIN" kalau anda anak muda yang nak bina tabung kahwin guna emas.
+
+Tenang!`
+  },
+  {
+    id: 1650,
+    siri: "Kisah-05",
+    no: 21,
+    topik: "Kenapa Emas",
+    tajuk: "Rahsia Susut Nilai Rendah Pada Jongkong Emas Besar",
+    tags: ["gap", "susut nilai"],
+    teks: `Apabila simpanan gram anda semakin bertambah, anda mempunyai pilihan untuk mengeluarkan emas fizikal pelbagai saiz.
+
+Bayangkan anda telah mengumpul 20 gram emas di dalam Akaun Emas GAP Public Gold secara berdikit-dikit.
+
+Anda boleh memilih untuk mengeluarkan sekeping jongkong emas 20 gram terus ke tangan anda.
+
+Semakin besar berat sekeping jongkong emas yang anda miliki, semakin rendah peratus susut nilainya apabila dijual semula.
+
+Guru saya, Tuan Mohd Zulkifli Shafie mengajar strategi kumpul sedikit demi sedikit dalam GAP, kemudian keluarkan kepingan besar.
+
+Strategi ini memaksimumkan keuntungan jangka panjang anda sambil memberi kepuasan memegang jongkong emas fizikal yang padu.
+
+Rancang pengeluaran emas fizikal anda mengikut ilmu yang betul.
+
+Komen "STRATEGI" kalau anda nak tahu teknik kumpul emas susut nilai paling rendah.
+
+Maksimum!`
+  },
+  {
+    id: 1651,
+    siri: "Kisah-05",
+    no: 22,
+    topik: "Kewangan Peribadi",
+    tajuk: "Emas Membantu Anda Menghadapi Risiko Pemberhentian Kerja",
+    tags: ["gaji", "rumah", "kecemasan"],
+    teks: `Tiada pekerjaan makan gaji yang terjamin seratus peratus apabila berlaku perubahan teknologi dan ekonomi.
+
+Cuba anda bayangkan syarikat tempat anda bekerja mengumumkan penstrukturan semula dan jawatan anda terpaksa ditamatkan.
+
+Dalam tempoh mencari pekerjaan baharu, bayaran ansuran rumah, kereta, dan belanja dapur tetap berjalan setiap bulan.
+
+Jika anda memiliki simpanan emas fizikal bersamaan enam hingga dua belas bulan gaji.
+
+Guru saya, Tuan Mohd Zulkifli Shafie menegaskan bahawa simpanan emas memberikan anda kuasa memilih dan ketenangan jiwa.
+
+Anda tidak panik dan tidak terpaksa menerima pekerjaan bergaji rendah semata-mata kerana terdesak memerlukan wang.
+
+Bina dana kebebasan sementara anda masih mempunyai pekerjaan tetap hari ini.
+
+Komen "DANA" kalau anda nak bina simpanan kecemasan 6 hingga 12 bulan gaji.
+
+Terjamin!`
+  },
+  {
+    id: 1652,
+    siri: "Kisah-05",
+    no: 23,
+    topik: "Public Gold & GAP",
+    tajuk: "Kenapa Public Gold Menyediakan Sistem Jual Beli 24 Jam?",
+    tags: ["rumah"],
+    teks: `Kesibukan bekerja sering menjadi alasan ramai orang tidak sempat pergi ke kedai emas untuk membeli simpanan.
+
+Bayangkan anda bekerja dari pukul 8 pagi hingga 6 petang dan hanya mempunyai masa lapang pada waktu malam.
+
+Kedai emas konvensional sudah pun menutup pintu apabila anda selesai menguruskan hal keluarga di rumah.
+
+Namun dengan platform atas talian Public Gold yang dibimbing oleh guru saya, Tuan Mohd Zulkifli Shafie.
+
+Anda boleh membeli, menambah gram, atau menjual semula emas anda 24 jam sehari terus dari telefon pintar anda.
+
+Harga dikemas kini setiap 20 minit mengikut harga pasaran emas antarabangsa secara telus dan pantas.
+
+Tiada lagi alasan tiada masa untuk membina simpanan emas keluarga anda.
+
+Komen "24JAM" kalau anda sukakan kemudahan simpan emas hujung jari.
+
+Pantas!`
+  },
+  {
+    id: 1653,
+    siri: "Kisah-05",
+    no: 24,
+    topik: "Kewangan Peribadi",
+    tajuk: "Jangan Jadikan Emas Sebagai Alat Menunjuk-Nunjuk",
+    tags: ["gap"],
+    teks: `Matlamat utama menyimpan emas adalah untuk membina kekayaan sebenar, bukan untuk meraih pujian orang sekeliling.
+
+Bayangkan seseorang yang menayang-nayang kepingan emas di media sosial semata-mata untuk kelihatan mewah.
+
+Tindakan itu bukan sahaja mengundang bahaya keselamatan kepada diri dan keluarga, malah merosakkan niat asal menyimpan.
+
+Guru saya, Tuan Mohd Zulkifli Shafie sentiasa berpesan agar penyimpan emas bersikap rendah diri dan menjaga rahsia harta.
+
+Biar kekayaan anda berkembang secara senyap di dalam peti simpanan atau akaun GAP Public Gold tanpa perlu heboh.
+
+Kekayaan sejati dirasai melalui ketenangan hidup, bukan melalui pengiktirafan orang luar.
+
+Simpan emas anda dengan penuh bijaksana dan utamakan keselamatan keluarga.
+
+Komen "BIJAK" kalau anda setuju kekayaan sebenar tak perlu ditayang.
+
+Selamat!`
+  },
+  {
+    id: 1654,
+    siri: "Kisah-05",
+    no: 25,
+    topik: "Bisnes & Dealer",
+    tajuk: "Bagaimana Dealer Public Gold Membantu Anda Secara Percuma?",
+    tags: ["dealer", "g100", "anak"],
+    teks: `Ramai penyimpan baharu bimbang tersalah langkah kerana tidak mempunyai tempat untuk bertanya apabila bermula.
+
+Bayangkan anda membuka akaun emas bersendirian tanpa ada sesiapa yang memandu cara pembelian dan pengeluaran emas.
+
+Apabila berlaku perubahan sistem atau anda ingin tahu teknik terbaik, anda terpaksa mencari jawapan sendiri.
+
+Di Public Gold, setiap penyimpan dibimbing oleh seorang dealer bertauliah tanpa sebarang caj tambahan.
+
+Sebagai anak didik guru saya, Tuan Mohd Zulkifli Shafie dalam G100 Network, saya sentiasa bersedia membimbing anda.
+
+Dari pendaftaran akaun, belian pertama, hingga strategi mencapai sasaran gram anda, semuanya dipandu langkah demi langkah.
+
+Anda tidak perlu berjalan sendirian dalam membina simpanan emas anda.
+
+Komen "BIMBING" kalau anda mahu saya jadi pembimbing simpanan emas anda.
+
+Bersama!`
+  },
+  {
+    id: 1655,
+    siri: "Kisah-05",
+    no: 26,
+    topik: "Kewangan Peribadi",
+    tajuk: "Kisah Duit KWSP Yang Cepat Susut Selepas Bersara",
+    tags: ["kwsp", "ringgit", "tunai"],
+    teks: `Statistik menunjukkan ramai pesara menghabiskan simpanan persaraan mereka dalam tempoh kurang lima tahun selepas bersara.
+
+Cuba anda bayangkan menerima wang tunai ratusan ribu ringgit sekaligus pada usia persaraan tanpa pelan perlindungan aset.
+
+Perasaan mempunyai wang yang banyak sering mengundang perbelanjaan tidak terancang dan risiko terpedaya dengan pelaburan meragukan.
+
+Guru saya, Tuan Mohd Zulkifli Shafie menyarankan agar sebahagian dana persaraan ditukarkan kepada jongkong emas fizikal.
+
+Apabila harta berada dalam bentuk emas, anda hanya mencairkannya sedikit demi sedikit mengikut keperluan sara hidup bulanan.
+
+Baki emas yang belum dicairkan terus berkembang nilainya dan melindungi kuasa beli anda sepanjang usia emas.
+
+Lindungi dana persaraan anda supaya ia kekal menampung kehidupan sehingga ke akhir hayat.
+
+Komen "PESARA" kalau anda nak tahu cara lindungi dana persaraan guna emas.
+
+Terpelihara!`
+  },
+  {
+    id: 1656,
+    siri: "Kisah-05",
+    no: 27,
+    topik: "Kenapa Emas",
+    tajuk: "Emas Sebagai Hadiah Hari Lahir Yang Makin Bernilai",
+    tags: ["ringgit", "anak"],
+    teks: `Setiap tahun kita membelanjakan ratusan ringgit untuk membeli hadiah hari lahir buat pasangan atau anak-anak.
+
+Bayangkan anda membeli kek mahal, baju berjenama, atau gajet yang nilainya semakin susut sebaik sahaja dibuka.
+
+Cuba anda ubah tradisi tahun ini dengan menghadiahkan sekeping jongkong emas 0.5 gram atau 1 gram Public Gold.
+
+Kepingan emas dengan rekaan eksklusif itu bukan sahaja menjadi kenangan manis yang boleh disimpan selamanya.
+
+Guru saya, Tuan Mohd Zulkifli Shafie mengingatkan bahawa hadiah berbentuk emas adalah hadiah yang nilainya terus meningkat setiap tahun.
+
+Setiap kali pasangan atau anak anda melihat kepingan emas itu, mereka akan teringat kasih sayang dan kebijaksanaan anda.
+
+Jadikan sambutan hari istimewa keluarga anda lebih bermakna dengan hadiah aset sebenar.
+
+Komen "HADIAH" kalau anda nak hadiahkan emas pada hari istimewa nanti.
+
+Istimewa!`
+  },
+  {
+    id: 1657,
+    siri: "Kisah-05",
+    no: 28,
+    topik: "Public Gold & GAP",
+    tajuk: "Kenapa Anda Perlu Tetapkan Matlamat Gram, Bukan Ringgit?",
+    tags: ["ringgit"],
+    teks: `Menetapkan sasaran simpanan dalam angka ringgit sering kali membuatkan anda terkeliru dengan nilai sebenar kekayaan.
+
+Bayangkan anda menetapkan matlamat untuk mengumpul RM10,000 dalam masa tiga tahun.
+
+Apabila jumlah RM10,000 itu tercapai, kuasa belinya sudah pun mengecil berbanding tiga tahun sebelumnya.
+
+Sebaliknya, tetapkan sasaran anda dalam unit berat gram emas, contohnya 30 gram atau 100 gram emas tulen.
+
+Guru saya, Tuan Mohd Zulkifli Shafie melatih penyimpan emas agar sentiasa mengukur kejayaan pada pertambahan gram di tangan.
+
+Apabila berat gram emas anda meningkat, nilai ringgitnya akan mengikut naik secara automatik.
+
+Tukar cara anda menetapkan sasaran kewangan bermula hari ini.
+
+Komen "SASARAN" kalau anda nak tetapkan matlamat gram emas pertama anda.
+
+Fokus!`
+  },
+  {
+    id: 1658,
+    siri: "Kisah-05",
+    no: 29,
+    topik: "Kewangan Peribadi",
+    tajuk: "Simpanan Emas Membina Keyakinan Diri Dalam Kerjaya",
+    tags: ["hutang"],
+    teks: `Prestasi kerja seseorang sangat dipengaruhi oleh tahap kestabilan kewangan dan ketenangan fikirannya.
+
+Cuba anda bayangkan dua orang pekerja yang mempunyai kelayakan akademik dan kemahiran yang sama di tempat kerja.
+
+Pekerja pertama sentiasa tertekan memikirkan hutang dan baki akaun yang kosong setiap hujung bulan.
+
+Pekerja kedua pula tenang dan berkeyakinan tinggi kerana memiliki simpanan emas fizikal yang kukuh di belakangnya.
+
+Guru saya, Tuan Mohd Zulkifli Shafie menyebut bahawa simpanan emas memberikan kekuatan dalaman untuk anda berfikir lebih kreatif.
+
+Anda bekerja dengan penuh semangat kerana tahu setiap titik peluh anda berjaya ditukarkan menjadi aset kekal.
+
+Bina keyakinan diri anda dengan mengukuhkan kedudukan kewangan peribadi.
+
+Komen "YAKIN" kalau anda nak bina kewangan yang lebih stabil dan tenang.
+
+Berdaya!`
+  },
+  {
+    id: 1659,
+    siri: "Kisah-05",
+    no: 30,
+    topik: "Strategi Emas",
+    tajuk: "Masa Terbaik Menanam Pokok Emas Anda Adalah Hari Ini",
+    tags: [],
+    teks: `Peribahasa lama menyebut masa terbaik untuk menanam sebatang pokok adalah dua puluh tahun yang lalu.
+
+Cuba anda bayangkan anda duduk di bawah rimbunan pohon rendang yang buahnya lebat dan menyejukkan suasana.
+
+Pohon itu tidak tumbuh besar dalam masa semalam, tetapi hasil daripada benih kecil yang ditanam dengan sabar bertahun-tahun dahulu.
+
+Begitu juga dengan simpanan emas fizikal yang anda mulakan dengan 1 gram pertama pada hari ini.
+
+Pesan guru saya, Tuan Mohd Zulkifli Shafie, lima tahun akan datang anda pasti berterima kasih kepada diri anda yang bertindak hari ini.
+
+Jangan biarkan penyesalan yang sama berulang apabila melihat harga emas terus mendaki pada masa hadapan.
+
+Tanam benih emas pertama anda sekarang dan tuai hasilnya bersama keluarga tersayang.
+
+Komen "TANAM" kalau anda bersedia mulakan benih emas pertama anda hari ini.
+
+Tuai!`
   }
 ];
 
@@ -42035,4 +45835,4 @@ export const namaSiri = {
 export const hargaLalai = { harga999: "542", harga916: "497", tarikh: "27 September 2026" };
 
 // Siri yang dapat TAB sendiri (ikut susunan). Semua siri lain masuk tab "Archive".
-export const tabUtama = ["Loop-01", "Loop-02", "Kisah-01", "Kisah-02", "Kisah-03", "Kisah-04", "Kisah-05", "Kisah-06", "PG1S-01", "PG1S-02", "PG1S-03", "PG1S-04", "PG1S-05", "Mentor-01", "Mentor-02", "Mentor-03", "Mentor-04", "Mentor-05", "GPT-Asas-01", "Listicle-03", "Listicle-04", "Listicle-05", "Listicle-06", "Listicle-07", "Listicle-08", "Listicle-09", "Listicle-10", "Listicle-11", "Listicle-12", "Listicle-13", "Listicle-14", "Listicle-15", "Listicle-16", "Listicle-17"];
+export const tabUtama = ["Kisah-01", "Kisah-02", "Kisah-03", "Kisah-04", "Kisah-05", "Loop-01", "Loop-02", "Benar-01", "Benar-02", "Benar-03", "Benar-04", "Benar-05", "Benar-06", "PG1S-01", "PG1S-02", "PG1S-03", "PG1S-04", "PG1S-05", "Mentor-01", "Mentor-02", "Mentor-03", "Mentor-04", "Mentor-05", "GPT-Asas-01", "Listicle-03", "Listicle-04", "Listicle-05", "Listicle-06", "Listicle-07", "Listicle-08", "Listicle-09", "Listicle-10", "Listicle-11", "Listicle-12", "Listicle-13", "Listicle-14", "Listicle-15", "Listicle-16", "Listicle-17"];
