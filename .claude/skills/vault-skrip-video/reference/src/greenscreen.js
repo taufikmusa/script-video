@@ -47,10 +47,12 @@ export async function sediakanGambar(fail) {
 
 export function buatPemapar(out) {
   const ctx = out.getContext("2d")
+  ctx.imageSmoothingQuality = "high"          // besar/kecilkan imej kamera dengan kualiti terbaik
   const kecil = kanvas(SW, SH), kctx = kecil.getContext("2d")
   const topeng = kanvas(SW, SH), tctx = topeng.getContext("2d")
   const garis = kanvas(SW, SH), gctx = garis.getContext("2d")
   const orang = kanvas(OUT_W, OUT_H), octx = orang.getContext("2d")
+  octx.imageSmoothingQuality = "high"
   const data = tctx.createImageData(SW, SH)
   const lalu = new Float32Array(SW * SH)   // alpha frame lepas — lembutkan kelip-kelip tepi
   for (let i = 0; i < data.data.length; i += 4) { data.data[i] = data.data[i + 1] = data.data[i + 2] = 255 }

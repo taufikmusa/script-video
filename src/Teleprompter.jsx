@@ -44,6 +44,8 @@ function pilihJenis() {
 }
 const STUDIO_LALAI = () => new URL("latar/studio-navy.jpg", document.baseURI).href   // public/latar/studio-navy.jpg
 const FPS = 30
+// PC/laptop = skrin lebar & tiada skrin sentuh
+const PC = typeof window !== "undefined" && !window.matchMedia?.("(pointer: coarse)").matches
 // 6 Mbps + 128 kbps ≈ 46 MB seminit → video 100 saat ≈ 77 MB (bawah 100 MB), masih HD 1080x1920
 const VIDEO_BPS = 6_000_000, AUDIO_BPS = 128_000
 const masaMMSS = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`
@@ -138,7 +140,11 @@ export default function Teleprompter({ skrip, label, onTutup }) {
       try {
         const st = await navigator.mediaDevices.getUserMedia({
           // iPhone kira width/height ikut landscape; dalam portrait jadi 1080x1920
-          video: { facingMode: "user", width: { ideal: 1920 }, height: { ideal: 1080 }, frameRate: { ideal: 30 } },
+          // PC/laptop: minta resolusi tertinggi webcam (4K jika ada) — potongan 9:16 dari imej melintang
+          // jadi lebih tajam. Phone kekal 1920x1080 (iPhone portrait → 1080x1920, dah disahkan ok).
+          video: PC
+            ? { facingMode: "user", width: { ideal: 3840 }, height: { ideal: 2160 }, frameRate: { ideal: 30 } }
+            : { facingMode: "user", width: { ideal: 1920 }, height: { ideal: 1080 }, frameRate: { ideal: 30 } },
           // Suara asli & jelas: matikan pemprosesan gaya 'panggilan telefon' yang buat suara tenggelam
           audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: true, channelCount: 1, sampleRate: 48000 },
         })
@@ -148,7 +154,14 @@ export default function Teleprompter({ skrip, label, onTutup }) {
         if (videoRef.current) {
           const v = videoRef.current
           v.srcObject = st
-          v.onloadedmetadata = () => setInfoKamera(`Kamera ${v.videoWidth}×${v.videoHeight} → Rakam ${OUT_W}×${OUT_H} HD`)
+          v.onloadedmetadata = () => {
+            const w = v.videoWidth, h = v.videoHeight
+            // Saiz sebenar bahagian 9:16 yang dipotong dari kamera
+            const ph = Math.round(Math.min(h, (w * OUT_H) / OUT_W))
+            const pw = Math.round((ph * OUT_W) / OUT_H)
+            const nota = ph < OUT_H * 0.9 ? ` (potongan ${pw}×${ph} dibesarkan — kurang tajam)` : ""
+            setInfoKamera(`Kamera ${w}×${h} → Rakam ${OUT_W}×${OUT_H} HD${nota}`)
+          }
           v.play?.().catch(() => {})
         }
       } catch (e) {
