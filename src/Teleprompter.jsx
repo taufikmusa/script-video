@@ -7,7 +7,8 @@ import { semakSokongan, mulaPerakam } from './perakam'
 const lebar = typeof window !== "undefined" ? window.innerWidth : 1000
 // saizKamera = saiz teks bila kamera hidup (lebih kecil supaya muka tak tertutup)
 const TETAPAN_LALAI = { laju: 4, saiz: lebar < 600 ? 34 : 52, saizKamera: 18, cermin: false, tengah: false,
-  gs: false, gsLatar: "hijau", gsGaris: true, gsTebal: 16 }   // green screen
+  gs: false, gsLatar: "hijau", gsGaris: true, gsTebal: 16,
+  kualiti: "standard" }   // green screen
 const HAD = { lajuMin: 0.5, lajuMax: 20, saizMin: 18, saizMax: 96 }
 
 
@@ -48,6 +49,9 @@ const FPS = 30
 const PC = typeof window !== "undefined" && !window.matchMedia?.("(pointer: coarse)").matches
 // 6 Mbps + 128 kbps ≈ 46 MB seminit → video 100 saat ≈ 77 MB (bawah 100 MB), masih HD 1080x1920
 const VIDEO_BPS = 6_000_000, AUDIO_BPS = 128_000
+// Pilihan 'Kualiti tinggi' (PC/webcam): 12 Mbps ≈ 90 MB seminit — lebih tajam, fail lebih besar
+const VIDEO_BPS_TINGGI = 12_000_000
+const bpsVideo = t => (t.kualiti === "tinggi" ? VIDEO_BPS_TINGGI : VIDEO_BPS)
 const masaMMSS = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`
 
 export default function Teleprompter({ skrip, label, onTutup }) {
@@ -149,18 +153,40 @@ export default function Teleprompter({ skrip, label, onTutup }) {
           audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: true, channelCount: 1, sampleRate: 48000 },
         })
         if (batal) { st.getTracks().forEach(t => t.stop()); return }
+        // PC: Chrome kadang beri resolusi rendah walaupun webcam mampu lebih → naikkan ke maksimum webcam
+        const trek = st.getVideoTracks()[0]
+        let maks = ""
+        if (PC && trek?.getCapabilities) {
+          try {
+            const c = trek.getCapabilities()
+            if (c.width?.max && c.height?.max) {
+              maks = ` (maks webcam ${c.width.max}×${c.height.max})`
+              const s0 = trek.getSettings?.() || {}
+              if ((s0.width || 0) < c.width.max || (s0.height || 0) < c.height.max || (s0.frameRate || 30) < 24) {
+                // Resolusi tertinggi yang masih ≥24fps (webcam 2K/4K kadang cuma 15fps pada saiz maksimum → tersekat)
+                try {
+                  await trek.applyConstraints({ width: { ideal: c.width.max }, height: { ideal: c.height.max }, frameRate: { min: 24, ideal: 30 } })
+                } catch {
+                  await trek.applyConstraints({ width: { ideal: c.width.max }, height: { ideal: c.height.max }, frameRate: { ideal: 30 } })
+                }
+              }
+            }
+          } catch {}
+        }
+        if (batal) { st.getTracks().forEach(t => t.stop()); return }
         streamRef.current = st
         setSedia(true)
         if (videoRef.current) {
           const v = videoRef.current
           v.srcObject = st
-          v.onloadedmetadata = () => {
+          v.onloadedmetadata = v.onresize = () => {
             const w = v.videoWidth, h = v.videoHeight
+            const fps = Math.round(trek?.getSettings?.().frameRate || 0)
             // Saiz sebenar bahagian 9:16 yang dipotong dari kamera
             const ph = Math.round(Math.min(h, (w * OUT_H) / OUT_W))
             const pw = Math.round((ph * OUT_W) / OUT_H)
             const nota = ph < OUT_H * 0.9 ? ` (potongan ${pw}×${ph} dibesarkan — kurang tajam)` : ""
-            setInfoKamera(`Kamera ${w}×${h} → Rakam ${OUT_W}×${OUT_H} HD${nota}`)
+            setInfoKamera(`Kamera ${w}×${h}${fps ? ` ${fps}fps` : ""}${maks} → Rakam ${OUT_W}×${OUT_H} HD${nota}`)
           }
           v.play?.().catch(() => {})
         }
@@ -311,7 +337,7 @@ export default function Teleprompter({ skrip, label, onTutup }) {
     let suara = null
     try { suara = kuatkanSuara(asal.getAudioTracks()) } catch { suara = null }
     const trek = suara?.trek?.[0] ?? asal.getAudioTracks()[0] ?? null
-    const p = await mulaPerakam(outRef.current, trek, { codec, fps: FPS, videoBps: VIDEO_BPS, audioBps: AUDIO_BPS })
+    const p = await mulaPerakam(outRef.current, trek, { codec, fps: FPS, videoBps: bpsVideo(tetapanRef.current), audioBps: AUDIO_BPS })
     lukisRef.current = () => { suara?.tutup() }
     recRef.current = {
       state: "recording",
@@ -341,7 +367,7 @@ export default function Teleprompter({ skrip, label, onTutup }) {
     if (jenis === null) { setRalatKamera("Pelayar ini tak sokong rakaman video. Cuba Safari (iPhone) atau Chrome."); return }
     let st = asal
     try { st = streamTikTok(asal) || asal } catch { st = asal }
-    const opsyen = { videoBitsPerSecond: VIDEO_BPS, audioBitsPerSecond: AUDIO_BPS }
+    const opsyen = { videoBitsPerSecond: bpsVideo(tetapanRef.current), audioBitsPerSecond: AUDIO_BPS }
     let rec
     try {
       rec = new MediaRecorder(st, { ...(jenis ? { mimeType: jenis } : {}), ...opsyen })
@@ -553,6 +579,10 @@ export default function Teleprompter({ skrip, label, onTutup }) {
         {kamera && infoKamera && !rakam && <div className="tp-info">{infoKamera}{enjin && ` · ${enjin}`}</div>}
         {kamera && sedia && (
           <div className="tp-gs">
+            <button className={"tp-pil" + (tetapan.kualiti === "tinggi" ? " on" : "")} disabled={rakam}
+              onClick={() => ubah("kualiti", v => v === "tinggi" ? "standard" : "tinggi")}>
+              🎞 Kualiti: {tetapan.kualiti === "tinggi" ? "Tinggi (~90MB/min)" : "Standard (~46MB/min)"}
+            </button>
             <button className={"tp-pil" + (tetapan.gs ? " on" : "")} onClick={() => ubah("gs", v => !v)}>
               🟩 Green screen {tetapan.gs ? "ON" : "OFF"}
             </button>
