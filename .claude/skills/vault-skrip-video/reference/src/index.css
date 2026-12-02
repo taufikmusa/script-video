@@ -135,9 +135,9 @@ button { font: inherit; }
 .tp-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scaleX(-1); z-index: 0; }
 /* Skrin lebar (PC): preview dalam bingkai 9:16 di tengah — sama macam video yang dirakam */
 @media (min-aspect-ratio: 3/4) {
-  .tp-video { left: 50%; right: auto; width: min(100%, 56.25vh); transform: translateX(-50%) scaleX(-1); }
-  /* Baris teks sempit dekat webcam → mata tak lari jauh dari lensa masa membaca */
-  .tp-kamera .tp-teks { max-width: 640px; }
+  /* Seluruh skrin rakam jadi satu lajur 9:16 di tengah (teks, kawalan & preview dalam bingkai);
+     kiri-kanan PUTIH (permintaan Taufik). box-shadow besar = warnakan luar lajur. */
+  .tp.tp-kamera { left: 50%; right: auto; width: min(100%, 56.25vh); transform: translateX(-50%); box-shadow: 0 0 0 100vmax #fff; }
 }
 .tp-kamera .tp-scroll { z-index: 1; background: linear-gradient(rgba(0,0,0,.72) 0%, rgba(0,0,0,.5) 45%, rgba(0,0,0,0) 70%); }
 .tp-kamera .tp-teks { padding-top: 18vh; text-shadow: 0 2px 6px rgba(0,0,0,.9); }

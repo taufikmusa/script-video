@@ -25,9 +25,8 @@ export function muatSegmenter() {
 
 const kanvas = (w, h) => { const c = document.createElement("canvas"); c.width = w; c.height = h; return c }
 
-// Potong tengah sumber w×h kepada nisbah 9:16
-function potong(vw, vh) {
-  const r = OUT_W / OUT_H
+// Potong tengah sumber w×h kepada nisbah r (lalai 9:16)
+function potong(vw, vh, r = OUT_W / OUT_H) {
   let sw = vw, sh = vh, sx = 0, sy = 0
   if (vw / vh > r) { sw = vh * r; sx = (vw - sw) / 2 } else { sh = vw / r; sy = (vh - sh) / 2 }
   return [sx, sy, sw, sh]
@@ -61,11 +60,26 @@ export function buatPemapar(out) {
   // video tetap dilukis setiap frame, AI cuma dijalankan setiap 2/3 frame (guna topeng terakhir).
   let kiraan = 0, purataMs = 0
 
-  return function lukis(video, seg, { gs, latar, gambar, garisPutih, tebal }) {
+  return function lukis(video, seg, { gs, latar, gambar, garisPutih, tebal, zum = 1 }) {
     const vw = video.videoWidth, vh = video.videoHeight
     if (!vw || !vh) return
-    const [sx, sy, sw, sh] = potong(vw, vh)
-    if (!gs || !seg) { ctx.drawImage(video, sx, sy, sw, sh, 0, 0, OUT_W, OUT_H); return }
+    // Zum keluar (zum < 1): kawasan kamera = lebar penuh, tinggi zum×1920, berlabuh di bawah.
+    // Potongan kamera jadi lebih lebar (guna lebih banyak piksel webcam) → orang nampak lebih jauh
+    // & lebih tajam. Ruang atas diisi latar (green screen) atau versi kabur (tanpa green screen).
+    const Hd = Math.round(OUT_H * zum), dy = OUT_H - Hd
+    const [sx, sy, sw, sh] = potong(vw, vh, OUT_W / Hd)
+    if (!gs || !seg) {
+      if (dy > 0) {
+        const [bx, by, bw, bh] = potong(vw, vh)
+        ctx.save()
+        ctx.filter = "blur(40px) brightness(0.8)"
+        ctx.drawImage(video, bx, by, bw, bh, -60, -60, OUT_W + 120, OUT_H + 120)
+        ctx.restore()
+        if (ctx.filter === undefined) { ctx.fillStyle = "#111"; ctx.fillRect(0, 0, OUT_W, dy) }   // pelayar tanpa filter canvas
+      }
+      ctx.drawImage(video, sx, sy, sw, sh, 0, dy, OUT_W, Hd)
+      return
+    }
 
     // 1. Topeng badan pada resolusi kecil (ikut beban)
     const langkau = purataMs > 24 ? 3 : purataMs > 12 ? 2 : 1
@@ -112,15 +126,15 @@ export function buatPemapar(out) {
       gctx.globalCompositeOperation = "source-in"
       gctx.fillStyle = "#fff"; gctx.fillRect(0, 0, SW, SH)
       gctx.globalCompositeOperation = "source-over"
-      ctx.drawImage(garis, 0, 0, OUT_W, OUT_H)
+      ctx.drawImage(garis, 0, dy, OUT_W, Hd)
     }
 
     // 4. Badan (video dipotong ikut topeng)
     octx.globalCompositeOperation = "source-over"
     octx.clearRect(0, 0, OUT_W, OUT_H)
-    octx.drawImage(video, sx, sy, sw, sh, 0, 0, OUT_W, OUT_H)
+    octx.drawImage(video, sx, sy, sw, sh, 0, dy, OUT_W, Hd)
     octx.globalCompositeOperation = "destination-in"
-    octx.drawImage(topeng, 0, 0, OUT_W, OUT_H)
+    octx.drawImage(topeng, 0, dy, OUT_W, Hd)
     octx.globalCompositeOperation = "source-over"
     ctx.drawImage(orang, 0, 0)
   }

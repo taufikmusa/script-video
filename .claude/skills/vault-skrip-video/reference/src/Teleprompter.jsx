@@ -8,7 +8,7 @@ const lebar = typeof window !== "undefined" ? window.innerWidth : 1000
 // saizKamera = saiz teks bila kamera hidup (lebih kecil supaya muka tak tertutup)
 const TETAPAN_LALAI = { laju: 4, saiz: lebar < 600 ? 34 : 52, saizKamera: 18, cermin: false, tengah: false,
   gs: false, gsLatar: "hijau", gsGaris: true, gsTebal: 16,
-  kualiti: "standard" }   // green screen
+  kualiti: "standard", zum: 1 }   // green screen
 const HAD = { lajuMin: 0.5, lajuMax: 20, saizMin: 18, saizMax: 96 }
 
 
@@ -277,7 +277,7 @@ export default function Teleprompter({ skrip, label, onTutup }) {
       if (v) {
         try {
           lukis(v, t.gs ? segRef.current : null, {
-            gs: t.gs, latar: t.gsLatar, gambar: gambarRef.current, garisPutih: t.gsGaris, tebal: t.gsTebal,
+            gs: t.gs, latar: t.gsLatar, gambar: gambarRef.current, garisPutih: t.gsGaris, tebal: t.gsTebal, zum: t.zum || 1,
           })
           perakamRef.current?.tick(now)
         } catch {}
@@ -530,7 +530,7 @@ export default function Teleprompter({ skrip, label, onTutup }) {
       {kamera && <video ref={videoRef} className="tp-video" autoPlay playsInline muted />}
       {kamera && (
         <canvas ref={outRef} width={OUT_W} height={OUT_H} className="tp-video"
-          style={{ visibility: tetapan.gs && statusGs === "sedia" ? "visible" : "hidden" }} />
+          style={{ visibility: (tetapan.gs && statusGs === "sedia") || (tetapan.zum || 1) < 1 ? "visible" : "hidden" }} />
       )}
       <div className="tp-atas">
         {rakam && <div className="tp-rec">● REC {masaMMSS(saatRakam)}</div>}
@@ -582,6 +582,10 @@ export default function Teleprompter({ skrip, label, onTutup }) {
             <button className={"tp-pil" + (tetapan.kualiti === "tinggi" ? " on" : "")} disabled={rakam}
               onClick={() => ubah("kualiti", v => v === "tinggi" ? "standard" : "tinggi")}>
               🎞 Kualiti: {tetapan.kualiti === "tinggi" ? "Tinggi (~90MB/min)" : "Standard (~46MB/min)"}
+            </button>
+            <button className={"tp-pil" + ((tetapan.zum || 1) < 1 ? " on" : "")}
+              onClick={() => ubah("zum", v => { const z = [1, 0.9, 0.8, 0.7]; return z[(z.indexOf(v ?? 1) + 1) % z.length] })}>
+              🔍 Zum keluar: {Math.round((tetapan.zum || 1) * 100)}%
             </button>
             <button className={"tp-pil" + (tetapan.gs ? " on" : "")} onClick={() => ubah("gs", v => !v)}>
               🟩 Green screen {tetapan.gs ? "ON" : "OFF"}
